@@ -1,0 +1,495 @@
+{
+  "arm": "FE-Unit",
+  "return_mode": "unit",
+  "k_probes": 4,
+  "lr": 0.001,
+  "wd": 0.05,
+  "seed": 303,
+  "s2_steps": 24000,
+  "join_params": 295808,
+  "train_s": 52.7,
+  "join_grad_norms": {
+    "step1": 48.88712372865477,
+    "step100": 0.8653544607420884
+  },
+  "stage1_apply": {
+    "s1_steps": 12000,
+    "s1_train_s": 17.9,
+    "s1_params": 120064,
+    "s1_weight_sha": "a0091293118a",
+    "apply_train_err": 0,
+    "apply_train_n": 23064,
+    "apply_train_acc": 1.0,
+    "apply_withheld_err": 0,
+    "apply_withheld_n": 5766,
+    "apply_withheld_acc": 1.0,
+    "s1_v1_valid": true
+  },
+  "source_provenance": {
+    "run_fe_distill.py": "5411b622f034",
+    "aff_task.py": "00c751490125",
+    "git_sha": "unknown"
+  },
+  "eval_fp32": {
+    "precision": "fp32",
+    "table_summary": {
+      "emergent_join_all_err": 863946,
+      "emergent_join_all_n": 864900,
+      "emergent_join_all_acc": 0.001103,
+      "emergent_join_train_pair_err": 552922,
+      "emergent_join_train_pair_n": 553536,
+      "emergent_join_train_pair_acc": 0.001109,
+      "emergent_join_withheld_pair_err": 34557,
+      "emergent_join_withheld_pair_n": 34596,
+      "emergent_join_withheld_pair_acc": 0.001127
+    },
+    "test_all": {
+      "soft_return": {
+        "1": {
+          "acc": 1.0,
+          "err": 0,
+          "n": 1000,
+          "nonfinite": 0
+        },
+        "2": {
+          "acc": 0.036,
+          "err": 964,
+          "n": 1000,
+          "nonfinite": 0
+        },
+        "4": {
+          "acc": 0.024,
+          "err": 976,
+          "n": 1000,
+          "nonfinite": 0
+        },
+        "8": {
+          "acc": 0.024,
+          "err": 976,
+          "n": 1000,
+          "nonfinite": 0
+        },
+        "16": {
+          "acc": 0.033,
+          "err": 967,
+          "n": 1000,
+          "nonfinite": 0
+        },
+        "32": {
+          "acc": 0.025,
+          "err": 975,
+          "n": 1000,
+          "nonfinite": 0
+        },
+        "64": {
+          "acc": 0.033,
+          "err": 967,
+          "n": 1000,
+          "nonfinite": 0
+        },
+        "128": {
+          "acc": 0.037,
+          "err": 963,
+          "n": 1000,
+          "nonfinite": 0
+        },
+        "256": {
+          "acc": 0.029,
+          "err": 971,
+          "n": 1000,
+          "nonfinite": 0
+        }
+      },
+      "hard": {
+        "1": {
+          "acc": 1.0,
+          "err": 0,
+          "n": 1000,
+          "nonfinite": 0
+        },
+        "2": {
+          "acc": 0.036,
+          "err": 964,
+          "n": 1000,
+          "nonfinite": 0
+        },
+        "4": {
+          "acc": 0.037,
+          "err": 963,
+          "n": 1000,
+          "nonfinite": 0
+        },
+        "8": {
+          "acc": 0.03,
+          "err": 970,
+          "n": 1000,
+          "nonfinite": 0
+        },
+        "16": {
+          "acc": 0.03,
+          "err": 970,
+          "n": 1000,
+          "nonfinite": 0
+        },
+        "32": {
+          "acc": 0.038,
+          "err": 962,
+          "n": 1000,
+          "nonfinite": 0
+        },
+        "64": {
+          "acc": 0.029,
+          "err": 971,
+          "n": 1000,
+          "nonfinite": 0
+        },
+        "128": {
+          "acc": 0.037,
+          "err": 963,
+          "n": 1000,
+          "nonfinite": 0
+        },
+        "256": {
+          "acc": 0.036,
+          "err": 964,
+          "n": 1000,
+          "nonfinite": 0
+        }
+      },
+      "unit": {
+        "1": {
+          "acc": 1.0,
+          "err": 0,
+          "n": 1000,
+          "nonfinite": 0
+        },
+        "2": {
+          "acc": 0.032,
+          "err": 968,
+          "n": 1000,
+          "nonfinite": 0
+        },
+        "4": {
+          "acc": 0.043,
+          "err": 957,
+          "n": 1000,
+          "nonfinite": 0
+        },
+        "8": {
+          "acc": 0.023,
+          "err": 977,
+          "n": 1000,
+          "nonfinite": 0
+        },
+        "16": {
+          "acc": 0.026,
+          "err": 974,
+          "n": 1000,
+          "nonfinite": 0
+        },
+        "32": {
+          "acc": 0.039,
+          "err": 961,
+          "n": 1000,
+          "nonfinite": 0
+        },
+        "64": {
+          "acc": 0.031,
+          "err": 969,
+          "n": 1000,
+          "nonfinite": 0
+        },
+        "128": {
+          "acc": 0.031,
+          "err": 969,
+          "n": 1000,
+          "nonfinite": 0
+        },
+        "256": {
+          "acc": 0.031,
+          "err": 969,
+          "n": 1000,
+          "nonfinite": 0
+        }
+      },
+      "raw": {
+        "1": {
+          "acc": 1.0,
+          "err": 0,
+          "n": 1000,
+          "nonfinite": 0
+        },
+        "2": {
+          "acc": 0.032,
+          "err": 968,
+          "n": 1000,
+          "nonfinite": 0
+        },
+        "4": {
+          "acc": 0.039,
+          "err": 961,
+          "n": 1000,
+          "nonfinite": 0
+        },
+        "8": {
+          "acc": 0.024,
+          "err": 976,
+          "n": 1000,
+          "nonfinite": 0
+        },
+        "16": {
+          "acc": 0.031,
+          "err": 969,
+          "n": 1000,
+          "nonfinite": 0
+        },
+        "32": {
+          "acc": 0.045,
+          "err": 955,
+          "n": 1000,
+          "nonfinite": 0
+        },
+        "64": {
+          "acc": 0.051,
+          "err": 949,
+          "n": 1000,
+          "nonfinite": 0
+        },
+        "128": {
+          "acc": 0.033,
+          "err": 967,
+          "n": 1000,
+          "nonfinite": 0
+        },
+        "256": {
+          "acc": 0.023,
+          "err": 977,
+          "n": 1000,
+          "nonfinite": 0
+        }
+      },
+      "rand_table": {
+        "1": {
+          "acc": 1.0,
+          "err": 0,
+          "n": 1000,
+          "nonfinite": 0
+        },
+        "2": {
+          "acc": 0.033,
+          "err": 967,
+          "n": 1000,
+          "nonfinite": 0
+        },
+        "4": {
+          "acc": 0.029,
+          "err": 971,
+          "n": 1000,
+          "nonfinite": 0
+        },
+        "8": {
+          "acc": 0.023,
+          "err": 977,
+          "n": 1000,
+          "nonfinite": 0
+        },
+        "16": {
+          "acc": 0.036,
+          "err": 964,
+          "n": 1000,
+          "nonfinite": 0
+        },
+        "32": {
+          "acc": 0.027,
+          "err": 973,
+          "n": 1000,
+          "nonfinite": 0
+        },
+        "64": {
+          "acc": 0.027,
+          "err": 973,
+          "n": 1000,
+          "nonfinite": 0
+        },
+        "128": {
+          "acc": 0.037,
+          "err": 963,
+          "n": 1000,
+          "nonfinite": 0
+        },
+        "256": {
+          "acc": 0.031,
+          "err": 969,
+          "n": 1000,
+          "nonfinite": 0
+        }
+      },
+      "exact_discrete_ceiling": {
+        "1": {
+          "acc": 1.0,
+          "err": 0,
+          "n": 1000
+        },
+        "2": {
+          "acc": 0.036,
+          "err": 964,
+          "n": 1000
+        },
+        "4": {
+          "acc": 0.037,
+          "err": 963,
+          "n": 1000
+        },
+        "8": {
+          "acc": 0.03,
+          "err": 970,
+          "n": 1000
+        },
+        "16": {
+          "acc": 0.03,
+          "err": 970,
+          "n": 1000
+        },
+        "32": {
+          "acc": 0.038,
+          "err": 962,
+          "n": 1000
+        },
+        "64": {
+          "acc": 0.029,
+          "err": 971,
+          "n": 1000
+        },
+        "128": {
+          "acc": 0.037,
+          "err": 963,
+          "n": 1000
+        },
+        "256": {
+          "acc": 0.036,
+          "err": 964,
+          "n": 1000
+        }
+      }
+    },
+    "test_withheld_ops": {
+      "soft_return": {
+        "1": {
+          "acc": 1.0,
+          "err": 0,
+          "n": 1000,
+          "nonfinite": 0
+        },
+        "2": {
+          "acc": 0.021,
+          "err": 979,
+          "n": 1000,
+          "nonfinite": 0
+        },
+        "4": {
+          "acc": 0.031,
+          "err": 969,
+          "n": 1000,
+          "nonfinite": 0
+        }
+      },
+      "hard": {
+        "1": {
+          "acc": 1.0,
+          "err": 0,
+          "n": 1000,
+          "nonfinite": 0
+        },
+        "2": {
+          "acc": 0.042,
+          "err": 958,
+          "n": 1000,
+          "nonfinite": 0
+        },
+        "4": {
+          "acc": 0.04,
+          "err": 960,
+          "n": 1000,
+          "nonfinite": 0
+        }
+      },
+      "unit": {
+        "1": {
+          "acc": 1.0,
+          "err": 0,
+          "n": 1000,
+          "nonfinite": 0
+        },
+        "2": {
+          "acc": 0.035,
+          "err": 965,
+          "n": 1000,
+          "nonfinite": 0
+        },
+        "4": {
+          "acc": 0.028,
+          "err": 972,
+          "n": 1000,
+          "nonfinite": 0
+        }
+      },
+      "raw": {
+        "1": {
+          "acc": 1.0,
+          "err": 0,
+          "n": 1000,
+          "nonfinite": 0
+        },
+        "2": {
+          "acc": 0.035,
+          "err": 965,
+          "n": 1000,
+          "nonfinite": 0
+        },
+        "4": {
+          "acc": 0.037,
+          "err": 963,
+          "n": 1000,
+          "nonfinite": 0
+        }
+      },
+      "rand_table": {
+        "1": {
+          "acc": 1.0,
+          "err": 0,
+          "n": 1000,
+          "nonfinite": 0
+        },
+        "2": {
+          "acc": 0.031,
+          "err": 969,
+          "n": 1000,
+          "nonfinite": 0
+        },
+        "4": {
+          "acc": 0.029,
+          "err": 971,
+          "n": 1000,
+          "nonfinite": 0
+        }
+      },
+      "exact_discrete_ceiling": {
+        "1": {
+          "acc": 1.0,
+          "err": 0,
+          "n": 1000
+        },
+        "2": {
+          "acc": 0.042,
+          "err": 958,
+          "n": 1000
+        },
+        "4": {
+          "acc": 0.04,
+          "err": 960,
+          "n": 1000
+        }
+      }
+    }
+  }
+}

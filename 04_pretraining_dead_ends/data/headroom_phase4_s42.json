@@ -1,0 +1,53 @@
+{
+  "P4a-Popov-Bank10-K345": {
+    "kbar": 4,
+    "uniform": 4.3073,
+    "oracle": 3.99341,
+    "G": 0.31389,
+    "G_ci95": [
+      0.3116,
+      0.3166
+    ],
+    "mean_k": 4,
+    "frac_best_below": 0.494,
+    "frac_best_above": 0.427,
+    "early_exit_only": {
+      "loss": 4.0842,
+      "mean_k": 2.639
+    }
+  },
+  "P4b-Popov-SharedRouted-K345": {
+    "kbar": 4,
+    "uniform": 4.30028,
+    "oracle": 3.98185,
+    "G": 0.31843,
+    "G_ci95": [
+      0.316,
+      0.3209
+    ],
+    "mean_k": 4,
+    "frac_best_below": 0.496,
+    "frac_best_above": 0.423,
+    "early_exit_only": {
+      "loss": 4.0735,
+      "mean_k": 2.66
+    }
+  },
+  "P4c-Popov-1LBank22-K6810": {
+    "kbar": 8,
+    "uniform": 4.33255,
+    "oracle": 3.99543,
+    "G": 0.33712,
+    "G_ci95": [
+      0.3339,
+      0.3399
+    ],
+    "mean_k": 7.172,
+    "frac_best_below": 0.587,
+    "frac_best_above": 0.371,
+    "early_exit_only": {
+      "loss": 4.05516,
+      "mean_k": 4.728
+    }
+  }
+}

@@ -1,0 +1,153 @@
+{
+  "n_direct_dead_ends": 20,
+  "graveyard_bars": [
+    {
+      "name": "Discrete Codebook / VQ (FCR)",
+      "cat": "Architecture / KV",
+      "dL_mN": 742.8799999999995,
+      "note": "3s; destroys continuous bf16 bandwidth"
+    },
+    {
+      "name": "Converged-KV Reuse (P7a)",
+      "cat": "Architecture / KV",
+      "dL_mN": 517.0300000000001,
+      "note": "3.5\u00d7 slower; stalls AR grad flow"
+    },
+    {
+      "name": "Anderson-1 Secant Backprop",
+      "cat": "Recurrence / Halting",
+      "dL_mN": 487.67000000000047,
+      "note": "3s vs U12A (+424 vs U12)"
+    },
+    {
+      "name": "Periodic Phantom Aliasing (K=6)",
+      "cat": "Recurrence / Halting",
+      "dL_mN": 416.2700000000004,
+      "note": "124M parity spike (k_live|deep)"
+    },
+    {
+      "name": "Sampled-K Alone (Unif 1..7)",
+      "cat": "Recurrence / Halting",
+      "dL_mN": 113.59333333333322,
+      "note": "3s; K=64 explodes +1.35 nats"
+    },
+    {
+      "name": "Post-Hoc Depth Router (124M)",
+      "cat": "Recurrence / Halting",
+      "dL_mN": 103.53000000000011,
+      "note": "17.4:1 cliff below K_train"
+    },
+    {
+      "name": "Shallow-KV Frozen to Layer-0",
+      "cat": "Architecture / KV",
+      "dL_mN": 68.49999999999979,
+      "note": "Starves deep contextual keys"
+    },
+    {
+      "name": "Spherical-Euler Clamping",
+      "cat": "Recurrence / Halting",
+      "dL_mN": 59.72333333333246,
+      "note": "3s; K=64 blows to 7.36 nats"
+    },
+    {
+      "name": "Silent 3D-MoE ndim==2 Opt Bug",
+      "cat": "Optimizer / Aux",
+      "dL_mN": 54.35666666666705,
+      "note": "3s; skips NorMuon + decays embeds"
+    },
+    {
+      "name": "Naive DeepSup on Looped LM",
+      "cat": "Recurrence / Halting",
+      "dL_mN": 48.783333333332735,
+      "note": "3s; forces premature pass-1 readout"
+    },
+    {
+      "name": "LoopRMSNorm Alone",
+      "cat": "Recurrence / Halting",
+      "dL_mN": 48.803333333332866,
+      "note": "3s; K=64 blows to 6.14 nats"
+    },
+    {
+      "name": "Embedding-SOAP Precond.",
+      "cat": "Optimizer / Aux",
+      "dL_mN": 44.94190216064453,
+      "note": "Kronecker hurts sparse embeddings"
+    },
+    {
+      "name": "Loop-muP Sandwich Norm",
+      "cat": "Architecture / KV",
+      "dL_mN": 35.98999999999997,
+      "note": "Collapsed to identity (K1==K32)"
+    },
+    {
+      "name": "Coarse Wide8 vs Fine-26 MoE",
+      "cat": "Architecture / KV",
+      "dL_mN": 20.96000000000009,
+      "note": "124M val_B at matched params/FLOPs"
+    },
+    {
+      "name": "Negative-Schatten Matrix Opt",
+      "cat": "Optimizer / Aux",
+      "dL_mN": 18.94235610961914,
+      "note": "Amplifies gradient spectral noise"
+    },
+    {
+      "name": "Velocity-Routed PS-GQA",
+      "cat": "Architecture / KV",
+      "dL_mN": 17.979999999999663,
+      "note": "2\u00d7 slower (+39.6 vs P4b)"
+    },
+    {
+      "name": "SD-Halt Confidence Exiting",
+      "cat": "Recurrence / Halting",
+      "dL_mN": 14.359999999999928,
+      "note": "3s vs own K=4; JS AUROC=0.566"
+    },
+    {
+      "name": "UltraMemPKM (+51M Params)",
+      "cat": "Architecture / KV",
+      "dL_mN": 12.760000000000105,
+      "note": "-9% slower; beaten by n-gram+MoE"
+    },
+    {
+      "name": "SoftMTP + CausalJEPA Aux",
+      "cat": "Optimizer / Aux",
+      "dL_mN": 1.5899999999997583,
+      "note": "NULL gain at -34% wall throughput"
+    },
+    {
+      "name": "SelfProg-DeltaLoRA Fast Wts",
+      "cat": "Recurrence / Halting",
+      "dL_mN": 0.27333333333379173,
+      "note": "3s NULL on LM (-26% on MLP toys)"
+    }
+  ],
+  "fe_distill": {
+    "n": 30,
+    "mean_acc_pct": 0.5927033333333332,
+    "max_acc_pct": 3.3259999999999996,
+    "chance_pct": 3.23,
+    "max_step1_grad": 503.6701550837317
+  },
+  "weight_tying_shrinkage": {
+    "dL_98M_mN": -25.258333333333532,
+    "dL_295M_mN": -6.570000000000076,
+    "shrink_x": 3.8444951801116045,
+    "wall_x": 1.9109626757871354
+  },
+  "vocab_toy_mirage": {
+    "bb_only_mN": -2.76,
+    "dense_mN": -107.95,
+    "vocab_share_pct": 97.44326076887448,
+    "mw_4m": 0.9099
+  },
+  "extra": {
+    "js_auroc": 0.5717333333333333,
+    "unitnorm_dL_mN": 18.919999999999604,
+    "anderson_vs_u12_mN": 423.7033333333331,
+    "helmholtz_dL_mN": 6.079999999999863,
+    "spiral_drift_mN": 299.7000000000001,
+    "dualscale_dL_mN": 10.691642761230469,
+    "oracle_noise_g": 0.31843
+  }
+}

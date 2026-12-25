@@ -1,0 +1,232 @@
+{
+  "config": {
+    "arms": "Unique-12L-Anchored,P4b-Popov-SharedRouted-K345,P4a-Popov-Bank10-K345",
+    "seeds": "47",
+    "steps": 9000,
+    "batch_size": 64,
+    "grad_accum": 4,
+    "seq_len": 512,
+    "d_model": 512,
+    "n_heads": 8,
+    "d_ff": 1408,
+    "aux_coef": 0.002,
+    "max_lr": 0.0012,
+    "weight_decay": 0.1,
+    "n_val_seqs": 2048,
+    "eval_bs": 16,
+    "dump_dir": "<redacted>",
+    "resume": true
+  },
+  "seeds": {
+    "47": {
+      "arms": {
+        "Unique-12L-Anchored": {
+          "spec": {
+            "arm": "Unique-12L-Anchored",
+            "vocab_size": 50304,
+            "seq_len": 512,
+            "d_model": 512,
+            "n_heads": 8,
+            "d_ff": 1408
+          },
+          "params": {
+            "total_params": 64306176,
+            "non_emb_params": 38550528
+          },
+          "train_time_s": 2302.74,
+          "d1_fp32_checks": {
+            "step_1": {
+              "frac_moved_gt01": 0.999995
+            },
+            "step_100": {
+              "frac_moved_gt01": 1.0
+            }
+          },
+          "val_nll_by_k": {
+            "fixed": 3.96293
+          }
+        },
+        "P4b-Popov-SharedRouted-K345": {
+          "spec": {
+            "arm": "P4b-Popov-SharedRouted-K345",
+            "vocab_size": 50304,
+            "seq_len": 512,
+            "d_model": 512,
+            "n_heads": 8,
+            "d_ff": 1408
+          },
+          "params": {
+            "total_params": 64216064,
+            "non_emb_params": 38460416
+          },
+          "mean_k_train": 3.9958,
+          "iso_flop_k": 4,
+          "train_time_s": 4407.14,
+          "d1_fp32_checks": {
+            "step_1": {
+              "frac_moved_gt01": 0.999997
+            },
+            "step_100": {
+              "frac_moved_gt01": 0.999999
+            }
+          },
+          "extra_params": {
+            "parcae_a_mean": 0.7111,
+            "popov_b_mean": 0.4555
+          },
+          "val_nll_by_k": {
+            "1": 4.40152,
+            "2": 4.06944,
+            "3": 3.98581,
+            "4": 3.96788,
+            "6": 3.96944,
+            "8": 3.98492,
+            "12": 4.01893,
+            "16": 4.04341,
+            "32": 4.07334,
+            "64": 4.08005
+          },
+          "dynamics": {
+            "1": {
+              "delta_k": 0.79137,
+              "norm_ratio": 1.20641
+            },
+            "2": {
+              "delta_k": 0.61579,
+              "norm_ratio": 1.54638
+            },
+            "3": {
+              "delta_k": 0.28868,
+              "norm_ratio": 1.6662
+            },
+            "4": {
+              "delta_k": 0.15041,
+              "norm_ratio": 1.72384
+            },
+            "6": {
+              "delta_k": 0.07371,
+              "norm_ratio": 1.79653
+            },
+            "8": {
+              "delta_k": 0.05303,
+              "norm_ratio": 1.81363
+            },
+            "12": {
+              "delta_k": 0.0409,
+              "norm_ratio": 1.81069
+            },
+            "16": {
+              "delta_k": 0.03632,
+              "norm_ratio": 1.80701
+            },
+            "32": {
+              "delta_k": 0.03195,
+              "norm_ratio": 1.80055
+            },
+            "64": {
+              "delta_k": 0.03138,
+              "norm_ratio": 1.80008
+            }
+          },
+          "oracle_G": {
+            "target_k": 4.0,
+            "oracle_mean_k": 4.0004,
+            "oracle_H_star": 3.61384,
+            "fixed_K_nll": 3.93816,
+            "oracle_headroom_G": 0.32432
+          }
+        },
+        "P4a-Popov-Bank10-K345": {
+          "spec": {
+            "arm": "P4a-Popov-Bank10-K345",
+            "vocab_size": 50304,
+            "seq_len": 512,
+            "d_model": 512,
+            "n_heads": 8,
+            "d_ff": 1408
+          },
+          "params": {
+            "total_params": 62343168,
+            "non_emb_params": 36587520
+          },
+          "mean_k_train": 3.9958,
+          "iso_flop_k": 4,
+          "train_time_s": 3702.37,
+          "d1_fp32_checks": {
+            "step_1": {
+              "frac_moved_gt01": 0.999997
+            },
+            "step_100": {
+              "frac_moved_gt01": 1.0
+            }
+          },
+          "extra_params": {
+            "parcae_a_mean": 0.7126,
+            "popov_b_mean": 0.4619
+          },
+          "val_nll_by_k": {
+            "1": 4.4019,
+            "2": 4.06549,
+            "3": 3.98545,
+            "4": 3.96858,
+            "6": 3.9699,
+            "8": 3.98481,
+            "12": 4.01899,
+            "16": 4.04381,
+            "32": 4.07724,
+            "64": 4.08451
+          },
+          "dynamics": {
+            "1": {
+              "delta_k": 0.81661,
+              "norm_ratio": 1.23812
+            },
+            "2": {
+              "delta_k": 0.59933,
+              "norm_ratio": 1.57285
+            },
+            "3": {
+              "delta_k": 0.28389,
+              "norm_ratio": 1.68559
+            },
+            "4": {
+              "delta_k": 0.14684,
+              "norm_ratio": 1.7454
+            },
+            "6": {
+              "delta_k": 0.07405,
+              "norm_ratio": 1.82114
+            },
+            "8": {
+              "delta_k": 0.05471,
+              "norm_ratio": 1.84175
+            },
+            "12": {
+              "delta_k": 0.04277,
+              "norm_ratio": 1.84218
+            },
+            "16": {
+              "delta_k": 0.03825,
+              "norm_ratio": 1.83655
+            },
+            "32": {
+              "delta_k": 0.03455,
+              "norm_ratio": 1.82692
+            },
+            "64": {
+              "delta_k": 0.03426,
+              "norm_ratio": 1.82536
+            }
+          },
+          "oracle_G": {
+            "target_k": 4.0,
+            "oracle_mean_k": 4.0007,
+            "oracle_H_star": 3.61783,
+            "fixed_K_nll": 3.94013,
+            "oracle_headroom_G": 0.3223
+          }
+        }
+      }
+    }
+  }
+}

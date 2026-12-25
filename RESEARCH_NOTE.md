@@ -8,7 +8,7 @@
 
 ## Abstract
 
-Across three independent frontier-LLM scaling campaigns run on university GPU clusters and local workstations—spanning **414 FineWeb-10B pretraining runs** (`38M–124M`) plus **9 official 124M modded-NanoGPT Track-3 optimizer families**, **9 pre-registered real-code agent studies** plus an **exact-rational recursive self-improvement (RSI) metric audit**, and a **1,728-row balanced looped-LLM replay** plus **11 diagnostic studies**—our initial dashboards repeatedly showed apparent breakthroughs that vanished under cooldown deconvolution, targeted behavioral probing, or matched-compute Pareto evaluation. Rather than quietly burying negative campaigns, this research note documents the quantitative anatomy of **three recurring ML mirages**, situates them against the 2024–2026 literature, derives practical diagnostics that catch them early, and releases the underlying raw JSON logs, exact-rational verifiers, and reproduction scripts.
+Across **500+ controlled GPU cluster runs** spanning four open-access empirical campaigns—**414 FineWeb-10B pretraining runs** (`38M–124M`) plus **9 official 124M modded-NanoGPT Track-3 optimizer families**, **9 pre-registered real-code agent studies** plus an **exact-rational recursive self-improvement (RSI) metric audit**, a **1,728-row balanced looped-LLM replay** plus **11 diagnostic studies**, and a **23-idea FineWeb-10B Pretraining Dead-End Atlas**—our initial dashboards repeatedly showed apparent breakthroughs that vanished under cooldown deconvolution, targeted behavioral probing, matched-compute Pareto evaluation, or longer token horizons. Rather than quietly burying failed campaigns, this research note documents the quantitative anatomy of **three structural ML mirages and 23 controlled pretraining dead ends**, situates them against the 2024–2026 literature, derives practical kill-gates, and releases every raw JSON log, exact-rational verifier, and reproduction script.
 
 ---
 
@@ -112,7 +112,43 @@ Ouro-1.4B (Zhu et al., 2025) was pretrained at native loop depth **`K = 4`**, so
 
 ---
 
-## 4. Practical Kill-Gates We Now Enforce Before Trusting Any Result
+## 4. The Open-Access Pretraining Dead-End Atlas (23 Killed Ideas on FineWeb-10B)
+
+*Verification script:* [`04_pretraining_dead_ends/verify_dead_ends.py`](04_pretraining_dead_ends/verify_dead_ends.py)
+
+![Figure 4](figures/fig4_pretraining_dead_ends.png)
+
+Labs routinely publish winning architectures while keeping failed ablations private, causing independent researchers to repeatedly burn compute on the exact same traps. In the spirit of open-access pretraining, we bundle **59 privacy-sanitized raw JSON logs** (plus our matched `w2_runs.json` and `m50_sweeps` controls) documenting **23 controlled pretraining hypotheses that failed head-to-head on FineWeb-10B (`38M–124M`) and Track-3**:
+
+| Category | Killed Idea | Verified Penalty (`ΔL` vs. Matched Control) | Root Cause / Takeaway |
+|---|---|---:|---|
+| **Architecture / KV** | Discrete codebook / VQ snapping in continuous LM (`FCR`, 3 seeds) | **`+742.9 mN`** | Works on symbolic toys; destroys continuous `bf16` LM bandwidth |
+| **Architecture / KV** | Converged-KV single-pass reuse (`P7a`, 9k) | **`+517.0 mN`** (`3.5×` slower) | Single converged KV stalls autoregressive gradient flow |
+| **Architecture / KV** | Shallow-KV frozen to Layer-0 (`P8c`, 9k) | **`+68.5 mN`** | Freezing all core KV to embeddings starves deep contextual keys |
+| **Architecture / KV** | `Loop-muP` Sandwich Norm (`ConvergentLoopMoE`) | **`+36.0 mN`** | Collapsed to identity (`K=1` identical to `K=32`) |
+| **Architecture / KV** | Coarse (`Wide8`) vs. fine-grained (`n_exp=26`) MoE (124M `val_B`) | **`+21.0 mN`** | Fine-grained experts dominate coarse at equal params & FLOPs |
+| **Architecture / KV** | Velocity-routed attention QO bank (`PS-GQA`, 3k) | **`+18.0 mN`** (`+39.6` vs P4b, `2×` slower) | Dynamic Q/O routing hurts both NLL and throughput |
+| **Architecture / KV** | `UltraMemPKM` product-key memory (`+51M` params) | **`+12.8 mN`** (`-9%` slower) | Strictly beaten by simple context-gated n-gram tables + NullMoE |
+| **Recurrence / Halting** | Anderson-1 secant fixed-point acceleration (`P2`, 3 seeds) | **`+487.7 mN`** vs U12A (`+423.7` vs U12) | Backprop through nonlinear secant ratios destabilizes optimization |
+| **Recurrence / Halting** | Sparse periodic phantom schedule (`SparseEq-124M`, `K=6`) | **`+416.3 mN` spike** | Period-2 limit-cycle aliasing when `deep_choices` divides `k_live` |
+| **Recurrence / Halting** | Sampled-K alone (`C1`, 3 seeds) | **`+113.6 mN`** (`K=64` `+1.35` nats) | Uniform `K~Unif{1..7}` wastes capacity on shallow passes |
+| **Recurrence / Halting** | Post-hoc depth router (`DiffRouter`, 124M iso-FLOP) | **`+103.5 mN`** | `17.4:1` decode cliff when exiting below training depth |
+| **Recurrence / Halting** | Spherical-Euler clamping (`1C`, 3s) / `LoopRMSNorm` (`C2`, 3s) | **`+59.7 mN`** / **`+48.8 mN`** | Both explode at `K=64` (`7.36` / `6.14` nats) without prelude anchoring |
+| **Recurrence / Halting** | Naive deep supervision (`DeepSup`, 3 seeds) | **`+48.8 mN`** | Forces pass 1 into premature LM-head readout |
+| **Recurrence / Halting** | `SD-Halt` confidence exiting (`P3c`, 3 seeds) & `JS`-BSR | **`+14.4 mN`** (`JS` AUROC `0.566`) | Token-level oracle gain (`G* = 0.318` nats) is hindsight selection noise |
+| **Recurrence / Halting** | `Helmholtz-Popov` (`+6.1 mN`), `Spiral-Rotor` (`+300 mN` `K=64` drift), & `SelfProg-DeltaLoRA` fast weights | **`+0.3 mN` (NULL)** (3 seeds) | Fast weights cut MSE `-26%` on MLP toys, add `0.000` on real FineWeb LM |
+| **Optimizer / Aux** | Silent 3D-MoE optimizer bug (`p.ndim==2` + `wd=0.05` embeds, 3s) | **`+54.4 mN`** | Silently skips NorMuon on 3D MoE tensors & decays sparse tables |
+| **Optimizer / Aux** | Embedding-SOAP (`A3`) / Neg-Schatten (`F6`) / DualScale (`P5`) | **`+44.9` / `+18.9` / `+10.7 mN`** | Second-order Kronecker hurts sparse embeddings; negative Schatten amplifies noise |
+| **Optimizer / Aux** | `SoftMTP + CausalJEPA` aux losses (38M–124M) | **`+1.6 mN` (NULL)** at **`-34%` throughput** | Extra `lm_head` pass destroys wall-clock for zero NLL gain |
+| **Distillation / Horizon** | Functional-equivalence self-distillation (`FE-Distill`, `n=30`) | **`0 / 30` learned** (mean `0.59%`, max `3.33%`) | Chance `3.23%` despite step-1 grad norms up to `503.7` (composition saddle) |
+| **Distillation / Horizon** | Weight-tying horizon shrinkage (`P4b`, `98M → 295M` tok) | **`3.84×` shrink** (`-25.3 → -6.6 mN`) | Nearly vanishes well before Chinchilla parity at `1.91×` slower wall-clock |
+| **Scale Transfer** | Small-model `91%`-vocab toy mirage (`waveH2`) | **`97.4%` in vocab** (`BBOnly -2.76 mN`) | Small models dominated by embeddings invert wall-clock (`M_W = 0.910×`) |
+
+*(Honest positive balance: the exact same FineWeb-10B harness confirmed genuine, reproducible wins from `CausalNullExpertMoE` `-123 mN`, `ExactZipfAdaptLM` `-24–33%` FLOPs, `MultiGramEngram` `-34 mN`, `Prelude Anchor` `-64 mN`, and `TwinRail` `γ=0.26`—confirming these 23 dead ends failed on merit against strong baselines.)*
+
+---
+
+## 5. Practical Kill-Gates We Now Enforce Before Trusting Any Result
 
 1. **Pretraining optimizers:** Deconvolve multi-group cooldowns with a 2-group OU-WSD ODE (benchmarked against single-group Tissue et al., 2024), compute $\mathcal{D}_{\text{cool}}(t)$, and **kill any early plateau winner with $\gamma > 0.5$** before scaling. Always tune LR per architecture when comparing sparse vs. dense models, and report **wall-clock $M_W$** alongside token-axis $M_C$.
 2. **Self-improving coding agents:** Audit localization vs. test-verified repair separately, run clean-reference behavioral probes on newly passing patches (do not trust green pytest suites alone), never equate finite-horizon accelerating gain ratios with beating a fixed baseline, and separate pipeline-hygiene checks (fallback rates, prompt/verifier contracts, token-cap headroom) from research claims.

@@ -1,0 +1,330 @@
+{
+  "script_sha256": "244d3e1d982708e018293fe0f17f6e4a431e3f6bb8a6511370cf85881c5eec67",
+  "seed": 61,
+  "arm": "P4b-FCR",
+  "steps": 3000,
+  "batch_size": 64,
+  "grad_accum": 4,
+  "max_lr": 0.0012,
+  "weight_decay": 0.1,
+  "aux_coef": 0.002,
+  "val_start_seq": 0,
+  "n_val_seqs": 2048,
+  "spec": {
+    "arm": "P4b-FCR",
+    "vocab_size": 50304,
+    "seq_len": 512,
+    "d_model": 512,
+    "n_heads": 8,
+    "d_ff": 1408,
+    "d_ff_shared": 416,
+    "d_ff_exp": 480,
+    "n_experts": 15,
+    "top_k": 2,
+    "fcr_heads": 64,
+    "fcr_codes": 64,
+    "tau_start": 8.0,
+    "tau_end": 24.0,
+    "deepsup_weight": 0.25
+  },
+  "params": {
+    "total_params": 64151040,
+    "non_emb_params": 38395392,
+    "return_layer_params": 33280
+  },
+  "flops": {
+    "infer_flops_per_tok_k4": 134733824,
+    "train_flops_per_tok": 134733824,
+    "fcr_flops_per_pass": 131072,
+    "infer_pct_u12a_cap": 99.897,
+    "train_ratio_vs_u12a": 0.999
+  },
+  "train_time_s": 1800.08,
+  "tok_per_s": 54610.8,
+  "d1_fp32_checks": {
+    "step_1": {
+      "frac_moved_gt01": 0.999999
+    },
+    "step_100": {
+      "frac_moved_gt01": 1.0
+    }
+  },
+  "torch_version": "2.11.0+cu128",
+  "python_version": "3.12.3",
+  "gpu_name": "NVIDIA GeForce RTX 4090",
+  "eval_time_s": 406.69,
+  "extra_params": {
+    "mean_k_train": 4.0067,
+    "parcae_a_mean": 0.8041,
+    "popov_b_mean": 0.4385,
+    "return_scale_mean": 1.0682,
+    "return_scale_std": 0.0814
+  },
+  "val_nll_by_mode": {
+    "soft": {
+      "1": 5.12513,
+      "2": 5.06053,
+      "3": 5.05804,
+      "4": 5.0596,
+      "6": 5.06133,
+      "8": 5.0621,
+      "12": 5.06287,
+      "16": 5.0632,
+      "32": 5.06372,
+      "64": 5.06402
+    },
+    "hard": {
+      "1": 5.14229,
+      "2": 5.07012,
+      "3": 5.06408,
+      "4": 5.06383,
+      "6": 5.06378,
+      "8": 5.06378,
+      "12": 5.06377,
+      "16": 5.06377,
+      "32": 5.06377,
+      "64": 5.06377
+    },
+    "unit": {
+      "1": 5.34503,
+      "2": 5.14478,
+      "3": 5.14476,
+      "4": 5.17148,
+      "6": 5.21787,
+      "8": 5.26364,
+      "12": 5.3472,
+      "16": 5.41231,
+      "32": 5.54953,
+      "64": 5.62144
+    },
+    "rand_codebook": {
+      "1": 5.42886,
+      "2": 5.38591,
+      "3": 5.40584,
+      "4": 5.41782,
+      "6": 5.42639,
+      "8": 5.42874,
+      "12": 5.43008,
+      "16": 5.43049,
+      "32": 5.43097,
+      "64": 5.43121
+    }
+  },
+  "dynamics_by_mode": {
+    "soft": {
+      "1": {
+        "delta_k": 0.76445,
+        "norm_ratio": 0.9301
+      },
+      "2": {
+        "delta_k": 0.28666,
+        "norm_ratio": 0.93012
+      },
+      "3": {
+        "delta_k": 0.10498,
+        "norm_ratio": 0.9298
+      },
+      "4": {
+        "delta_k": 0.04733,
+        "norm_ratio": 0.9297
+      },
+      "6": {
+        "delta_k": 0.01925,
+        "norm_ratio": 0.92964
+      },
+      "8": {
+        "delta_k": 0.01096,
+        "norm_ratio": 0.92962
+      },
+      "12": {
+        "delta_k": 0.00572,
+        "norm_ratio": 0.92961
+      },
+      "16": {
+        "delta_k": 0.00407,
+        "norm_ratio": 0.92961
+      },
+      "32": {
+        "delta_k": 0.00268,
+        "norm_ratio": 0.92961
+      },
+      "64": {
+        "delta_k": 0.00242,
+        "norm_ratio": 0.92961
+      }
+    },
+    "hard": {
+      "1": {
+        "delta_k": 0.80526,
+        "norm_ratio": 0.92884
+      },
+      "2": {
+        "delta_k": 0.23175,
+        "norm_ratio": 0.92894
+      },
+      "3": {
+        "delta_k": 0.0514,
+        "norm_ratio": 0.92889
+      },
+      "4": {
+        "delta_k": 0.00697,
+        "norm_ratio": 0.92889
+      },
+      "6": {
+        "delta_k": 0.00055,
+        "norm_ratio": 0.92889
+      },
+      "8": {
+        "delta_k": 0.00028,
+        "norm_ratio": 0.92889
+      },
+      "12": {
+        "delta_k": 0.00022,
+        "norm_ratio": 0.92889
+      },
+      "16": {
+        "delta_k": 0.00021,
+        "norm_ratio": 0.92889
+      },
+      "32": {
+        "delta_k": 0.0002,
+        "norm_ratio": 0.92889
+      },
+      "64": {
+        "delta_k": 0.0002,
+        "norm_ratio": 0.92889
+      }
+    },
+    "unit": {
+      "1": {
+        "delta_k": 0.64486,
+        "norm_ratio": 0.9278
+      },
+      "2": {
+        "delta_k": 0.32105,
+        "norm_ratio": 0.92838
+      },
+      "3": {
+        "delta_k": 0.17093,
+        "norm_ratio": 0.92842
+      },
+      "4": {
+        "delta_k": 0.11051,
+        "norm_ratio": 0.92866
+      },
+      "6": {
+        "delta_k": 0.06854,
+        "norm_ratio": 0.92888
+      },
+      "8": {
+        "delta_k": 0.05563,
+        "norm_ratio": 0.92897
+      },
+      "12": {
+        "delta_k": 0.04472,
+        "norm_ratio": 0.92895
+      },
+      "16": {
+        "delta_k": 0.04067,
+        "norm_ratio": 0.92885
+      },
+      "32": {
+        "delta_k": 0.03491,
+        "norm_ratio": 0.92853
+      },
+      "64": {
+        "delta_k": 0.03276,
+        "norm_ratio": 0.92834
+      }
+    },
+    "rand_codebook": {
+      "1": {
+        "delta_k": 0.82239,
+        "norm_ratio": 0.92233
+      },
+      "2": {
+        "delta_k": 0.33787,
+        "norm_ratio": 0.92215
+      },
+      "3": {
+        "delta_k": 0.14818,
+        "norm_ratio": 0.92187
+      },
+      "4": {
+        "delta_k": 0.07958,
+        "norm_ratio": 0.92179
+      },
+      "6": {
+        "delta_k": 0.03198,
+        "norm_ratio": 0.92172
+      },
+      "8": {
+        "delta_k": 0.01708,
+        "norm_ratio": 0.92171
+      },
+      "12": {
+        "delta_k": 0.00787,
+        "norm_ratio": 0.9217
+      },
+      "16": {
+        "delta_k": 0.00519,
+        "norm_ratio": 0.9217
+      },
+      "32": {
+        "delta_k": 0.00288,
+        "norm_ratio": 0.9217
+      },
+      "64": {
+        "delta_k": 0.00245,
+        "norm_ratio": 0.9217
+      }
+    }
+  },
+  "codebook_stats_by_mode": {
+    "soft": {
+      "4": {
+        "active_frac": 0.99902,
+        "entropy": 0.1739,
+        "soft_hard_cos": 0.9972
+      },
+      "16": {
+        "active_frac": 0.99927,
+        "entropy": 0.13891,
+        "soft_hard_cos": 0.99892
+      },
+      "64": {
+        "active_frac": 0.99951,
+        "entropy": 0.13727,
+        "soft_hard_cos": 0.99901
+      }
+    },
+    "hard": {
+      "4": {
+        "active_frac": 0.99976
+      },
+      "16": {
+        "active_frac": 0.99976
+      },
+      "64": {
+        "active_frac": 0.99976
+      }
+    },
+    "rand_codebook": {
+      "4": {
+        "active_frac": 1.0,
+        "entropy": 0.2013,
+        "soft_hard_cos": 0.99538
+      },
+      "16": {
+        "active_frac": 1.0,
+        "entropy": 0.13246,
+        "soft_hard_cos": 0.99906
+      },
+      "64": {
+        "active_frac": 1.0,
+        "entropy": 0.12972,
+        "soft_hard_cos": 0.99921
+      }
+    }
+  }
+}

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Generate 3 publication-grade, X-ready figures directly from bundled raw JSON/CSV evidence."""
+"""Generate 4 publication-grade, X-ready figures directly from bundled raw JSON/CSV evidence."""
 from __future__ import annotations
 
 import csv
@@ -415,8 +415,109 @@ def make_fig3():
     plt.close(fig)
 
 
+def make_fig4():
+    m4 = json.loads((ROOT / "04_pretraining_dead_ends/verified_metrics.json").read_text())
+    bars = m4["graveyard_bars"][:16]  # Top 16 crisp NLL-penalty + null dead ends (include SoftMTP & DeltaLoRA!)
+    # Curate the cleanest 16-bar ranked showcase including the famous zero-gain traps at the bottom
+    picks = [
+        "Discrete Codebook / VQ (FCR)",
+        "Converged-KV Reuse (P7a)",
+        "Anderson-1 Secant Backprop",
+        "Periodic Phantom Aliasing (K=6)",
+        "Sampled-K Alone (Unif 1..7)",
+        "Post-Hoc Depth Router (124M)",
+        "Shallow-KV Frozen to Layer-0",
+        "Silent 3D-MoE ndim==2 Opt Bug",
+        "Naive DeepSup on Looped LM",
+        "Embedding-SOAP Precond.",
+        "Loop-muP Sandwich Norm",
+        "Coarse Wide8 vs Fine-26 MoE",
+        "SD-Halt Confidence Exiting",
+        "UltraMemPKM (+51M Params)",
+        "SoftMTP + CausalJEPA Aux",
+        "SelfProg-DeltaLoRA Fast Wts",
+    ]
+    by_name = {r["name"]: r for r in m4["graveyard_bars"]}
+    rows = [by_name[n] for n in picks][::-1]  # ascending so biggest sits at top
+
+    cat_colors = {
+        "Architecture / KV": RED,
+        "Recurrence / Halting": AMBER,
+        "Optimizer / Aux": NAVY,
+    }
+
+    fig = plt.figure(figsize=(15.6, 6.3), dpi=220)
+    gs = fig.add_gridspec(1, 2, width_ratios=[1.55, 1.0], wspace=0.28)
+    ax0 = fig.add_subplot(gs[0, 0])
+    ax1 = fig.add_subplot(gs[0, 1])
+
+    fig.suptitle(
+        "Figure 4 — Open-Access Pretraining Dead-End Atlas: 20+ Hyped Ideas Killed Head-to-Head on FineWeb-10B",
+        fontsize=12.2, fontweight="bold", color=INK, y=0.985,
+    )
+
+    # Panel A: Ranked horizontal bar chart (symlog or linear with crisp annotations)
+    # Use log1p-like visual OR clean broken/sqrt? Actually linear up to 850 makes tiny bars (+1.6/+12.8) tiny,
+    # whereas log scale with ticks [1, 10, 50, 100, 500] shows BOTH +0.3/+1.6 NULLS and +743 mN catastrophes cleanly!
+    y = np.arange(len(rows))
+    vals = [max(r["dL_mN"], 0.25) for r in rows]
+    cols = [cat_colors[r["cat"]] for r in rows]
+    ax0.barh(y, vals, color=cols, height=0.66, alpha=0.90)
+    ax0.set_xscale("log")
+    ax0.set_xlim(0.2, 26000)
+    ax0.set_xticks([0.5, 1, 5, 15, 50, 150, 500])
+    ax0.set_xticklabels(["0.5", "1", "5", "15", "50", "150", "500"])
+    for i, r in enumerate(rows):
+        v = max(r["dL_mN"], 0.25)
+        note = r["note"].replace("destroys continuous bf16 bandwidth", "breaks bf16 bandwidth")
+        lbl = f"+{r['dL_mN']:.1f} mN ({note})" if r["dL_mN"] >= 1.0 else f"+{r['dL_mN']:.2f} mN ({note})"
+        ax0.text(v * 1.16, i, lbl, va="center", ha="left", fontsize=7.1, color=INK,
+                 fontweight="bold" if r["dL_mN"] >= 100 or r["dL_mN"] < 2.0 else "normal")
+    ax0.set_yticks(y)
+    ax0.set_yticklabels([r["name"] for r in rows], fontsize=8.0)
+    ax0.set_xlabel("Validation NLL penalty vs. matched control (+mNats, log scale; higher = worse)")
+    ax0.set_title("A. 16 Direct Pretraining Failures & Null Results (Raw FineWeb-10B JSONs)")
+    ax0.xaxis.grid(True, color=GRID, lw=0.7)
+    ax0.set_axisbelow(True)
+    # Custom legend for categories
+    from matplotlib.patches import Patch
+    handles = [Patch(facecolor=c, label=k, alpha=0.9) for k, c in cat_colors.items()]
+    ax0.legend(handles=handles, frameon=False, fontsize=7.6, loc="lower right")
+
+    # Panel B: 3 Structural / Horizon-Collapse Traps (normalized % mirage / failure impact)
+    fe = m4["fe_distill"]
+    wt = m4["weight_tying_shrinkage"]
+    vt = m4["vocab_toy_mirage"]
+    traps = [
+        ("Small-Model Vocab\nToy Artifact\n(91% embed params)", vt["vocab_share_pct"], RED,
+         f"{vt['vocab_share_pct']:.1f}% of gain\nin vocab only\n(BBOnly −2.8 mN;\n4M M_W=0.91×)"),
+        ("FE-Distill Self-\nDistillation Failure\n(n=30 runs)", 100.0, RED,
+         f"0 / {fe['n']} learned\n(mean {fe['mean_acc_pct']:.2f}% vs\n3.23% chance;\ngrads up to {fe['max_step1_grad']:.0f})"),
+        ("124M Early-Step\nCurvature Mirages\n(γ > 0.5 gate)", 8.0 / 9.0 * 100.0, AMBER,
+         "8 / 9 early winners\n(EKFAC/SOAP/Polar)\ncollapsed to ≤1.005×\nby step 2,480"),
+        ("Weight-Tying Gain\nLost 98M→295M Tok\n(P4b vs U12A)", (1.0 - wt["dL_295M_mN"] / wt["dL_98M_mN"]) * 100.0, NAVY,
+         f"{(1.0 - wt['dL_295M_mN']/wt['dL_98M_mN'])*100:.1f}% vanished\n(−25.3→−6.6 mN,\n3.84× shrink at\n1.91× wall-clock)"),
+    ]
+    xp = np.arange(len(traps))
+    ax1.bar(xp, [t[1] for t in traps], color=[t[2] for t in traps], width=0.58, alpha=0.90)
+    for i, (_, val, col, desc) in enumerate(traps):
+        ax1.text(i, val + 2.5, desc, ha="center", va="bottom", fontsize=7.2, color=INK, fontweight="bold")
+    ax1.set_xticks(xp)
+    ax1.set_xticklabels([t[0] for t in traps], fontsize=7.5)
+    ax1.set_ylim(0, 134)
+    ax1.set_ylabel("Failure / illusion share (%)")
+    ax1.set_title("B. 4 Horizon-Collapse & Toy-Scale Traps")
+    ax1.yaxis.grid(True, color=GRID, lw=0.7)
+    ax1.set_axisbelow(True)
+
+    fig.subplots_adjust(left=0.16, right=0.985, top=0.89, bottom=0.12)
+    fig.savefig(FIGS / "fig4_pretraining_dead_ends.png")
+    plt.close(fig)
+
+
 if __name__ == "__main__":
     make_fig1()
     make_fig2()
     make_fig3()
-    print("[PASS] Generated all 3 figures in", FIGS)
+    make_fig4()
+    print("[PASS] Generated all 4 figures in", FIGS)

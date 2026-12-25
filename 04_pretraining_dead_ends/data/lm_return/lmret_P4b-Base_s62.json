@@ -1,0 +1,120 @@
+{
+  "script_sha256": "244d3e1d982708e018293fe0f17f6e4a431e3f6bb8a6511370cf85881c5eec67",
+  "seed": 62,
+  "arm": "P4b-Base",
+  "steps": 3000,
+  "batch_size": 64,
+  "grad_accum": 4,
+  "max_lr": 0.0012,
+  "weight_decay": 0.1,
+  "aux_coef": 0.002,
+  "val_start_seq": 0,
+  "n_val_seqs": 2048,
+  "spec": {
+    "arm": "P4b-Base",
+    "vocab_size": 50304,
+    "seq_len": 512,
+    "d_model": 512,
+    "n_heads": 8,
+    "d_ff": 1408,
+    "d_ff_shared": 416,
+    "d_ff_exp": 480,
+    "n_experts": 15,
+    "top_k": 2,
+    "fcr_heads": 64,
+    "fcr_codes": 64,
+    "tau_start": 8.0,
+    "tau_end": 24.0,
+    "deepsup_weight": 0.25
+  },
+  "params": {
+    "total_params": 64117760,
+    "non_emb_params": 38362112,
+    "return_layer_params": 0
+  },
+  "flops": {
+    "infer_flops_per_tok_k4": 134209536,
+    "train_flops_per_tok": 134209536,
+    "fcr_flops_per_pass": 0,
+    "infer_pct_u12a_cap": 99.508,
+    "train_ratio_vs_u12a": 0.9951
+  },
+  "train_time_s": 1595.86,
+  "tok_per_s": 61599.4,
+  "d1_fp32_checks": {
+    "step_1": {
+      "frac_moved_gt01": 0.999999
+    },
+    "step_100": {
+      "frac_moved_gt01": 1.0
+    }
+  },
+  "torch_version": "2.11.0+cu128",
+  "python_version": "3.12.3",
+  "gpu_name": "NVIDIA GeForce RTX 4090",
+  "eval_time_s": 74.26,
+  "extra_params": {
+    "mean_k_train": 4.018,
+    "parcae_a_mean": 0.8015,
+    "popov_b_mean": 0.4967
+  },
+  "val_nll_by_mode": {
+    "default": {
+      "1": 4.70726,
+      "2": 4.40929,
+      "3": 4.33627,
+      "4": 4.31988,
+      "6": 4.32259,
+      "8": 4.33959,
+      "12": 4.38046,
+      "16": 4.41535,
+      "32": 4.47539,
+      "64": 4.49254
+    }
+  },
+  "dynamics_by_mode": {
+    "default": {
+      "1": {
+        "delta_k": 0.77327,
+        "norm_ratio": 1.26488
+      },
+      "2": {
+        "delta_k": 0.56203,
+        "norm_ratio": 1.55509
+      },
+      "3": {
+        "delta_k": 0.28082,
+        "norm_ratio": 1.69326
+      },
+      "4": {
+        "delta_k": 0.15188,
+        "norm_ratio": 1.79016
+      },
+      "6": {
+        "delta_k": 0.07643,
+        "norm_ratio": 1.92478
+      },
+      "8": {
+        "delta_k": 0.05301,
+        "norm_ratio": 1.98508
+      },
+      "12": {
+        "delta_k": 0.03788,
+        "norm_ratio": 2.02388
+      },
+      "16": {
+        "delta_k": 0.03211,
+        "norm_ratio": 2.02973
+      },
+      "32": {
+        "delta_k": 0.0251,
+        "norm_ratio": 2.02592
+      },
+      "64": {
+        "delta_k": 0.02349,
+        "norm_ratio": 2.02534
+      }
+    }
+  },
+  "codebook_stats_by_mode": {}
+}
