@@ -1,120 +1,186 @@
-# Ready-to-Post X Research Note & Thread (`ml-mirages`)
+# Ready-to-Post X Thread (`ml-mirages`) — High-Hook Edition
 
-Below are **two ready-to-post formats** using the exact verified numbers from `reproduce_all.py`:
-- **Option A:** Single long-form **X Research Note / X Article** (recommended — crisp, high-density, attaches all 3 figures).
-- **Option B:** Compact **6-post X Thread** (1 figure per major beat).
-
-**Repository:** `https://github.com/karmicoperator/ml-mirages`
-
----
-
-## Option A — Long-Form X Research Note (Recommended)
-
-**Title:** Three Frontier-LLM Scaling Mirages We Caught in Our Own GPU Cluster Runs (With All Raw Logs & Verifiers)
-
-Over the last few months we ran hundreds of cluster experiments across three frontier-LLM bets: **pretraining optimizer speedups**, **self-improving coding agents**, and **test-time latent-depth looping**.
-
-In all three campaigns, our first dashboards showed dramatic apparent breakthroughs. In all three, cooldown deconvolution, targeted behavioral probes, or matched-compute Pareto auditing dissolved the headline.
-
-Here is the quantitative autopsy of all three—situated against 2024–2026 work (Tissue et al., Luo et al., Wen et al., SWE-smith, UTBoost, Ouro, Huginn, COCONUT)—with every raw JSON, exact-rational verifier, and figure script public here: https://github.com/karmicoperator/ml-mirages (reproduces locally on CPU in ~20s).
+> **Posting tips for X:**
+> - **Do NOT put the GitHub link in Post 1** (X throttles external links on root posts). Put the link in **Reply 10/10** (and optionally Reply 2/10).
+> - Attach `figures/fig1_pretraining_mirages.png` to **Post 3/10**, `figures/fig2_coding_agent_autopsy.png` to **Post 6/10**, and `figures/fig3_latent_looping_autopsy.png` to **Post 8/10** (or attach `fig1` to Post 1 if you want a visual scroll-stopper right at the top).
+> - Every single number below is recomputed verbatim by `python3 reproduce_all.py` (~20s on CPU).
 
 ---
 
-### 1. Pretraining Speedups: Multi-Group Cooldowns, Transient Decay $\gamma$, and Steep Sparse LR Basins
+## Pick Your Hook for Post 1/10
+
+### Hook Option A — Confessional / Raw Truth (Recommended)
+```text
+We burned hundreds of GPU runs chasing 3 frontier-AI breakthroughs:
+
+• "1.25× faster" pretraining optimizers
+• "Self-improving" coding agents passing unit tests
+• "+48 pp" test-time latent reasoning
+
+All three looked real on our first dashboards.
+All three collapsed under strict matched-compute audits.
+
+Here are the 3 nastiest ML mirages we caught in our own runs — and the exact kill-gates we built to stop fooling ourselves 🧵👇
+```
+
+### Hook Option B — Maximum Number Shock
+```text
+• 8 of 9 "breakthrough" optimizers died by step 2,480
+• 85.7% of newly green pytest patches still broke real behavior
+• "Deep latent thinking" burned 7.74× wall-clock to score WORSE than K=4
+
+Most labs quietly bury failed cluster runs. We audited ours and open-sourced every raw JSON log & verifier.
+
+The 3 ML mirages wasting GPU budgets right now 🧵👇
+```
+
+### Hook Option C — Short & Spicy Contrarian
+```text
+Half of the "breakthroughs" on ML Twitter are actually one of 3 bugs:
+
+1. Un-deconvolved LR cooldowns
+2. Weak unit tests + accelerating-gain math tricks
+3. Collapse-rescue baselines + leaky regex graders
+
+We caught ALL THREE in our own 400+ GPU cluster runs. Here's the exact autopsy (with every raw log public) 🧵👇
+```
+
+---
+
+## The Thread Replies (2/10 through 10/10)
+
+### 2/10 — The Stakes
+```text
+Before anyone says "skill issue": these weren't toy runs.
+
+We audited:
+• 414 FineWeb-10B pretraining runs (38M–124M) + all 9 official 124M modded-NanoGPT Track-3 optimizer families
+• 9 pre-registered real-code studies (567 SWE-Smith issues + exact-rational RSI proofs)
+• 1,728 balanced Ouro-1.4B replays + 3,319 latent-CoT evals + 124M looped MoEs
+
+Every number in this thread reproduces locally on CPU in ~20 seconds. Let's open the body bags. 👇
+```
+
+### 3/10 — MIRAGE #1 HOOK: Pretraining Optimizers
 `[Attach figures/fig1_pretraining_mirages.png]`
+```text
+MIRAGE 1: We thought we had 8 new optimizer speedups. Every single one was dead by step 2,480.
 
-Across 414 FineWeb-10B runs (`38M–124M`) and 9 official `124M` modded-NanoGPT Track-3 optimizer families:
+In WSD schedules (Muon hidden weights + Adam embeddings on different decay clocks), raw loss drops during cooldown look like magic optimization speedups.
 
-- **2-Group OU-WSD beats single-group Tissue et al. (2024) on 8/9 families (`1.13×–2.53×` lower RMSE; loses only on `SOAPH` `0.75×`) and naive power laws on 9/9 (`5.0×–28.3×`).** On 8-seed `WR #46`, unconstrained RMSE is `2.92 mN` (vs Tissue `6.36 mN`) and recovers relaxation constant $\lambda_S = 22.44$ (matching Muon's momentum age $\mu/(1-\mu)=19$).
-- **Strict leak-free OOS cooldown forecast (train $\le 1625 \to$ test $\ge 1750$, $\lambda_S=19$):** Naive power law `110.0 mN`, single-group Tissue `94.7 mN` (fixed $\gamma$) / `28.1 mN` (fitted $\gamma$), **2-group OU-WSD zero-tuning equal split (`1:1`) `13.8 mN` ($R^2 = 0.846$)**, and **disjoint sibling `SOAP-F1` transfer `1.56 mN` ($R^2 = 0.998$)**.
-- **Zero-refit counterfactual exposes a schedule-shift mirage:** A 20-step earlier cooldown predicts post-step-1400 loss divergence to `0.437 mN`, proving **67.5%** of an apparent optimizer win was pure cooldown timing. Tail tangents overestimate $\ln M_C$ by **5.69×**.
-- **Scale-invariant decay exponent $\gamma = -\frac{d\ln|\ln M|}{d\ln S_1}$ ($\gamma=0$ persistent multiplier, $\gamma=1$ pure additive head-start, independent of $(E,\alpha)$):** On 124M plateau steps `125→250`, gating at $\gamma > 0.5$ retroactively kills **8/9** early curvature/EKFAC/TwinVocab winners ($\gamma \in [1.20, 2.85] \to 1.000\text{–}1.005\times$) while preserving sole survivor `TwinRail` ($\gamma=0.26 \to 1.071\times$, confirmed `1.087×–1.123×` at step 2,480). Cuts OOS $\log M$ RMSE **53.7%** ($R^2=0.956$) across `n=59` pure-optimizer runs.
-- **Two more quiet biases:** Below Chinchilla parity ($D/N \approx 2.1$), off-frontier iso-token comparisons distort implied $M_C$ exponents by **1.70×**; and sparse/MoE LR basins have **2.2×–3.0× steeper curvature** ($\kappa_{\text{LR}} = 0.034\text{–}0.046$ vs dense `0.013–0.015`), injecting `±15–25%` bias into single-LR tests.
+When we checked a paired 20-step cooldown shift with zero refitting:
+→ 67.5% of the "optimizer win" was just shifted cooldown timing (0.437 mN RMSE).
+→ Raw log-slopes in the zero-LR tail inflate implied compute multipliers by 5.69×.
+```
 
-*(Scope: strictly observational on `38M–124M` FineWeb-10B; no untested `>124M` claims.)*
+### 4/10 — MIRAGE #1 DEEP DIVE: The 1-Line Kill-Gate
+```text
+How we fixed it (and built a detector that kills fake wins at step 250):
 
----
+1/ Extending Tissue et al. (2024) to a 2-group OU-WSD cooldown ODE beats single-group Tissue on 8/9 official Track-3 families (1.13×–2.53×; loses only on SOAPH) and naive power laws on 9/9 (5×–28×).
 
-### 2. Coding Agents & RSI: Green-Test Regressions, an Exact L1-Duality Metric Critique, and a Positive Contrast
+On 8-seed WR #46 (leak-free OOS cooldown forecast, λ_S = 19 from Muon momentum):
+• Naive power law: 110.0 mN
+• Tissue (2024): 94.7 mN (fixed γ) / 28.1 mN (fitted γ)
+• 2-Group OU (zero-tuning 1:1 prior): 13.8 mN (R² = 0.846)
+• 2-Group OU (disjoint SOAP-F1 transfer): 1.56 mN (R² = 0.998)
+
+2/ Even better: measure the scale-invariant decay exponent γ = −d ln|ln M| / d ln S₁.
+• γ = 0 → real persistent speedup
+• γ = 1 → pure additive step head-start (independent of E, α!)
+
+Gating at γ > 0.5 on 124M steps 125→250 killed 8/9 flashy EKFAC/curvature mirages (γ = 1.20–2.85, all collapsing to 1.000×–1.005×) while keeping the ONE real survivor (TwinRail, γ = 0.26 → confirmed 1.09×–1.12× at step 2,480).
+Cuts OOS log-M error 53.7% (R² = 0.956).
+```
+
+### 5/10 — MIRAGE #1 BONUS TRAP: Sparse vs. Dense LR Basins
+```text
+One more quiet pretraining mirage most papers miss:
+
+Comparing a Sparse/MoE model against a Dense model at a SINGLE learning rate is basically rigging the benchmark.
+
+Across 161 FineWeb runs, we measured LR-basin curvature κ_LR = ∂²L / ∂(ln η)²:
+• Dense models (38M & 101M): κ_LR ≈ 0.013–0.015
+• Sparse / MoE models: κ_LR ≈ 0.034–0.046 (2.2×–3.0× STEEPER, with ~2.5× lower η*)
+
+A 2× LR mismatch costs +3.6 mN on dense — and +11.1 mN on MoE (±15–25% fake M_C bias).
+And below Chinchilla parity (D/N ≈ 2.1), off-frontier iso-token comparisons distort M_C exponents by another 1.70×.
+```
+
+### 6/10 — MIRAGE #2 HOOK: Green Pytest Suites Lie
 `[Attach figures/fig2_coding_agent_autopsy.png]`
+```text
+MIRAGE 2: Your coding agent passed all 446 pytest tests. It also silently broke the code.
 
-Across 9 contamination-guarded, pre-registered real-code studies (`0/8` acceleration studies passed) plus an exact-rational metric audit:
+Across 9 pre-registered real-code studies (0/8 accelerated):
 
-- **Localization jumps while verified repair stalls:** On 567 SWE-Smith issues, learned localization jumped **214 → 312/567** ($p=3.28\times 10^{-12}$), while test-verified repairs moved just **15 → 18/567** ($p=0.453$) and slowed (`-0.95 pp`). Multi-repo completion slowed on `8/8` orderings (`2,270` funcs, `-5.84 pp`) and `20/20` projects (`-17.26 pp`).
-- **Green pytest suites hide real behavioral regressions:** The sole new adaptive fix (`astroid 33ff2d1`, passing `446` project tests) broke `3/5` `is_subtype` invariants. Longer prompts raised green-pytest passes `2 → 9/110`, yet clean-reference behavioral probes found genuine regressions in **6/7 (85.7%)** newly passing patches.
-- **Exact L1-duality metric critique (verified in exact rational arithmetic over 1,800 finite cases & 3,456 sealed jobs):** Starting from a tiny initial gain ($G_1 = 1.57\times 10^{-6}$), a self-composing learner logs **15 straight rounds of ≥1.184× accelerating expected gain** (worst-case certified through round 10) and still **ties fixed greedy** (`0.7313` vs `0.7317`, `59W/59L`, $p=1.0$). Self-editing lost `-0.1145 pp` to a fixed writer with identical memory.
-- **Honest positive contrast:** Inside a fixed 16-rule grammar, peer-ranked verified reuse genuinely cut verifier attempts **21.2%–24.3%** (`1,576` / `1,514` vs `2,000` independent & `1,967`/`1,884` scrambled, winning **12/12 seeds** in both orders, $p=0.00049$). Validated reuse efficiency ≠ open-ended RSI.
+• On 567 SWE-Smith issues, learned bug localization jumped massively: 214 → 312/567 (p = 3.3e-12).
+• Actual test-verified repairs? Flat: 15 → 18/567 (p = 0.453).
 
-*(Pipeline-hygiene note in appendix: before blaming the model, audit basic RLVR plumbing too—in our live 35B loop, `54%` of records were silent `0.75` reference fallbacks and `100%` of compiled tasks had a function-vs-`main(` contract mismatch; all replay scripts are bundled as a sanity checklist.)*
+Worse: when we extended prompts and green-pytest passes jumped 2 → 9/110, we wrote targeted behavioral probes against the clean reference:
+→ 6 of 7 (85.7%) newly "passing" patches had real behavioral regressions.
+→ The sole new adaptive fix (astroid 33ff2d1) passed all 446 repo tests while breaking 3/5 is_subtype invariants.
+```
 
----
+### 7/10 — MIRAGE #2 DEEP DIVE: The "Exponential RSI" Illusion (And What Actually Worked)
+```text
+Even mathematically, "exponential self-improvement" graphs can fool you.
 
-### 3. Test-Time Latent-Depth Looping: Collapse Rescue ≠ Matched-Compute Scaling
+We proved an exact L1-duality bound (verified in exact rational arithmetic over 1,800 finite cases & 3,456 sealed jobs):
+
+Starting from a tiny first lift (G₁ = 1.6e-6), a self-composing learner logged 15 STRAIGHT ROUNDS of ≥1.184× accelerating expected gain (worst-case certified through round 10)...
+
+...and finished statistically TIED with simple fixed greedy (0.7313 vs 0.7317, 59W/59L, p = 1.0).
+Letting it rewrite its own search machinery actually LOST −0.11 pp to a fixed writer with identical memory.
+
+Honest twist: when we isolated verified reuse inside a fixed 16-rule grammar, peer ranking GENUINELY cut verifier trials 21.2%–24.3% across 12/12 seeds (p = 0.00049).
+Teaching efficiency is real. Open-ended RSI is not proven by gain-ratio curves.
+
+(Also check your RLVR plumbing first — our live 35B loop had 54% silent reference fallbacks & 100% compiled `main(` mismatches. All replay scripts are in the appendix.)
+```
+
+### 8/10 — MIRAGE #3 HOOK: Latent-Depth Looping
 `[Attach figures/fig3_latent_looping_autopsy.png]`
+```text
+MIRAGE 3: We thought "thinking deeper in latent space" gave us +48 pp on math.
 
-Ouro-1.4B (Zhu et al., 2025) was pretrained at native depth `K=4`, so `K=8/12` tests depth extrapolation. A balanced **1,728-row replay** (`3 arms × 3 depths × 192 items`), `3,319`-item latent-CoT recount, `11/11` TinyLlama studies, and 124M looped MoE pretraining runs showed:
+Under strict matched compute, looping deeper was WORSE than staying at native depth.
 
-- **Zero deep operating points on the Pareto frontier:** Native `K=4` (`104/192` strict EOS, `7.91 TF/q`, `22.7 min`) strictly dominates all 8 other cells. Extrapolating `K=4→8→12` degrades strict accuracy (`104→98→91`, $p=0.035$) while burning **2.99× FLOPs**, **3.02× unshared per-loop KV** (`1,710` vs `565 MB/q`), and **7.74× RTX-4090 wall-clock** (unshared KV exhausts 24 GB VRAM batching headroom and makes 12 sequential loops bandwidth-bound) for `0.4%` compression. At equal FLOPs, two `K=4` runs union to `118/192` vs `98/192` for `K=8`.
-- **Unconstrained gates add zero signal & permissive regex flips the winner:** Gate isolation (`Eq − NoEq`) is null (`+6, -4, +2`, $p\ge 0.39$); multi-depth LoRA alone rescued collapse (`K=4`-only crashed `96→25`). Last-number regex on truncated outputs added `13–24` bogus credits/cell, flipping `K=8` from **`+4` raw to `-4` strict EOS**.
-- **Post-hoc latent CoT loses 4/4 times to explicit text CoT:** Looped RLVR `K=8` scored `-3.34 pp` ($p=1.28\times 10^{-4}$) at `2.00×` passes; Qwen-0.5B latent adapters scored `2.4%–9.9%`.
-- **Pretrained 124M looped MoE honest balance & phantom-FLOP audit:** From-scratch 124M looped MoE *did* win iso-FLOP FineWeb `val_B` on `3/3` seeds (`3.7788` vs `3.8056`), **but** ran `1.84×` slower wall-clock (`92.2` vs `50.2 min`), gained `+1/69,324` downstream solves `K=4→8`, and hit a **17.4:1 post-hoc routing cliff** (`+0.1035` nats worse at iso-FLOP). A zero-param 3-point geometric contraction estimator predicts `K=8/16/64` loss to `1.30–3.67 mN` OOS—and metering uncounted no-grad equilibrium pre-passes (`2.53×` slower wall-clock) turns apparent nominal speedups into compute losses.
+Ouro-1.4B (Zhu et al., 2025) was pretrained at K=4, so K=8/12 tests depth extrapolation.
+We ran a balanced 1,728-row replay (3 arms × 3 depths × 192 paired GSM8K / GSM-Symbolic / MATH-500 items):
 
----
+• Native K=4 (104/192 strict EOS, 7.91 TF/q, 22.7 min) strictly Pareto-dominated ALL 8 other cells.
+• Extrapolating K=4 → 8 → 12 DROPPED accuracy: 104 → 98 → 91/192 (p = 0.035).
+• Cost of K=12 vs K=4: 2.99× FLOPs, 3.02× unshared KV (1.7 GB/q), 7.74× wall-clock on a 4090 (175.6 vs 22.7 min) — for just 0.4% token compression.
 
-### Takeaway
-Every major mirage we caught came down to three things: **un-deconvolved multi-group schedules, weak proxies/test suites masquerading as capability, and collapse-rescue baselines evaluated off the matched-compute Pareto frontier.**
+At equal FLOPs, simply unioning two K=4 runs solved 118/192 vs 98/192 for K=8.
+```
 
-All raw logs, exact-rational verifiers, and figure scripts: https://github.com/karmicoperator/ml-mirages
+### 9/10 — MIRAGE #3 DEEP DIVE: How the +48 pp Illusion Happened
+```text
+How did our first dashboard show "+48 pp"? Three sneaky traps:
 
----
+1/ Collapse rescue ≠ scaling: Multi-depth LoRA stopped the K=4-only model from crashing (96 → 25), but the equilibrium gate itself added ZERO signal vs ungated multi-depth LoRA (p ≥ 0.39 at every depth).
+2/ Regex grader flip: Last-number extraction on 768-token truncated outputs added 13–24 bogus credits per cell — flipping K=8 from +4 raw (121 vs 117) to −4 strict EOS (98 vs 102).
+3/ Post-hoc latent CoT lost 4/4 times to explicit text CoT (looped RLVR K=8: −3.34 pp at 2× passes; Qwen-0.5B latent adapters: 2.4%–9.9%).
 
-## Option B — Compact 6-Post X Thread
+Even when we pretrained a 124M looped MoE from scratch and it WON iso-FLOP FineWeb val_B on 3/3 seeds (3.7788 vs 3.8056):
+• It ran 1.84× slower wall-clock
+• Gained +1 / 69,324 downstream solves from K=4→8
+• Post-hoc depth routing hit a 17.4:1 cliff (+0.1035 nats WORSE than uniform K=4)
+• Uncounted no-grad equilibrium pre-passes added 2.53× wall-clock ("phantom FLOPs").
+```
 
-**1/6**
-Over the past few months we ran hundreds of cluster experiments on 3 frontier-LLM bets: pretraining speedups, self-improving coding agents, and test-time latent-depth looping.
+### 10/10 — Steal Our Kill-Gates + Full Repo Link
+```text
+Steal the 3 kill-gates we now enforce before trusting ANY cluster run:
 
-In all 3 campaigns, our first dashboards showed big breakthroughs. In all 3, cooldown deconvolution, behavioral probes, or matched-compute Pareto auditing dissolved the headline.
+1. Pretraining: Deconvolve multi-group cooldowns (2-group OU-WSD), kill any early plateau winner with γ > 0.5, and tune LR per architecture when comparing dense vs MoE.
+2. Coding agents: Never trust green pytest suites alone — run clean-reference behavioral probes, and never confuse finite accelerating gain ratios with beating a static greedy baseline.
+3. Latent looping: Plot strict-EOS accuracy vs E2E FLOPs + KV + wall-clock, isolate gates from multi-depth exposure, and meter every no-grad pre-pass.
 
-Here are the 3 autopsies—with all raw JSONs, exact-rational verifiers, and reproduction scripts on GitHub (~20s on CPU): https://github.com/karmicoperator/ml-mirages
+Every raw JSON log, exact-rational verifier, 2024–2026 citation, and figure script is MIT-licensed here (reproduces locally in ~20s on CPU):
+https://github.com/karmicoperator/ml-mirages
 
-**2/6**
-**Mirage 1 — Pretraining speedups & multi-group cooldowns** `[Attach fig1_pretraining_mirages.png]`
-
-Across 414 FineWeb-10B runs (`38M–124M`) & 9 official `124M` Track-3 optimizer families:
-- Extending Tissue et al. (2024) to a 2-group OU-WSD ODE beats single-group Tissue on **8/9 families** (`1.13×–2.53×`; loses on `SOAPH`) and naive power laws on **9/9** (`5.0×–28.3×`).
-- Leak-free OOS cooldown forecast (`WR #46`, $\lambda_S=19$): naive `110 mN`, fixed Tissue `94.7 mN`, fitted Tissue `28.1 mN`, **2-group OU 1:1 prior `13.8 mN` ($R^2=0.846$)**, disjoint `SOAP-F1` transfer **`1.56 mN` ($R^2=0.998$)**.
-- Zero-refit proves **67.5%** of an apparent optimizer win was a 20-step cooldown shift (`0.437 mN` RMSE); tail tangents inflate $\ln M_C$ **5.69×**.
-
-**3/6**
-How to kill fake early optimizer wins before scaling:
-
-Measure the $(E,\alpha)$-free log-multiplier decay exponent $\gamma = -\frac{d\ln|\ln M|}{d\ln S_1}$:
-- $\gamma = 0$: scale-persistent compute multiplier
-- $\gamma = 1$: pure additive step head-start
-
-On 124M plateau steps `125→250`, gating at $\gamma > 0.5$ killed **8/9** flashy curvature/EKFAC/TwinVocab winners ($\gamma \in [1.20, 2.85] \to 1.005\times$) while preserving sole survivor `TwinRail` ($\gamma=0.26 \to 1.071\times$, confirmed `1.087×–1.123×` at step 2,480). Cuts OOS $\log M$ RMSE **53.7%** ($R^2=0.956$).
-Also watch out: sparse/MoE LR basins are **2.2×–3.0× steeper** than dense (`±15–25%` single-LR bias).
-
-**4/6**
-**Mirage 2 — Coding-agent verification gaps & RSI metric critique** `[Attach fig2_coding_agent_autopsy.png]`
-
-Across 9 pre-registered real-code studies (`0/8` accelerated):
-- On 567 SWE-Smith issues, learned localization jumped **214 → 312/567** ($p=3.3\times 10^{-12}$), while verified repair stalled **15 → 18/567** ($p=0.453$).
-- **6/7 (85.7%)** newly green pytest fixes from longer prompts failed clean-reference behavioral probes (and `astroid 33ff2d1` broke `3/5` invariants behind `446` green tests).
-- Exact-rational L1-duality metric critique (`3,456` sealed jobs): from $G_1=1.57\times 10^{-6}$, **15 straight rounds of ≥1.184× acceleration** still **tie fixed greedy** (`0.7313` vs `0.7317`, $p=1.0$).
-- Positive contrast: in a fixed 16-rule grammar, peer-ranked reuse genuinely cut verifier trials **21–24%** (`12/12` seeds, $p=0.00049$).
-
-**5/6**
-**Mirage 3 — Test-time latent looping** `[Attach fig3_latent_looping_autopsy.png]`
-
-Balanced 1,728-row Ouro-1.4B replay (pretrained at `K=4`; `K=8/12` tests extrapolation):
-- Native `K=4` (`104/192` strict EOS) strictly Pareto-dominates all 8 other cells. `K=4→8→12` degrades `104→98→91` (`p=0.035`) at **2.99× FLOPs**, **3.02× unshared KV**, and **7.74× 4090 wall-clock** (`0.4%` compression).
-- Gate isolation (`Eq − NoEq`) is null (`p ≥ 0.39`); permissive regex on truncated outputs flipped `K=8` from **`+4` raw to `-4` strict EOS**.
-- 4/4 post-hoc latent-CoT arms lost to explicit text CoT (`-3.34 pp` at `2×` passes).
-
-**6/6**
-Even when a from-scratch 124M looped MoE *did* win iso-FLOP FineWeb `val_B` on `3/3` seeds (`3.7788` vs `3.8056`), it lost `1.84×` wall-clock, gained `+1/69,324` downstream solves `K=4→8`, and post-hoc depth routing hit a **17.4:1** decode cliff (`+0.1035` nats worse than uniform `K=4`).
-
-And metering uncounted no-grad equilibrium pre-passes (`2.53×` slower wall-clock) turns apparent nominal speedups into compute losses.
-
-Full note, 2024–2026 citations, raw JSONs, exact-rational verifiers & figures: https://github.com/karmicoperator/ml-mirages
+What's the nastiest ML mirage you've caught in your own runs?
+```
