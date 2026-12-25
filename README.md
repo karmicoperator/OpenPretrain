@@ -1,14 +1,14 @@
-# ML Mirages — The Open Pretraining Research Archive
+# OpenPretrain — The Open Pretraining Research Archive
 
 **Frontier labs have institutional memory. Open-source AI needs collective memory.**
 
 How many GPU hours have we spent independently discovering the same thing?
 
-ML Mirages is a shared archive of pretraining experiments, negative results, scaling failures and apparent gains that disappeared under closer testing.
+OpenPretrain is a shared archive of pretraining experiments, negative results, scaling failures and apparent gains that disappeared under closer testing.
 
 I’ll go first. I’m sharing **[23 pretraining experiments](experiments/README.md)** where a promising idea fell short, a gain faded with scale, or a measurement hid the real cost. Each result is an invitation to check the comparison, challenge it, or try it under different conditions.
 
-[Browse all 23 results](experiments/README.md) · [Submit an experiment](https://github.com/karmicoperator/ml-mirages/issues/new?template=experiment.yml) · [Read the research note](RESEARCH_NOTE.md)
+[Browse all 23 results](experiments/README.md) · [Submit an experiment](https://github.com/karmicoperator/OpenPretrain/issues/new?template=experiment.yml) · [Read the research note](RESEARCH_NOTE.md)
 
 ## Before you start another run
 
@@ -61,7 +61,7 @@ These commands recompute metrics from saved records on CPU. They do not retrain 
 
 What did you wish you’d known before launching your last training job? Share a failed run, a successful replication, a correction or a result that contradicts one here. Include the baseline and enough evidence for someone else to check the comparison.
 
-[Open a report](https://github.com/karmicoperator/ml-mirages/issues/new?template=experiment.yml) or [contribute a record by pull request](CONTRIBUTING.md).
+[Open a report](https://github.com/karmicoperator/OpenPretrain/issues/new?template=experiment.yml) or [contribute a record by pull request](CONTRIBUTING.md).
 
 ## Acknowledgments
 

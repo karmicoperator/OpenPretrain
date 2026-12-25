@@ -2,7 +2,7 @@
 
 A useful report lets another researcher decide whether to repeat your run, change one variable or try a different approach. Replications, improvements, null results and corrections are all welcome.
 
-**[Open an experiment report](https://github.com/karmicoperator/ml-mirages/issues/new?template=experiment.yml)** if you already have a write-up or logs. For a correction, link the original entry and explain which comparison changes.
+**[Open an experiment report](https://github.com/karmicoperator/OpenPretrain/issues/new?template=experiment.yml)** if you already have a write-up or logs. For a correction, link the original entry and explain which comparison changes.
 
 ## Contribute a record by pull request
 

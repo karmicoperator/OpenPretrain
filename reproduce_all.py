@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Master one-command reproduction script for `ml-mirages` (Open-Access Pretraining Autopsies).
+"""Master one-command reproduction script for `OpenPretrain` (Open-Access Pretraining Autopsies).
 
 Runs all 4 independent verification suites against bundled raw JSON/CSV/sealed records
 (including the 23-idea Pretraining Dead-End Atlas and exact-rational RSI L1-duality verifier),

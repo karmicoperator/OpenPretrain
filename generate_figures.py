@@ -452,7 +452,7 @@ def make_fig4():
     ax1 = fig.add_subplot(gs[0, 1])
 
     fig.suptitle(
-        "ML Mirages  /  The Open Pretraining Research Archive",
+        "OpenPretrain  /  The Open Pretraining Research Archive",
         fontsize=12.2, fontweight="bold", color=INK, y=0.985,
     )
 

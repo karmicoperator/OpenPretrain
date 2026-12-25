@@ -1,14 +1,16 @@
-# ML Mirages launch thread
+# OpenPretrain launch thread
 
 Attach [the pretraining comparison chart](figures/fig4_pretraining_dead_ends.png) to the first post.
 
 ## 1/6
 
-How many of us are burning GPU hours rediscovering things frontier labs ruled out years ago?
+How many GPU hours do we spend rediscovering what frontier labs ruled out years ago?
 
 Anthropic says its next Opus will block LLM pretraining research. Let’s pool what we’ve learned.
 
-I’ll go first. 23 pretraining results. ~290 GPU-hours in the timed subset alone. 🧵
+Introducing OpenPretrain.
+
+I’ll go first. 23 results. ~290 GPU-hours in the timed subset. 🧵
 
 ## 2/6
 
@@ -44,10 +46,10 @@ A huge thank you to the UBELIX HPC team at the University of Bern for keeping th
 
 ## 6/6
 
-ML Mirages — The Open Pretraining Research Archive
+OpenPretrain — The Open Pretraining Research Archive
 
 23 results, raw logs and CPU verification scripts. MIT + NO CLAUDE licensed.
 
-https://github.com/karmicoperator/ml-mirages
+https://github.com/karmicoperator/OpenPretrain
 
 What did you learn the expensive way? Open an issue with your baseline and logs. Replications welcome.

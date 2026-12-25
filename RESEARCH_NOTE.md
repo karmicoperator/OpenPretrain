@@ -1,4 +1,4 @@
-# ML Mirages: Empirical Autopsies of Pretraining Speedups, Self-Improving Coding Agents, and Latent-Depth Looping
+# OpenPretrain — Empirical Studies of Pretraining Speedups, Self-Improving Coding Agents, and Latent-Depth Looping
 
 **Author:** Max Amberg  
 **Date:** December 2026  

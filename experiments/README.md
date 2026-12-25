@@ -39,4 +39,4 @@ Each row compares a variant with its own control. A positive difference means hi
 
 ## Community reports
 
-[View submitted experiments](https://github.com/karmicoperator/ml-mirages/issues?q=is%3Aissue+%22%5BExperiment%5D%22+in%3Atitle) or [add a record](../CONTRIBUTING.md). Cite the row ID when reporting a replication and describe which conditions changed.
+[View submitted experiments](https://github.com/karmicoperator/OpenPretrain/issues?q=is%3Aissue+%22%5BExperiment%5D%22+in%3Atitle) or [add a record](../CONTRIBUTING.md). Cite the row ID when reporting a replication and describe which conditions changed.
