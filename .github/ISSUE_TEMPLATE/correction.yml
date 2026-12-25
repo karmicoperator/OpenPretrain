@@ -1,0 +1,23 @@
+name: Correct an archive entry
+description: Flag a mismatched baseline, missing log, incorrect number or verification error.
+title: "[Correction] "
+body:
+  - type: input
+    id: record
+    attributes:
+      label: Experiment ID, file or command
+      placeholder: "OP-21"
+    validations:
+      required: true
+  - type: textarea
+    id: observation
+    attributes:
+      label: What did you find?
+      description: Include the observed and expected results. Remove personal information, credentials and local paths.
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: How can we check it?
+      description: Link a record or give the steps to reproduce the problem.

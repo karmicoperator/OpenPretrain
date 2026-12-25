@@ -1,0 +1,195 @@
+[
+  {
+    "id": "OP-01",
+    "name": "Discrete Codebook / VQ (FCR)",
+    "control": "P4b base",
+    "records": [
+      "04_pretraining_dead_ends/data/lm_return/"
+    ]
+  },
+  {
+    "id": "OP-02",
+    "name": "Converged-KV Reuse (P7a)",
+    "control": "Anchored 12-layer model, seed 45",
+    "records": [
+      "04_pretraining_dead_ends/data/track1_p7_ckv_9000_s45.json",
+      "04_pretraining_dead_ends/data/track1_horizon300m_s45.json"
+    ]
+  },
+  {
+    "id": "OP-03",
+    "name": "Anderson-1 Secant Backprop",
+    "control": "Anchored 12-layer model",
+    "records": [
+      "04_pretraining_dead_ends/data/track1_p2_fineweb_3seed.json"
+    ]
+  },
+  {
+    "id": "OP-04",
+    "name": "Periodic Phantom Aliasing (K=6)",
+    "control": "Same checkpoint at depth 4",
+    "records": [
+      "01_pretraining_mirages/data/w2_runs.json"
+    ]
+  },
+  {
+    "id": "OP-05",
+    "name": "Sampled-K Alone (Unif 1..7)",
+    "control": "12-layer model",
+    "records": [
+      "04_pretraining_dead_ends/data/track1_p1_fineweb_3seed.json",
+      "04_pretraining_dead_ends/data/track1_phase0_3seed.json"
+    ]
+  },
+  {
+    "id": "OP-06",
+    "name": "Post-Hoc Depth Router (124M)",
+    "control": "Fixed depth 4",
+    "records": [
+      "03_latent_looping_autopsy/data/diff_router_ph2_s71.json"
+    ]
+  },
+  {
+    "id": "OP-07",
+    "name": "Shallow-KV Frozen to Layer-0",
+    "control": "SpiralLevy with full KV",
+    "records": [
+      "04_pretraining_dead_ends/data/track1_p8c_9k_s45.json",
+      "04_pretraining_dead_ends/data/track1_p8a_9k_s45.json"
+    ]
+  },
+  {
+    "id": "OP-08",
+    "name": "Spherical-Euler Clamping",
+    "control": "12-layer model",
+    "records": [
+      "04_pretraining_dead_ends/data/track1_p1_fineweb_3seed.json",
+      "04_pretraining_dead_ends/data/track1_phase0_3seed.json"
+    ]
+  },
+  {
+    "id": "OP-09",
+    "name": "Silent 3D-MoE ndim==2 Opt Bug",
+    "control": "Dense 12-layer model, multiple differences",
+    "records": [
+      "01_pretraining_mirages/data/w2_runs.json"
+    ]
+  },
+  {
+    "id": "OP-10",
+    "name": "Naive DeepSup on Looped LM",
+    "control": "P4b base",
+    "records": [
+      "04_pretraining_dead_ends/data/lm_return/"
+    ]
+  },
+  {
+    "id": "OP-11",
+    "name": "LoopRMSNorm Alone",
+    "control": "12-layer model",
+    "records": [
+      "04_pretraining_dead_ends/data/track1_p1_fineweb_3seed.json",
+      "04_pretraining_dead_ends/data/track1_phase0_3seed.json"
+    ]
+  },
+  {
+    "id": "OP-12",
+    "name": "Embedding-SOAP Precond.",
+    "control": "B3 WR46",
+    "records": [
+      "01_pretraining_mirages/data/m50_sweeps/m50_ablation_sweep1.json"
+    ]
+  },
+  {
+    "id": "OP-13",
+    "name": "Loop-muP Sandwich Norm",
+    "control": "B1 modern, learning rate 0.003",
+    "records": [
+      "01_pretraining_mirages/data/w2_runs.json"
+    ]
+  },
+  {
+    "id": "OP-14",
+    "name": "Coarse Wide8 vs Fine-26 MoE",
+    "control": "26 experts, seed 71",
+    "records": [
+      "01_pretraining_mirages/data/w2_runs.json"
+    ]
+  },
+  {
+    "id": "OP-15",
+    "name": "Negative-Schatten Matrix Opt",
+    "control": "Exact eigendecomposition",
+    "records": [
+      "01_pretraining_mirages/data/m50_sweeps/m50_sweep4_v4.json"
+    ]
+  },
+  {
+    "id": "OP-16",
+    "name": "Velocity-Routed PS-GQA",
+    "control": "U12A with DeltaLoRA",
+    "records": [
+      "04_pretraining_dead_ends/data/track1_p5_3k_s46.json"
+    ]
+  },
+  {
+    "id": "OP-17",
+    "name": "SD-Halt Confidence Exiting",
+    "control": "Same model at fixed depth 4",
+    "records": [
+      "04_pretraining_dead_ends/data/track1_p3b_fineweb_3seed.json"
+    ]
+  },
+  {
+    "id": "OP-18",
+    "name": "UltraMemPKM (+51M Params)",
+    "control": "18-layer X2Ultra",
+    "records": [
+      "01_pretraining_mirages/data/w2_runs.json"
+    ]
+  },
+  {
+    "id": "OP-19",
+    "name": "SoftMTP + CausalJEPA Aux",
+    "control": "Dense 12-layer model, seed 71",
+    "records": [
+      "01_pretraining_mirages/data/w2_runs.json"
+    ]
+  },
+  {
+    "id": "OP-20",
+    "name": "SelfProg-DeltaLoRA Fast Wts",
+    "control": "Same depth without self-programming",
+    "records": [
+      "01_pretraining_mirages/data/w2_runs.json"
+    ]
+  },
+  {
+    "id": "OP-21",
+    "name": "Weight sharing at longer horizons",
+    "control": "12-layer anchored model at 98M and 295M tokens",
+    "records": [
+      "04_pretraining_dead_ends/data/track1_confirm_n6_fresh.json",
+      "04_pretraining_dead_ends/data/track1_horizon300m_s45.json",
+      "04_pretraining_dead_ends/data/track1_horizon300m_s46.json",
+      "04_pretraining_dead_ends/data/track1_horizon300m_s47.json",
+      "04_pretraining_dead_ends/data/track1_horizon300m_s48.json"
+    ]
+  },
+  {
+    "id": "OP-22",
+    "name": "Functional-equivalence self-distillation",
+    "control": "Chance accuracy, 3.23%",
+    "records": [
+      "04_pretraining_dead_ends/data/fe_distill/"
+    ]
+  },
+  {
+    "id": "OP-23",
+    "name": "Vocabulary contribution to the toy model gain",
+    "control": "Backbone-only ablation",
+    "records": [
+      "04_pretraining_dead_ends/data/waveH2_vocab_toy_audit.json"
+    ]
+  }
+]

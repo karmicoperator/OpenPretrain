@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "Please cite the archive and include the experiment ID and commit you used."
+title: "OpenPretrain — The Open Pretraining Research Archive"
+type: software
+authors:
+  - given-names: Max
+    family-names: Amberg
+repository-code: "https://github.com/karmicoperator/OpenPretrain"
+license-url: "https://github.com/karmicoperator/OpenPretrain/blob/main/LICENSE"
+keywords:
+  - language models
+  - pretraining
+  - negative results
+  - reproducibility

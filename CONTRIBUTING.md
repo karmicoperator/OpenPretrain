@@ -2,14 +2,14 @@
 
 A useful report lets another researcher decide whether to repeat your run, change one variable or try a different approach. Replications, improvements, null results and corrections are all welcome.
 
-**[Open an experiment report](https://github.com/karmicoperator/OpenPretrain/issues/new?template=experiment.yml)** if you already have a write-up or logs. For a correction, link the original entry and explain which comparison changes.
+**[Open an experiment report](https://github.com/karmicoperator/OpenPretrain/issues/new?template=experiment.yml)** if you already have a write-up or logs. For a [correction](https://github.com/karmicoperator/OpenPretrain/issues/new?template=correction.yml), link the original entry and explain which comparison changes.
 
 ## Contribute a record by pull request
 
 1. Copy the template below into `experiments/<short-descriptive-name>/README.md`. Keep one question per record.
 2. Add sanitized logs alongside the record or link a stable snapshot. Include the control. Remove credentials, private examples, personal data and local paths. Share only material you can publish.
 3. Add a link under [Community reports](experiments/README.md#community-reports). If your result challenges an earlier one, link both and describe what changed.
-4. Open a pull request. Include the command or calculation you used to check the result. For changes to existing analyses, run the [relevant verifier](README.md#verify-locally).
+4. Open a pull request. Include the command or calculation you used to check the result. For changes to existing analyses, run the [relevant verifier](README.md#quick-start).
 
 ## Copyable template
 
@@ -36,3 +36,17 @@ If you know the hardware and allocation, add the GPU model, count and elapsed ti
 ## Review and reuse
 
 Reports start as observations. For inclusion, a reviewer should be able to trace the result to the logs, identify the baseline and understand the limits of the comparison. Flag missing evidence explicitly. Contributions to this archive use [MITNC-1.0](LICENSE). Link to externally licensed datasets instead of redistributing them here.
+
+## Maintain the experiment index
+
+Add community reports **below** the generated tables in [Community reports](experiments/README.md#community-reports). The original 23 IDs stay fixed so citations keep working.
+
+For corrections to those entries, edit [record metadata](experiments/records.json) or the [calculation](04_pretraining_dead_ends/verify_dead_ends.py) and regenerate both views.
+
+```bash
+python3 04_pretraining_dead_ends/verify_dead_ends.py
+python3 experiments/catalog.py
+python3 experiments/catalog.py --check
+```
+
+Review the Markdown and CSV changes together. The [verification workflow](.github/workflows/verify.yml) checks evidence paths, generated values and local documentation links, then runs all four studies on CPU.

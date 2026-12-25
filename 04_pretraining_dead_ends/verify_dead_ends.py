@@ -9,8 +9,7 @@ from __future__ import annotations
 
 import json
 from pathlib import Path
-
-import numpy as np
+from statistics import fmean
 
 HERE = Path(__file__).resolve().parent
 DATA = HERE / "data"
@@ -22,7 +21,7 @@ M50_SW6 = ROOT / "01_pretraining_mirages/data/m50_sweeps/m50_v6_true_parity_cruc
 
 
 def mean(xs):
-    return float(np.mean(xs))
+    return fmean(xs)
 
 
 def nll_of(arm_dict: dict, k: str = "4") -> float:
@@ -32,7 +31,7 @@ def nll_of(arm_dict: dict, k: str = "4") -> float:
 
 def main():
     print("=" * 88)
-    print("PART 4 VERIFICATION: OPEN-ACCESS PRETRAINING DEAD-END ATLAS (23 KILLED IDEAS)")
+    print("OpenPretrain | 23 experiments")
     print("=" * 88)
 
     w2 = json.loads(W2_RUNS.read_text())
@@ -194,14 +193,14 @@ def main():
         dict(name="SelfProg-DeltaLoRA Fast Wts", cat="Recurrence / Halting", dL_mN=deltalora_dL, note="3s NULL on LM (-26% on MLP toys)"),
     ]
 
-    print(f"\n[4A] 20 Direct Pretraining Dead Ends (Exact ΔL Penalty in mNats vs Matched FineWeb-10B Control):")
+    print("\nLoss differences vs. each control (millinats per token)")
     for i, row in enumerate(graveyard_bars, 1):
-        print(f"     {i:2d}. {row['name']:32s} | {row['dL_mN']:+7.1f} mN | {row['note']}")
+        print(f"     OP-{i:02d} {row['name']:32s} | {row['dL_mN']:+7.2f} mN | {row['note']}")
 
-    print(f"\n[4B] Structural & Horizon-Collapse Pretraining Dead Ends:")
-    print(f"     21. Functional-Equivalence Self-Distillation (FE-Distill): 0/{fe_n} learned (mean={fe_mean_acc:.2f}%, max={fe_max_acc:.2f}% vs 3.23% chance; step-1 grad up to {fe_max_grad:.1f})")
-    print(f"     22. Weight-Tying Horizon Shrinkage (P4b): {d98:+.1f} mN (98M tok, n=6) -> {d295:+.1f} mN (295M tok, n=4) = {tying_shrink_x:.2f}x shrink at {tying_wall_x:.2f}x slower wall-clock")
-    print(f"     23. Small-Model Vocab-Sector Toy Mirage: BBOnly={bb_dL:.2f} mN vs Dense={dn_dL:.2f} mN -> {vocab_share_pct:.1f}% of gain was in vocab; 4M wall-clock M_W={toy_mw_4m:.3f}x")
+    print("\nScale and diagnostic checks")
+    print(f"     OP-21 Weight sharing: {d98:+.1f} mN (98M tokens, n=6) -> {d295:+.1f} mN (295M tokens, n=4), {tying_wall_x:.2f}x the baseline time")
+    print(f"     OP-22 Self-distillation: mean {fe_mean_acc:.2f}% over {fe_n} trials, best {fe_max_acc:.2f}% vs 3.23% chance")
+    print(f"     OP-23 Vocabulary parameters accounted for {vocab_share_pct:.1f}% of the small model's gain")
     print(f"     (+) Spiral-Rotor K=64 drift = {spiral_drift:+.1f} mN | Helmholtz-Popov = {helmholtz_dL:+.1f} mN | DualScale-v6 = {dualscale_dL:+.1f} mN | Token-level oracle hindsight gap G* = {oracle_noise_g:.3f} nats")
 
     out = dict(

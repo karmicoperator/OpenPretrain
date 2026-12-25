@@ -1,0 +1,24 @@
+id,category,experiment,control,delta_nll_millinats,other_result,evidence
+OP-01,Architecture / KV,Discrete Codebook / VQ (FCR),P4b base,742.88,,04_pretraining_dead_ends/data/lm_return/
+OP-02,Architecture / KV,Converged-KV Reuse (P7a),"Anchored 12-layer model, seed 45",517.03,,04_pretraining_dead_ends/data/track1_p7_ckv_9000_s45.json | 04_pretraining_dead_ends/data/track1_horizon300m_s45.json
+OP-03,Recurrence / Halting,Anderson-1 Secant Backprop,Anchored 12-layer model,487.67,,04_pretraining_dead_ends/data/track1_p2_fineweb_3seed.json
+OP-04,Recurrence / Halting,Periodic Phantom Aliasing (K=6),Same checkpoint at depth 4,416.27,,01_pretraining_mirages/data/w2_runs.json
+OP-05,Recurrence / Halting,Sampled-K Alone (Unif 1..7),12-layer model,113.59,,04_pretraining_dead_ends/data/track1_p1_fineweb_3seed.json | 04_pretraining_dead_ends/data/track1_phase0_3seed.json
+OP-06,Recurrence / Halting,Post-Hoc Depth Router (124M),Fixed depth 4,103.53,,03_latent_looping_autopsy/data/diff_router_ph2_s71.json
+OP-07,Architecture / KV,Shallow-KV Frozen to Layer-0,SpiralLevy with full KV,68.50,,04_pretraining_dead_ends/data/track1_p8c_9k_s45.json | 04_pretraining_dead_ends/data/track1_p8a_9k_s45.json
+OP-08,Recurrence / Halting,Spherical-Euler Clamping,12-layer model,59.72,,04_pretraining_dead_ends/data/track1_p1_fineweb_3seed.json | 04_pretraining_dead_ends/data/track1_phase0_3seed.json
+OP-09,Optimizer / Aux,Silent 3D-MoE ndim==2 Opt Bug,"Dense 12-layer model, multiple differences",54.36,,01_pretraining_mirages/data/w2_runs.json
+OP-10,Recurrence / Halting,Naive DeepSup on Looped LM,P4b base,48.78,,04_pretraining_dead_ends/data/lm_return/
+OP-11,Recurrence / Halting,LoopRMSNorm Alone,12-layer model,48.80,,04_pretraining_dead_ends/data/track1_p1_fineweb_3seed.json | 04_pretraining_dead_ends/data/track1_phase0_3seed.json
+OP-12,Optimizer / Aux,Embedding-SOAP Precond.,B3 WR46,44.94,,01_pretraining_mirages/data/m50_sweeps/m50_ablation_sweep1.json
+OP-13,Architecture / KV,Loop-muP Sandwich Norm,"B1 modern, learning rate 0.003",35.99,,01_pretraining_mirages/data/w2_runs.json
+OP-14,Architecture / KV,Coarse Wide8 vs Fine-26 MoE,"26 experts, seed 71",20.96,,01_pretraining_mirages/data/w2_runs.json
+OP-15,Optimizer / Aux,Negative-Schatten Matrix Opt,Exact eigendecomposition,18.94,,01_pretraining_mirages/data/m50_sweeps/m50_sweep4_v4.json
+OP-16,Architecture / KV,Velocity-Routed PS-GQA,U12A with DeltaLoRA,17.98,,04_pretraining_dead_ends/data/track1_p5_3k_s46.json
+OP-17,Recurrence / Halting,SD-Halt Confidence Exiting,Same model at fixed depth 4,14.36,,04_pretraining_dead_ends/data/track1_p3b_fineweb_3seed.json
+OP-18,Architecture / KV,UltraMemPKM (+51M Params),18-layer X2Ultra,12.76,,01_pretraining_mirages/data/w2_runs.json
+OP-19,Optimizer / Aux,SoftMTP + CausalJEPA Aux,"Dense 12-layer model, seed 71",1.59,,01_pretraining_mirages/data/w2_runs.json
+OP-20,Recurrence / Halting,SelfProg-DeltaLoRA Fast Wts,Same depth without self-programming,0.27,,01_pretraining_mirages/data/w2_runs.json
+OP-21,Weight sharing,Weight sharing at longer horizons,12-layer anchored model at 98M and 295M tokens,,Loss advantage fell from 25.3 to 6.6 millinats. Runtime was 1.91× the control.,04_pretraining_dead_ends/data/track1_confirm_n6_fresh.json | 04_pretraining_dead_ends/data/track1_horizon300m_s45.json | 04_pretraining_dead_ends/data/track1_horizon300m_s46.json | 04_pretraining_dead_ends/data/track1_horizon300m_s47.json | 04_pretraining_dead_ends/data/track1_horizon300m_s48.json
+OP-22,Distillation,Functional-equivalence self-distillation,"Chance accuracy, 3.23%",,Mean accuracy was 0.59% across 30 trials. Best accuracy was 3.33%.,04_pretraining_dead_ends/data/fe_distill/
+OP-23,Scale,Vocabulary contribution to the toy model gain,Backbone-only ablation,,Vocabulary parameters accounted for 97.4% of the gain.,04_pretraining_dead_ends/data/waveH2_vocab_toy_audit.json
