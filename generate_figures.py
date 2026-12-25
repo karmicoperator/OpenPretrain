@@ -452,7 +452,7 @@ def make_fig4():
     ax1 = fig.add_subplot(gs[0, 1])
 
     fig.suptitle(
-        "Figure 4 — Open-Access Pretraining Dead-End Atlas: 20+ Hyped Ideas Killed Head-to-Head on FineWeb-10B",
+        "ML Mirages  /  The Open Pretraining Research Archive",
         fontsize=12.2, fontweight="bold", color=INK, y=0.985,
     )
 
@@ -469,14 +469,14 @@ def make_fig4():
     ax0.set_xticklabels(["0.5", "1", "5", "15", "50", "150", "500"])
     for i, r in enumerate(rows):
         v = max(r["dL_mN"], 0.25)
-        note = r["note"].replace("destroys continuous bf16 bandwidth", "breaks bf16 bandwidth")
+        note = r["note"].replace("3s;", "3 seeds,").replace("destroys continuous bf16 bandwidth", "vs. P4b base")
         lbl = f"+{r['dL_mN']:.1f} mN ({note})" if r["dL_mN"] >= 1.0 else f"+{r['dL_mN']:.2f} mN ({note})"
         ax0.text(v * 1.16, i, lbl, va="center", ha="left", fontsize=7.1, color=INK,
                  fontweight="bold" if r["dL_mN"] >= 100 or r["dL_mN"] < 2.0 else "normal")
     ax0.set_yticks(y)
     ax0.set_yticklabels([r["name"] for r in rows], fontsize=8.0)
-    ax0.set_xlabel("Validation NLL penalty vs. matched control (+mNats, log scale; higher = worse)")
-    ax0.set_title("A. 16 Direct Pretraining Failures & Null Results (Raw FineWeb-10B JSONs)")
+    ax0.set_xlabel("Extra validation loss vs. control (millinats per token, log scale)")
+    ax0.set_title("Validation loss across 16 pretraining comparisons")
     ax0.xaxis.grid(True, color=GRID, lw=0.7)
     ax0.set_axisbelow(True)
     # Custom legend for categories
@@ -484,31 +484,25 @@ def make_fig4():
     handles = [Patch(facecolor=c, label=k, alpha=0.9) for k, c in cat_colors.items()]
     ax0.legend(handles=handles, frameon=False, fontsize=7.6, loc="lower right")
 
-    # Panel B: 3 Structural / Horizon-Collapse Traps (normalized % mirage / failure impact)
+    # Each check has a different denominator. Show the measurements separately.
     fe = m4["fe_distill"]
     wt = m4["weight_tying_shrinkage"]
     vt = m4["vocab_toy_mirage"]
-    traps = [
-        ("Small-Model Vocab\nToy Artifact\n(91% embed params)", vt["vocab_share_pct"], RED,
-         f"{vt['vocab_share_pct']:.1f}% of gain\nin vocab only\n(BBOnly −2.8 mN;\n4M M_W=0.91×)"),
-        ("FE-Distill Self-\nDistillation Failure\n(n=30 runs)", 100.0, RED,
-         f"0 / {fe['n']} learned\n(mean {fe['mean_acc_pct']:.2f}% vs\n3.23% chance;\ngrads up to {fe['max_step1_grad']:.0f})"),
-        ("124M Early-Step\nCurvature Mirages\n(γ > 0.5 gate)", 8.0 / 9.0 * 100.0, AMBER,
-         "8 / 9 early winners\n(EKFAC/SOAP/Polar)\ncollapsed to ≤1.005×\nby step 2,480"),
-        ("Weight-Tying Gain\nLost 98M→295M Tok\n(P4b vs U12A)", (1.0 - wt["dL_295M_mN"] / wt["dL_98M_mN"]) * 100.0, NAVY,
-         f"{(1.0 - wt['dL_295M_mN']/wt['dL_98M_mN'])*100:.1f}% vanished\n(−25.3→−6.6 mN,\n3.84× shrink at\n1.91× wall-clock)"),
+    checks = [
+        ("Vocabulary effects", f"{vt['vocab_share_pct']:.1f}% of the gain came from vocabulary parameters.\nThey accounted for 91% of the small model.", RED),
+        ("Self-distillation", f"Across {fe['n']} trials, mean accuracy was {fe['mean_acc_pct']:.2f}%.\nChance was {fe['chance_pct']:.2f}%. The best trial reached {fe['max_acc_pct']:.2f}%.", RED),
+        ("Early optimizer gains", "By step 2,480, eight of nine early leaders showed\na speedup of 0.5% or less.", AMBER),
+        ("Weight sharing", f"The lead fell from {-wt['dL_98M_mN']:.1f} to {-wt['dL_295M_mN']:.1f} millinats as the budget\ngrew from 98M to 295M tokens. Training took {wt['wall_x']:.2f}× as long.", NAVY),
     ]
-    xp = np.arange(len(traps))
-    ax1.bar(xp, [t[1] for t in traps], color=[t[2] for t in traps], width=0.58, alpha=0.90)
-    for i, (_, val, col, desc) in enumerate(traps):
-        ax1.text(i, val + 2.5, desc, ha="center", va="bottom", fontsize=7.2, color=INK, fontweight="bold")
-    ax1.set_xticks(xp)
-    ax1.set_xticklabels([t[0] for t in traps], fontsize=7.5)
-    ax1.set_ylim(0, 134)
-    ax1.set_ylabel("Failure / illusion share (%)")
-    ax1.set_title("B. 4 Horizon-Collapse & Toy-Scale Traps")
-    ax1.yaxis.grid(True, color=GRID, lw=0.7)
-    ax1.set_axisbelow(True)
+    ax1.set_axis_off()
+    ax1.set_title("Four checks before scaling up", loc="left")
+    for i, (label, body, color) in enumerate(checks):
+        top = 0.97 - i * 0.245
+        ax1.plot([0, 1], [top, top], transform=ax1.transAxes, color=GRID, lw=1)
+        ax1.text(0, top - 0.04, label, transform=ax1.transAxes, va="top",
+                 fontsize=10.5, color=color, fontweight="bold")
+        ax1.text(0, top - 0.11, body, transform=ax1.transAxes, va="top",
+                 fontsize=9, linespacing=1.5, color=INK)
 
     fig.subplots_adjust(left=0.16, right=0.985, top=0.89, bottom=0.12)
     fig.savefig(FIGS / "fig4_pretraining_dead_ends.png")

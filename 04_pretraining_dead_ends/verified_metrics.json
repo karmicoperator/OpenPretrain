@@ -101,7 +101,7 @@
       "name": "SD-Halt Confidence Exiting",
       "cat": "Recurrence / Halting",
       "dL_mN": 14.359999999999928,
-      "note": "3s vs own K=4; JS AUROC=0.566"
+      "note": "3 seeds vs own K=4, phase 0 JS AUROC=0.572"
     },
     {
       "name": "UltraMemPKM (+51M Params)",

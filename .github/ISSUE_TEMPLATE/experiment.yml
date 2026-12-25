@@ -1,0 +1,63 @@
+name: Share a pretraining experiment
+description: Report a new result, replication, or counterexample with evidence.
+title: "[Experiment] "
+body:
+  - type: markdown
+    attributes:
+      value: "Use one report per comparison. Please remove credentials, private data and local paths before sharing logs."
+  - type: textarea
+    id: hypothesis
+    attributes:
+      label: "Hypothesis"
+      description: "What did you expect to improve?"
+    validations:
+      required: true
+  - type: textarea
+    id: model
+    attributes:
+      label: "Model size"
+      description: "Include architecture and parameter counts."
+    validations:
+      required: true
+  - type: textarea
+    id: dataset
+    attributes:
+      label: "Dataset"
+      description: "Include version, split and tokenizer."
+    validations:
+      required: true
+  - type: textarea
+    id: tokens
+    attributes:
+      label: "Token budget"
+      description: "Give tokens per run and any early stopping."
+    validations:
+      required: true
+  - type: textarea
+    id: baseline
+    attributes:
+      label: "Baseline"
+      description: "Which control did you use? What changed and what stayed fixed?"
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: "Result"
+      description: "Give both values, metric direction, seeds and limits of the comparison."
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: "Raw logs"
+      description: "Link sanitized evidence for both arms and explain how to check the result."
+    validations:
+      required: true
+  - type: textarea
+    id: compute
+    attributes:
+      label: "Compute and follow-up"
+      description: "Optional. Include GPU model, count, elapsed time and what you would test next."
+    validations:
+      required: false

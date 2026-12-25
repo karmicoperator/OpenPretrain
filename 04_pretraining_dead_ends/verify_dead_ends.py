@@ -188,7 +188,7 @@ def main():
         dict(name="Coarse Wide8 vs Fine-26 MoE", cat="Architecture / KV", dL_mN=wide8_dL, note="124M val_B at matched params/FLOPs"),
         dict(name="Negative-Schatten Matrix Opt", cat="Optimizer / Aux", dL_mN=neg_schatten_dL, note="Amplifies gradient spectral noise"),
         dict(name="Velocity-Routed PS-GQA", cat="Architecture / KV", dL_mN=psgqa_dL, note="2× slower (+39.6 vs P4b)"),
-        dict(name="SD-Halt Confidence Exiting", cat="Recurrence / Halting", dL_mN=sdhalt_dL, note="3s vs own K=4; JS AUROC=0.566"),
+        dict(name="SD-Halt Confidence Exiting", cat="Recurrence / Halting", dL_mN=sdhalt_dL, note=f"3 seeds vs own K=4, phase 0 JS AUROC={js_auroc:.3f}"),
         dict(name="UltraMemPKM (+51M Params)", cat="Architecture / KV", dL_mN=ultramem_dL, note="-9% slower; beaten by n-gram+MoE"),
         dict(name="SoftMTP + CausalJEPA Aux", cat="Optimizer / Aux", dL_mN=softmtp_dL, note="NULL gain at -34% wall throughput"),
         dict(name="SelfProg-DeltaLoRA Fast Wts", cat="Recurrence / Halting", dL_mN=deltalora_dL, note="3s NULL on LM (-26% on MLP toys)"),

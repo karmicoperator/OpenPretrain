@@ -2,7 +2,7 @@
 
 **Author:** Max Amberg  
 **Date:** December 2026  
-**Code & Raw Evidence:** [`reproduce_all.py`](reproduce_all.py) (recomputes every number and figure locally from bundled raw JSON/CSV/sealed records in ~20s on CPU)
+**Code & Raw Evidence:** [`reproduce_all.py`](reproduce_all.py) (checks the archived comparisons and recreates four figures from saved records on CPU)
 
 ---
 
@@ -135,7 +135,7 @@ Labs routinely publish winning architectures while keeping failed ablations priv
 | **Recurrence / Halting** | Post-hoc depth router (`DiffRouter`, 124M iso-FLOP) | **`+103.5 mN`** | `17.4:1` decode cliff when exiting below training depth |
 | **Recurrence / Halting** | Spherical-Euler clamping (`1C`, 3s) / `LoopRMSNorm` (`C2`, 3s) | **`+59.7 mN`** / **`+48.8 mN`** | Both explode at `K=64` (`7.36` / `6.14` nats) without prelude anchoring |
 | **Recurrence / Halting** | Naive deep supervision (`DeepSup`, 3 seeds) | **`+48.8 mN`** | Forces pass 1 into premature LM-head readout |
-| **Recurrence / Halting** | `SD-Halt` confidence exiting (`P3c`, 3 seeds) & `JS`-BSR | **`+14.4 mN`** (`JS` AUROC `0.566`) | Token-level oracle gain (`G* = 0.318` nats) is hindsight selection noise |
+| **Recurrence / Halting** | `SD-Halt` confidence exiting (`P3c`, 3 seeds) & `JS`-BSR | **`+14.4 mN`** (phase 0 `JS_4_1` AUROC `0.572`, mean over 3 seeds) | Token-level oracle gain (`G* = 0.318` nats) is hindsight selection noise |
 | **Recurrence / Halting** | `Helmholtz-Popov` (`+6.1 mN`), `Spiral-Rotor` (`+300 mN` `K=64` drift), & `SelfProg-DeltaLoRA` fast weights | **`+0.3 mN` (NULL)** (3 seeds) | Fast weights cut MSE `-26%` on MLP toys, add `0.000` on real FineWeb LM |
 | **Optimizer / Aux** | Silent 3D-MoE optimizer bug (`p.ndim==2` + `wd=0.05` embeds, 3s) | **`+54.4 mN`** | Silently skips NorMuon on 3D MoE tensors & decays sparse tables |
 | **Optimizer / Aux** | Embedding-SOAP (`A3`) / Neg-Schatten (`F6`) / DualScale (`P5`) | **`+44.9` / `+18.9` / `+10.7 mN`** | Second-order Kronecker hurts sparse embeddings; negative Schatten amplifies noise |
