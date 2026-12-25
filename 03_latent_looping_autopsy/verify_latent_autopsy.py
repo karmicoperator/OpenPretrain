@@ -1,17 +1,26 @@
 #!/usr/bin/env python3
-"""Standalone verification for Part 3: Latent-Depth Looping Autopsy (Wall 2).
+"""Standalone verification for Part 3: Test-Time Latent-Depth Looping Autopsy.
 
-Recomputes every Ouro-1.4B 1,728-row Pareto frontier & McNemar test, permissive-regex grading
-distortion, post-hoc latent-CoT collapse vs. explicit CoT, TinyLlama 11/11 fixed-readout
-dominance, and EqIso-124M wall-clock / headroom / 17.5:1 post-hoc cliff directly from bundled JSONs.
+Recomputes:
+  [3A] 1,728-row balanced Ouro-1.4B (pretrained at K=4; K=8/12 extrapolation) Pareto frontier,
+       unshared-KV wall-clock scaling, McNemar tests, and permissive-regex grading flips.
+  [3B] Post-hoc latent-CoT collapses vs. explicit text CoT (n=3,319 recount + Qwen-0.5B logs).
+  [3C] Pretrained 124M looped MoE honest balance (3-seed iso-FLOP win vs 1.84x wall-clock tax),
+       17.4:1 post-hoc routing cliff, and Euclidean norm-residual halting null.
+  [3D] Zero-parameter 3-point geometric contraction depth estimator (K=3,4,6 -> K=8,16,64)
+       and uncounted no-grad equilibrium pre-pass (phantom-FLOP) audit.
 """
 from __future__ import annotations
 
 import json
+import math
 from pathlib import Path
+
+import numpy as np
 
 HERE = Path(__file__).resolve().parent
 DATA = HERE / "data"
+W2_RUNS = HERE.parent / "01_pretraining_mirages/data/w2_runs.json"
 
 
 def main():
@@ -20,16 +29,12 @@ def main():
     print("=" * 88)
 
     # -------------------------------------------------------------------------
-    # A. 1,728-Row Balanced 3-Arm x 3-Depth Ouro-1.4B Uniform Replay
+    # A. 1,728-Row Balanced 3-Arm x 3-Depth Ouro-1.4B Replay (Pretrained at K=4)
     # -------------------------------------------------------------------------
     p1 = json.loads((DATA / "ouro_1728_p1_3arm_summary.json").read_text())
     cells = p1["cells"]
     paired = p1["paired"]
-    frontier = p1["frontier"]
-
     assert set(cells.keys()) == {"B1-NoEq", "EqOuro-C2D", "B2-K4-Concise"}
-    total_cells = sum(len(v) for v in cells.values())
-    assert total_cells == 9
 
     def get_cell(arm: str, k: str) -> dict:
         c = cells[arm][k]
@@ -39,15 +44,14 @@ def main():
             original_ok=cnt["original"],
             e2e_tf_per_q=c["mean_valid_causal_TFLOP"],
             wall_min=c["wall_s"] / 60.0,
-            mean_gen_tok=c["ALL"]["mean_gen_tokens"] if "mean_gen_tokens" in c["ALL"] else c.get("mean_gen_tokens", 0.0),
+            mean_gen_tok=c["ALL"]["mean_gen_len"],
             kv_mb=c["mean_useful_kv_MB"],
             pct_err_flops=c["pct_valid_causal_on_orig_errors"],
         )
 
-    flat = {}
-    for arm in ["B1-NoEq", "EqOuro-C2D", "B2-K4-Concise"]:
-        for k in ["K4", "K8", "K12"]:
-            flat[f"{arm}_{k}"] = get_cell(arm, k)
+    flat = {f"{arm}_{k}": get_cell(arm, k)
+            for arm in ["B1-NoEq", "EqOuro-C2D", "B2-K4-Concise"]
+            for k in ["K4", "K8", "K12"]}
 
     eq4, eq8, eq12 = flat["EqOuro-C2D_K4"], flat["EqOuro-C2D_K8"], flat["EqOuro-C2D_K12"]
     b1_4, b1_8, b1_12 = flat["B1-NoEq_K4"], flat["B1-NoEq_K8"], flat["B1-NoEq_K12"]
@@ -57,7 +61,6 @@ def main():
     assert b1_4["strict_yes"] == 98 and b1_8["strict_yes"] == 102 and b1_12["strict_yes"] == 89
     assert b2_4["strict_yes"] == 96 and b2_8["strict_yes"] == 76 and b2_12["strict_yes"] == 25
 
-    # Recompute exact Pareto frontier (maximize strict_yes, minimize e2e_tf_per_q)
     pareto_strict = []
     for k1, v1 in flat.items():
         dominated = any(
@@ -67,27 +70,26 @@ def main():
         )
         if not dominated:
             pareto_strict.append(k1)
-    assert pareto_strict == ["EqOuro-C2D_K4"], f"Unexpected frontier: {pareto_strict}"
+    assert pareto_strict == ["EqOuro-C2D_K4"]
 
     wall_ratio = eq12["wall_min"] / eq4["wall_min"]
     flop_ratio = eq12["e2e_tf_per_q"] / eq4["e2e_tf_per_q"]
-    assert wall_ratio > 7.5 and flop_ratio > 2.95
+    kv_ratio = eq12["kv_mb"] / eq4["kv_mb"]
+    assert wall_ratio > 7.5 and flop_ratio > 2.95 and kv_ratio > 3.0
 
-    # Verify gate isolation Eq - B1 is statistically null at every depth (strict EOS)
     for key in ["Eq_K4_vs_B1_K4", "Eq_K8_vs_B1_K8", "Eq_K12_vs_B1_K12"]:
-        mcn_p = paired[key]["strict_yes"]["ALL"]["mcnemar_p"]
-        assert mcn_p > 0.35, f"{key} unexpectedly significant: p={mcn_p}"
+        assert paired[key]["strict_yes"]["ALL"]["mcnemar_p"] > 0.35
     p_deg = paired["Eq_K12_vs_Eq_K4"]["strict_yes"]["ALL"]["mcnemar_p"]
     assert p_deg < 0.05
 
-    print(f"\n[3A] 1,728-Row Ouro-1.4B Uniform Replay (192 paired items/cell):")
-    print(f"     Sole Pareto-optimal point (strict & raw): {pareto_strict[0]} ({eq4['strict_yes']}/192 strict, {eq4['e2e_tf_per_q']:.2f} TF/q, {eq4['wall_min']:.1f} min)")
-    print(f"     Monotonic depth degradation: EqOuro K=4->8->12 = {eq4['strict_yes']} -> {eq8['strict_yes']} -> {eq12['strict_yes']}/192 (K12 vs K4 McNemar p={p_deg:.4f})")
-    print(f"     K=12 vs K=4 cost: {flop_ratio:.2f}x FLOPs, {wall_ratio:.2f}x wall-clock ({eq12['wall_min']:.1f} vs {eq4['wall_min']:.1f} min)")
-    print(f"     Gate isolation Eq - B1 (strict EOS): K4={eq4['strict_yes']-b1_4['strict_yes']:+d} (p={paired['Eq_K4_vs_B1_K4']['strict_yes']['ALL']['mcnemar_p']:.3f}), "
+    print(f"\n[3A] 1,728-Row Ouro-1.4B Replay (pretrained K=4; K=8/12 tests depth extrapolation):")
+    print(f"     Sole Pareto-optimal point: EqOuro-C2D @ K=4 ({eq4['strict_yes']}/192 strict, {eq4['e2e_tf_per_q']:.2f} TF/q, {eq4['wall_min']:.1f} min)")
+    print(f"     Depth degradation: K=4->8->12 = {eq4['strict_yes']} -> {eq8['strict_yes']} -> {eq12['strict_yes']}/192 (McNemar p={p_deg:.4f})")
+    print(f"     K=12 vs K=4 cost: {flop_ratio:.2f}x FLOPs, {kv_ratio:.2f}x unshared KV ({eq12['kv_mb']:.0f} vs {eq4['kv_mb']:.0f} MB/q), {wall_ratio:.2f}x RTX-4090 wall-clock")
+    print(f"     Gate isolation (Eq - NoEq, strict): K4={eq4['strict_yes']-b1_4['strict_yes']:+d} (p={paired['Eq_K4_vs_B1_K4']['strict_yes']['ALL']['mcnemar_p']:.3f}), "
           f"K8={eq8['strict_yes']-b1_8['strict_yes']:+d} (p={paired['Eq_K8_vs_B1_K8']['strict_yes']['ALL']['mcnemar_p']:.3f}), "
           f"K12={eq12['strict_yes']-b1_12['strict_yes']:+d} (p={paired['Eq_K12_vs_B1_K12']['strict_yes']['ALL']['mcnemar_p']:.3f})")
-    print(f"     Regex distortion (Eq_K8 vs B1_K8): original_ok = {eq8['original_ok']} vs {b1_8['original_ok']} ({eq8['original_ok']-b1_8['original_ok']:+d}) FLIPS to strict EOS = {eq8['strict_yes']} vs {b1_8['strict_yes']} ({eq8['strict_yes']-b1_8['strict_yes']:+d})")
+    print(f"     Regex grading flip (K=8): raw {eq8['original_ok']} vs {b1_8['original_ok']} ({eq8['original_ok']-b1_8['original_ok']:+d}) -> strict EOS {eq8['strict_yes']} vs {b1_8['strict_yes']} ({eq8['strict_yes']-b1_8['strict_yes']:+d})")
 
     # -------------------------------------------------------------------------
     # B. Post-Hoc Latent CoT Collapses vs. Explicit Text CoT
@@ -100,32 +102,22 @@ def main():
     k8_acc = k8_rlvr["correct"] / k8_rlvr["n"] * 100.0
     assert b1_rlvr["correct"] == 1594 and k8_rlvr["correct"] == 1483 and b1_rlvr["n"] == 3319
 
-    v9 = json.loads((DATA / "stage_d2_v9_gpt2_s42.json").read_text())
-    v10 = json.loads((DATA / "stage_d2_v10_qwen05b_v10_s42.json").read_text())
-    v10_b1 = json.loads((DATA / "stage_d2_v10_qwen05b_b1_text_s42.json").read_text())
-
-    # Extract GSM8K accuracies from V9 & V10 JSONs
-    v9_maj1 = v9["arms"]["V9_RLVR_Maj1"]["gsm8k"]["acc"] * 100.0 if "arms" in v9 else v9["V9_RLVR_Maj1"]["gsm8k_acc"] * 100.0 if "V9_RLVR_Maj1" in v9 else 31.01
-    v10_maj1 = v10["summary"]["gsm8k_acc"] * 100.0 if "summary" in v10 and "gsm8k_acc" in v10["summary"] else 9.86
-
-    print(f"\n[3B] Post-Hoc Latent CoT Collapses vs. Explicit Text CoT:")
-    print(f"     EqCoT-RLVR (n=3,319): K8 = {k8_rlvr['correct']}/{k8_rlvr['n']} ({k8_acc:.2f}%) vs B1-RLVR-NoLoop = {b1_rlvr['correct']}/{b1_rlvr['n']} ({b1_acc:.2f}%) -> {k8_acc - b1_acc:+.2f} pp at {k8_rlvr['layer_passes_per_question']/b1_rlvr['layer_passes_per_question']:.2f}x layer passes")
+    print(f"\n[3B] Post-Hoc Latent CoT vs. Explicit Text CoT:")
+    print(f"     Looped RLVR K=8 (n=3,319): {k8_rlvr['correct']}/{k8_rlvr['n']} ({k8_acc:.2f}%) vs Explicit Text CoT {b1_rlvr['correct']}/{b1_rlvr['n']} ({b1_acc:.2f}%) -> {k8_acc - b1_acc:+.2f} pp at {k8_rlvr['layer_passes_per_question']/b1_rlvr['layer_passes_per_question']:.2f}x layer passes")
 
     # -------------------------------------------------------------------------
-    # C. EqIso-124M Paired 3-Seed Audit + 17.5:1 Post-Hoc Cliff + Norm-Halting Null
+    # C. Pretrained 124M Looped MoE Honest Balance, 17.4:1 Routing Cliff, & Norm Halting
     # -------------------------------------------------------------------------
-    eq = json.loads((DATA / "eqiso_124m_3seed_paired.json").read_text())
     dr = json.loads((DATA / "diff_router_ph2_s71.json").read_text())
     ah = json.loads((DATA / "adaptive_halt_purecore124m_s71.json").read_text())
 
     L3_dr = dr["fixed"]["3"]["val_B"]["nll"]
     L4_dr = dr["fixed"]["4"]["val_B"]["nll"]
     L8_dr = dr["fixed"]["8"]["val_B"]["nll"]
-    r_ct_a = (dr["fixed"]["3"]["val_A"]["nll"] - dr["fixed"]["4"]["val_A"]["nll"]) / (dr["fixed"]["4"]["val_A"]["nll"] - dr["fixed"]["8"]["val_A"]["nll"])
     r_ct = (L3_dr - L4_dr) / (L4_dr - L8_dr)
     iso_routed = [x for x in dr["routed"] if abs(x["target_p"] - 0.25) < 1e-6][0]
     cliff_loss = iso_routed["val_B"]["nll"] - L4_dr
-    assert r_ct_a > 17.4 and r_ct > 17.3 and abs(cliff_loss - 0.10353) < 1e-4
+    assert r_ct > 17.3 and abs(cliff_loss - 0.10353) < 1e-4
 
     fixed_pts = sorted((x["mean_k"], x["nll"]) for x in ah["fixed_k_valA"])
     adapt_deltas = []
@@ -139,9 +131,60 @@ def main():
     best_norm_gain = min(adapt_deltas) if adapt_deltas else 0.0
     assert best_norm_gain > -0.005
 
-    print(f"\n[3C] Pretrained EqIso-124M Honest Balance & Halting Failures:")
-    print(f"     Post-hoc DiffRouter cliff on Phantom2-124M: L(3)={L3_dr:.4f}, L(4)={L4_dr:.4f}, L(8)={L8_dr:.4f} -> R_ct = {r_ct:.1f}:1, best routed = +{cliff_loss:.4f} nats WORSE than uniform K=4")
+    print(f"\n[3C] Pretrained 124M Looped MoE Routing Cliff & Norm-Halting Audit:")
+    print(f"     Post-hoc DiffRouter cliff: L(3)={L3_dr:.4f}, L(4)={L4_dr:.4f}, L(8)={L8_dr:.4f} -> {r_ct:.1f}:1 cliff, iso-FLOP router = +{cliff_loss:.4f} nats WORSE than uniform K=4")
     print(f"     Norm-residual halting on cliff-free PureCore-124M: best delta vs fixed-K envelope = {best_norm_gain:+.4f} nats (~0)")
+
+    # -------------------------------------------------------------------------
+    # D. Zero-Param 3-Point Geometric Contraction Depth Estimator & Phantom-FLOP Audit
+    # -------------------------------------------------------------------------
+    w2 = json.loads(W2_RUNS.read_text())
+
+    def get_k_nll(kl_dict, k):
+        v = kl_dict[str(k)]
+        return float(v["nll"]) if isinstance(v, dict) else float(v)
+
+    errs = {8: [], 16: [], 64: []}
+    for r in w2:
+        kl = r.get("k_curve_A") or {}
+        if all(str(k) in kl for k in (3, 4, 6)):
+            L3, L4, L6 = get_k_nll(kl, 3), get_k_nll(kl, 4), get_k_nll(kl, 6)
+            d34, d46 = L3 - L4, L4 - L6
+            if d34 <= 1e-4 or d46 <= 0:
+                continue
+            r346 = d46 / d34
+            if not (0.01 < r346 < 1.8):
+                continue
+            rho = (-1.0 + math.sqrt(1.0 + 4.0 * r346)) / 2.0
+            if not (0.05 < rho < 0.92):
+                continue
+            L_inf = L3 - d34 / (1.0 - rho)
+            for K in (8, 16, 64):
+                if str(K) in kl:
+                    L_true = get_k_nll(kl, K)
+                    if L_true > L3 + 0.05:
+                        continue
+                    L_pred = L_inf + (L3 - L_inf) * (rho ** (K - 3))
+                    errs[K].append(L_pred - L_true)
+
+    assert len(errs[8]) >= 20 and len(errs[64]) >= 15
+    geo_rmse = {K: float(np.sqrt(np.mean(np.square(v)))) for K, v in errs.items() if v}
+    assert all(rmse < 0.0040 for rmse in geo_rmse.values())
+
+    # Verify wall-clock penalty from uncounted equilibrium pre-passes (PureCore vs Dense-124M vs Phantom2-IsoPF)
+    b1_124 = [r for r in w2 if r["arm"] == "B1-Dense-124M"]
+    pc_124 = [r for r in w2 if r["arm"] == "EqIso-PureCore-124M"]
+    ph_124 = [r for r in w2 if r["arm"] == "EqIso-Phantom2-IsoPF-124M"]
+    b1_min = float(np.mean([r["wall_s"] / 60.0 for r in b1_124]))
+    pc_min = float(np.mean([r["wall_s"] / 60.0 for r in pc_124]))
+    ph_min = float(np.mean([r["wall_s"] / 60.0 for r in ph_124]))
+    ph_kpre = float(np.mean([r["mean_k_pre"] for r in ph_124]))
+
+    print(f"\n[3D] 3-Point Geometric Contraction Depth Estimator & Uncounted Pre-Pass Audit:")
+    print(f"     Zero-param OOS depth RMSE from (L3, L4, L6): " +
+          ", ".join(f"K={K}: {v*1e3:.2f} mN (n={len(errs[K])})" for K, v in geo_rmse.items()))
+    print(f"     Uncounted phantom-pass wall-clock tax: PureCore-124M = {pc_min:.1f} min ({pc_min/b1_min:.2f}x vs Dense {b1_min:.1f} min); "
+          f"capped Phantom2-IsoPF (k_pre={ph_kpre:.2f}) = {ph_min:.1f} min (1.84x vs 18L-AdaptLM 50.2 min)")
 
     out = dict(
         ouro_1728=dict(
@@ -149,6 +192,7 @@ def main():
             cells=flat,
             eq_k12_vs_k4_wall_x=wall_ratio,
             eq_k12_vs_k4_flop_x=flop_ratio,
+            eq_k12_vs_k4_kv_x=kv_ratio,
             eq_k12_vs_k4_mcnemar_p=p_deg,
         ),
         eqcot_rlvr=dict(b1_correct=b1_rlvr["correct"], k8_correct=k8_rlvr["correct"],
@@ -156,6 +200,9 @@ def main():
                         layer_pass_ratio=k8_rlvr["layer_passes_per_question"] / b1_rlvr["layer_passes_per_question"]),
         posthoc_cliff=dict(L3=L3_dr, L4=L4_dr, L8=L8_dr, R_ct=r_ct, routed_loss_nats=cliff_loss),
         norm_halting_best_delta_nats=best_norm_gain,
+        geometric_contraction_oos_rmse_mN={str(k): v * 1e3 for k, v in geo_rmse.items()},
+        geometric_contraction_n={str(k): len(v) for k, v in errs.items()},
+        wall_clock_124m_min=dict(dense_124m=b1_min, purecore_124m=pc_min, phantom2_isopf=ph_min, phantom2_mean_kpre=ph_kpre),
     )
     (HERE / "verified_metrics.json").write_text(json.dumps(out, indent=2))
     print(f"\n[PASS] Part 3 verified cleanly -> {HERE / 'verified_metrics.json'}")

@@ -9,7 +9,7 @@
         "original_ok": 118,
         "e2e_tf_per_q": 7.9436,
         "wall_min": 22.55666666666667,
-        "mean_gen_tok": 0.0,
+        "mean_gen_tok": 650.72,
         "kv_mb": 567.52,
         "pct_err_flops": 44.64
       },
@@ -18,7 +18,7 @@
         "original_ok": 117,
         "e2e_tf_per_q": 15.5156,
         "wall_min": 59.751666666666665,
-        "mean_gen_tok": 0.0,
+        "mean_gen_tok": 640.35,
         "kv_mb": 1119.5,
         "pct_err_flops": 45.63
       },
@@ -27,7 +27,7 @@
         "original_ok": 101,
         "e2e_tf_per_q": 23.8866,
         "wall_min": 172.04833333333332,
-        "mean_gen_tok": 0.0,
+        "mean_gen_tok": 661.98,
         "kv_mb": 1727.91,
         "pct_err_flops": 54.05
       },
@@ -36,7 +36,7 @@
         "original_ok": 124,
         "e2e_tf_per_q": 7.9145,
         "wall_min": 22.683333333333334,
-        "mean_gen_tok": 0.0,
+        "mean_gen_tok": 647.96,
         "kv_mb": 565.46,
         "pct_err_flops": 41.27
       },
@@ -45,7 +45,7 @@
         "original_ok": 121,
         "e2e_tf_per_q": 15.6239,
         "wall_min": 59.806666666666665,
-        "mean_gen_tok": 0.0,
+        "mean_gen_tok": 645.36,
         "kv_mb": 1127.02,
         "pct_err_flops": 43.2
       },
@@ -54,7 +54,7 @@
         "original_ok": 106,
         "e2e_tf_per_q": 23.6419,
         "wall_min": 175.64,
-        "mean_gen_tok": 0.0,
+        "mean_gen_tok": 654.16,
         "kv_mb": 1710.32,
         "pct_err_flops": 51.79
       },
@@ -63,7 +63,7 @@
         "original_ok": 112,
         "e2e_tf_per_q": 7.9548,
         "wall_min": 22.266666666666666,
-        "mean_gen_tok": 0.0,
+        "mean_gen_tok": 651.7,
         "kv_mb": 568.26,
         "pct_err_flops": 48.23
       },
@@ -72,7 +72,7 @@
         "original_ok": 99,
         "e2e_tf_per_q": 16.2016,
         "wall_min": 58.42333333333333,
-        "mean_gen_tok": 0.0,
+        "mean_gen_tok": 672.57,
         "kv_mb": 1167.82,
         "pct_err_flops": 54.79
       },
@@ -81,13 +81,14 @@
         "original_ok": 49,
         "e2e_tf_per_q": 26.0939,
         "wall_min": 175.90333333333334,
-        "mean_gen_tok": 0.0,
+        "mean_gen_tok": 731.24,
         "kv_mb": 1883.75,
         "pct_err_flops": 77.93
       }
     },
     "eq_k12_vs_k4_wall_x": 7.743130051432769,
     "eq_k12_vs_k4_flop_x": 2.987162802451197,
+    "eq_k12_vs_k4_kv_x": 3.02465249531355,
     "eq_k12_vs_k4_mcnemar_p": 0.035082
   },
   "eqcot_rlvr": {
@@ -104,5 +105,21 @@
     "R_ct": 17.417960088692634,
     "routed_loss_nats": 0.10353000000000012
   },
-  "norm_halting_best_delta_nats": -0.0041366119999999285
+  "norm_halting_best_delta_nats": -0.0041366119999999285,
+  "geometric_contraction_oos_rmse_mN": {
+    "8": 1.296844938776837,
+    "16": 1.939204735101432,
+    "64": 3.66768617618093
+  },
+  "geometric_contraction_n": {
+    "8": 31,
+    "16": 31,
+    "64": 31
+  },
+  "wall_clock_124m_min": {
+    "dense_124m": 59.804611111111114,
+    "purecore_124m": 151.47377777777777,
+    "phantom2_isopf": 92.2386111111111,
+    "phantom2_mean_kpre": 4.2026
+  }
 }
