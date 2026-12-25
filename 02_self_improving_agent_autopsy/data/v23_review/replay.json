@@ -1,0 +1,1890 @@
+{
+  "n_waves": 289,
+  "n_blocks": 96,
+  "discarded_waves": 1,
+  "eligible": {
+    "equal_decisions": {
+      "rotate0": {
+        "count": 96,
+        "seconds": 9465.58,
+        "new_chains": 56,
+        "per_gpu_hour": 21.298,
+        "depth_counts": [
+          32,
+          32,
+          32
+        ],
+        "first_24": {
+          "count": 24,
+          "seconds": 2427.42,
+          "new_chains": 17,
+          "per_gpu_hour": 25.212,
+          "depth_counts": [
+            8,
+            8,
+            8
+          ]
+        },
+        "after_first_24": {
+          "count": 72,
+          "seconds": 7038.16,
+          "new_chains": 39,
+          "per_gpu_hour": 19.948,
+          "depth_counts": [
+            24,
+            24,
+            24
+          ]
+        }
+      },
+      "rotate1": {
+        "count": 96,
+        "seconds": 9437.93,
+        "new_chains": 53,
+        "per_gpu_hour": 20.216,
+        "depth_counts": [
+          32,
+          32,
+          32
+        ],
+        "first_24": {
+          "count": 24,
+          "seconds": 2360.87,
+          "new_chains": 13,
+          "per_gpu_hour": 19.823,
+          "depth_counts": [
+            8,
+            8,
+            8
+          ]
+        },
+        "after_first_24": {
+          "count": 72,
+          "seconds": 7077.06,
+          "new_chains": 40,
+          "per_gpu_hour": 20.347,
+          "depth_counts": [
+            24,
+            24,
+            24
+          ]
+        }
+      },
+      "rotate2": {
+        "count": 96,
+        "seconds": 9544.1,
+        "new_chains": 66,
+        "per_gpu_hour": 24.895,
+        "depth_counts": [
+          32,
+          32,
+          32
+        ],
+        "first_24": {
+          "count": 24,
+          "seconds": 2512.66,
+          "new_chains": 20,
+          "per_gpu_hour": 28.655,
+          "depth_counts": [
+            8,
+            8,
+            8
+          ]
+        },
+        "after_first_24": {
+          "count": 72,
+          "seconds": 7031.44,
+          "new_chains": 46,
+          "per_gpu_hour": 23.551,
+          "depth_counts": [
+            24,
+            24,
+            24
+          ]
+        }
+      },
+      "fixed1": {
+        "count": 96,
+        "seconds": 9545.06,
+        "new_chains": 0,
+        "per_gpu_hour": 0.0,
+        "depth_counts": [
+          96,
+          0,
+          0
+        ],
+        "first_24": {
+          "count": 24,
+          "seconds": 2581.9,
+          "new_chains": 0,
+          "per_gpu_hour": 0.0,
+          "depth_counts": [
+            24,
+            0,
+            0
+          ]
+        },
+        "after_first_24": {
+          "count": 72,
+          "seconds": 6963.16,
+          "new_chains": 0,
+          "per_gpu_hour": 0.0,
+          "depth_counts": [
+            72,
+            0,
+            0
+          ]
+        }
+      },
+      "fixed2": {
+        "count": 96,
+        "seconds": 9455.69,
+        "new_chains": 22,
+        "per_gpu_hour": 8.376,
+        "depth_counts": [
+          0,
+          96,
+          0
+        ],
+        "first_24": {
+          "count": 24,
+          "seconds": 2362.19,
+          "new_chains": 10,
+          "per_gpu_hour": 15.24,
+          "depth_counts": [
+            0,
+            24,
+            0
+          ]
+        },
+        "after_first_24": {
+          "count": 72,
+          "seconds": 7093.5,
+          "new_chains": 12,
+          "per_gpu_hour": 6.09,
+          "depth_counts": [
+            0,
+            72,
+            0
+          ]
+        }
+      },
+      "fixed3": {
+        "count": 96,
+        "seconds": 9446.86,
+        "new_chains": 112,
+        "per_gpu_hour": 42.681,
+        "depth_counts": [
+          0,
+          0,
+          96
+        ],
+        "first_24": {
+          "count": 24,
+          "seconds": 2356.87,
+          "new_chains": 39,
+          "per_gpu_hour": 59.571,
+          "depth_counts": [
+            0,
+            0,
+            24
+          ]
+        },
+        "after_first_24": {
+          "count": 72,
+          "seconds": 7089.99,
+          "new_chains": 73,
+          "per_gpu_hour": 37.066,
+          "depth_counts": [
+            0,
+            0,
+            72
+          ]
+        }
+      },
+      "adaptive": {
+        "count": 96,
+        "seconds": 9618.12,
+        "new_chains": 104,
+        "per_gpu_hour": 38.927,
+        "depth_counts": [
+          9,
+          8,
+          79
+        ],
+        "first_24": {
+          "count": 24,
+          "seconds": 2546.0,
+          "new_chains": 33,
+          "per_gpu_hour": 46.661,
+          "depth_counts": [
+            3,
+            3,
+            18
+          ]
+        },
+        "after_first_24": {
+          "count": 72,
+          "seconds": 7072.12,
+          "new_chains": 71,
+          "per_gpu_hour": 36.142,
+          "depth_counts": [
+            6,
+            5,
+            61
+          ]
+        }
+      },
+      "adaptive23": {
+        "count": 96,
+        "seconds": 9449.8,
+        "new_chains": 110,
+        "per_gpu_hour": 41.906,
+        "depth_counts": [
+          0,
+          13,
+          83
+        ],
+        "first_24": {
+          "count": 24,
+          "seconds": 2363.83,
+          "new_chains": 34,
+          "per_gpu_hour": 51.78,
+          "depth_counts": [
+            0,
+            5,
+            19
+          ]
+        },
+        "after_first_24": {
+          "count": 72,
+          "seconds": 7085.96,
+          "new_chains": 76,
+          "per_gpu_hour": 38.612,
+          "depth_counts": [
+            0,
+            8,
+            64
+          ]
+        }
+      },
+      "mean_rotating_rate": 22.136,
+      "adaptive_vs_mean_rotation": 1.759
+    },
+    "two_worker_hours": {
+      "rotate0": {
+        "count": 72,
+        "seconds": 7109.99,
+        "new_chains": 43,
+        "per_gpu_hour": 21.772,
+        "depth_counts": [
+          24,
+          24,
+          24
+        ],
+        "first_24": {
+          "count": 24,
+          "seconds": 2427.42,
+          "new_chains": 17,
+          "per_gpu_hour": 25.212,
+          "depth_counts": [
+            8,
+            8,
+            8
+          ]
+        },
+        "after_first_24": {
+          "count": 48,
+          "seconds": 4682.56,
+          "new_chains": 26,
+          "per_gpu_hour": 19.989,
+          "depth_counts": [
+            16,
+            16,
+            16
+          ]
+        }
+      },
+      "rotate1": {
+        "count": 73,
+        "seconds": 7150.05,
+        "new_chains": 44,
+        "per_gpu_hour": 22.154,
+        "depth_counts": [
+          24,
+          25,
+          24
+        ],
+        "first_24": {
+          "count": 24,
+          "seconds": 2360.87,
+          "new_chains": 13,
+          "per_gpu_hour": 19.823,
+          "depth_counts": [
+            8,
+            8,
+            8
+          ]
+        },
+        "after_first_24": {
+          "count": 49,
+          "seconds": 4789.18,
+          "new_chains": 31,
+          "per_gpu_hour": 23.303,
+          "depth_counts": [
+            16,
+            17,
+            16
+          ]
+        }
+      },
+      "rotate2": {
+        "count": 72,
+        "seconds": 7198.42,
+        "new_chains": 48,
+        "per_gpu_hour": 24.005,
+        "depth_counts": [
+          24,
+          24,
+          24
+        ],
+        "first_24": {
+          "count": 24,
+          "seconds": 2512.66,
+          "new_chains": 20,
+          "per_gpu_hour": 28.655,
+          "depth_counts": [
+            8,
+            8,
+            8
+          ]
+        },
+        "after_first_24": {
+          "count": 48,
+          "seconds": 4685.75,
+          "new_chains": 28,
+          "per_gpu_hour": 21.512,
+          "depth_counts": [
+            16,
+            16,
+            16
+          ]
+        }
+      },
+      "fixed1": {
+        "count": 71,
+        "seconds": 7127.33,
+        "new_chains": 0,
+        "per_gpu_hour": 0.0,
+        "depth_counts": [
+          71,
+          0,
+          0
+        ],
+        "first_24": {
+          "count": 24,
+          "seconds": 2581.9,
+          "new_chains": 0,
+          "per_gpu_hour": 0.0,
+          "depth_counts": [
+            24,
+            0,
+            0
+          ]
+        },
+        "after_first_24": {
+          "count": 47,
+          "seconds": 4545.43,
+          "new_chains": 0,
+          "per_gpu_hour": 0.0,
+          "depth_counts": [
+            47,
+            0,
+            0
+          ]
+        }
+      },
+      "fixed2": {
+        "count": 73,
+        "seconds": 7162.29,
+        "new_chains": 18,
+        "per_gpu_hour": 9.047,
+        "depth_counts": [
+          0,
+          73,
+          0
+        ],
+        "first_24": {
+          "count": 24,
+          "seconds": 2362.19,
+          "new_chains": 10,
+          "per_gpu_hour": 15.24,
+          "depth_counts": [
+            0,
+            24,
+            0
+          ]
+        },
+        "after_first_24": {
+          "count": 49,
+          "seconds": 4800.09,
+          "new_chains": 8,
+          "per_gpu_hour": 6.0,
+          "depth_counts": [
+            0,
+            49,
+            0
+          ]
+        }
+      },
+      "fixed3": {
+        "count": 73,
+        "seconds": 7176.05,
+        "new_chains": 96,
+        "per_gpu_hour": 48.16,
+        "depth_counts": [
+          0,
+          0,
+          73
+        ],
+        "first_24": {
+          "count": 24,
+          "seconds": 2356.87,
+          "new_chains": 39,
+          "per_gpu_hour": 59.571,
+          "depth_counts": [
+            0,
+            0,
+            24
+          ]
+        },
+        "after_first_24": {
+          "count": 49,
+          "seconds": 4819.18,
+          "new_chains": 57,
+          "per_gpu_hour": 42.58,
+          "depth_counts": [
+            0,
+            0,
+            49
+          ]
+        }
+      },
+      "adaptive": {
+        "count": 71,
+        "seconds": 7153.64,
+        "new_chains": 88,
+        "per_gpu_hour": 44.285,
+        "depth_counts": [
+          7,
+          6,
+          58
+        ],
+        "first_24": {
+          "count": 24,
+          "seconds": 2546.0,
+          "new_chains": 33,
+          "per_gpu_hour": 46.661,
+          "depth_counts": [
+            3,
+            3,
+            18
+          ]
+        },
+        "after_first_24": {
+          "count": 47,
+          "seconds": 4607.64,
+          "new_chains": 55,
+          "per_gpu_hour": 42.972,
+          "depth_counts": [
+            4,
+            3,
+            40
+          ]
+        }
+      },
+      "adaptive23": {
+        "count": 73,
+        "seconds": 7178.56,
+        "new_chains": 93,
+        "per_gpu_hour": 46.639,
+        "depth_counts": [
+          0,
+          10,
+          63
+        ],
+        "first_24": {
+          "count": 24,
+          "seconds": 2363.83,
+          "new_chains": 34,
+          "per_gpu_hour": 51.78,
+          "depth_counts": [
+            0,
+            5,
+            19
+          ]
+        },
+        "after_first_24": {
+          "count": 49,
+          "seconds": 4814.73,
+          "new_chains": 59,
+          "per_gpu_hour": 44.115,
+          "depth_counts": [
+            0,
+            5,
+            44
+          ]
+        }
+      },
+      "mean_rotating_rate": 22.644,
+      "adaptive_vs_mean_rotation": 1.956
+    }
+  },
+  "strict": {
+    "equal_decisions": {
+      "rotate0": {
+        "count": 96,
+        "seconds": 9465.58,
+        "new_chains": 29,
+        "per_gpu_hour": 11.029,
+        "depth_counts": [
+          32,
+          32,
+          32
+        ],
+        "first_24": {
+          "count": 24,
+          "seconds": 2427.42,
+          "new_chains": 7,
+          "per_gpu_hour": 10.381,
+          "depth_counts": [
+            8,
+            8,
+            8
+          ]
+        },
+        "after_first_24": {
+          "count": 72,
+          "seconds": 7038.16,
+          "new_chains": 22,
+          "per_gpu_hour": 11.253,
+          "depth_counts": [
+            24,
+            24,
+            24
+          ]
+        }
+      },
+      "rotate1": {
+        "count": 96,
+        "seconds": 9437.93,
+        "new_chains": 25,
+        "per_gpu_hour": 9.536,
+        "depth_counts": [
+          32,
+          32,
+          32
+        ],
+        "first_24": {
+          "count": 24,
+          "seconds": 2360.87,
+          "new_chains": 6,
+          "per_gpu_hour": 9.149,
+          "depth_counts": [
+            8,
+            8,
+            8
+          ]
+        },
+        "after_first_24": {
+          "count": 72,
+          "seconds": 7077.06,
+          "new_chains": 19,
+          "per_gpu_hour": 9.665,
+          "depth_counts": [
+            24,
+            24,
+            24
+          ]
+        }
+      },
+      "rotate2": {
+        "count": 96,
+        "seconds": 9544.1,
+        "new_chains": 36,
+        "per_gpu_hour": 13.579,
+        "depth_counts": [
+          32,
+          32,
+          32
+        ],
+        "first_24": {
+          "count": 24,
+          "seconds": 2512.66,
+          "new_chains": 8,
+          "per_gpu_hour": 11.462,
+          "depth_counts": [
+            8,
+            8,
+            8
+          ]
+        },
+        "after_first_24": {
+          "count": 72,
+          "seconds": 7031.44,
+          "new_chains": 28,
+          "per_gpu_hour": 14.336,
+          "depth_counts": [
+            24,
+            24,
+            24
+          ]
+        }
+      },
+      "fixed1": {
+        "count": 96,
+        "seconds": 9545.06,
+        "new_chains": 0,
+        "per_gpu_hour": 0.0,
+        "depth_counts": [
+          96,
+          0,
+          0
+        ],
+        "first_24": {
+          "count": 24,
+          "seconds": 2581.9,
+          "new_chains": 0,
+          "per_gpu_hour": 0.0,
+          "depth_counts": [
+            24,
+            0,
+            0
+          ]
+        },
+        "after_first_24": {
+          "count": 72,
+          "seconds": 6963.16,
+          "new_chains": 0,
+          "per_gpu_hour": 0.0,
+          "depth_counts": [
+            72,
+            0,
+            0
+          ]
+        }
+      },
+      "fixed2": {
+        "count": 96,
+        "seconds": 9455.69,
+        "new_chains": 15,
+        "per_gpu_hour": 5.711,
+        "depth_counts": [
+          0,
+          96,
+          0
+        ],
+        "first_24": {
+          "count": 24,
+          "seconds": 2362.19,
+          "new_chains": 6,
+          "per_gpu_hour": 9.144,
+          "depth_counts": [
+            0,
+            24,
+            0
+          ]
+        },
+        "after_first_24": {
+          "count": 72,
+          "seconds": 7093.5,
+          "new_chains": 9,
+          "per_gpu_hour": 4.568,
+          "depth_counts": [
+            0,
+            72,
+            0
+          ]
+        }
+      },
+      "fixed3": {
+        "count": 96,
+        "seconds": 9446.86,
+        "new_chains": 63,
+        "per_gpu_hour": 24.008,
+        "depth_counts": [
+          0,
+          0,
+          96
+        ],
+        "first_24": {
+          "count": 24,
+          "seconds": 2356.87,
+          "new_chains": 15,
+          "per_gpu_hour": 22.912,
+          "depth_counts": [
+            0,
+            0,
+            24
+          ]
+        },
+        "after_first_24": {
+          "count": 72,
+          "seconds": 7089.99,
+          "new_chains": 48,
+          "per_gpu_hour": 24.372,
+          "depth_counts": [
+            0,
+            0,
+            72
+          ]
+        }
+      },
+      "adaptive": {
+        "count": 96,
+        "seconds": 9611.85,
+        "new_chains": 49,
+        "per_gpu_hour": 18.352,
+        "depth_counts": [
+          11,
+          20,
+          65
+        ],
+        "first_24": {
+          "count": 24,
+          "seconds": 2536.7,
+          "new_chains": 12,
+          "per_gpu_hour": 17.03,
+          "depth_counts": [
+            4,
+            8,
+            12
+          ]
+        },
+        "after_first_24": {
+          "count": 72,
+          "seconds": 7075.16,
+          "new_chains": 37,
+          "per_gpu_hour": 18.826,
+          "depth_counts": [
+            7,
+            12,
+            53
+          ]
+        }
+      },
+      "adaptive23": {
+        "count": 96,
+        "seconds": 9434.39,
+        "new_chains": 58,
+        "per_gpu_hour": 22.132,
+        "depth_counts": [
+          0,
+          25,
+          71
+        ],
+        "first_24": {
+          "count": 24,
+          "seconds": 2359.2,
+          "new_chains": 10,
+          "per_gpu_hour": 15.259,
+          "depth_counts": [
+            0,
+            12,
+            12
+          ]
+        },
+        "after_first_24": {
+          "count": 72,
+          "seconds": 7075.19,
+          "new_chains": 48,
+          "per_gpu_hour": 24.423,
+          "depth_counts": [
+            0,
+            13,
+            59
+          ]
+        }
+      },
+      "mean_rotating_rate": 11.381,
+      "adaptive_vs_mean_rotation": 1.612
+    },
+    "two_worker_hours": {
+      "rotate0": {
+        "count": 72,
+        "seconds": 7109.99,
+        "new_chains": 20,
+        "per_gpu_hour": 10.127,
+        "depth_counts": [
+          24,
+          24,
+          24
+        ],
+        "first_24": {
+          "count": 24,
+          "seconds": 2427.42,
+          "new_chains": 7,
+          "per_gpu_hour": 10.381,
+          "depth_counts": [
+            8,
+            8,
+            8
+          ]
+        },
+        "after_first_24": {
+          "count": 48,
+          "seconds": 4682.56,
+          "new_chains": 13,
+          "per_gpu_hour": 9.995,
+          "depth_counts": [
+            16,
+            16,
+            16
+          ]
+        }
+      },
+      "rotate1": {
+        "count": 73,
+        "seconds": 7150.05,
+        "new_chains": 21,
+        "per_gpu_hour": 10.573,
+        "depth_counts": [
+          24,
+          25,
+          24
+        ],
+        "first_24": {
+          "count": 24,
+          "seconds": 2360.87,
+          "new_chains": 6,
+          "per_gpu_hour": 9.149,
+          "depth_counts": [
+            8,
+            8,
+            8
+          ]
+        },
+        "after_first_24": {
+          "count": 49,
+          "seconds": 4789.18,
+          "new_chains": 15,
+          "per_gpu_hour": 11.275,
+          "depth_counts": [
+            16,
+            17,
+            16
+          ]
+        }
+      },
+      "rotate2": {
+        "count": 72,
+        "seconds": 7198.42,
+        "new_chains": 27,
+        "per_gpu_hour": 13.503,
+        "depth_counts": [
+          24,
+          24,
+          24
+        ],
+        "first_24": {
+          "count": 24,
+          "seconds": 2512.66,
+          "new_chains": 8,
+          "per_gpu_hour": 11.462,
+          "depth_counts": [
+            8,
+            8,
+            8
+          ]
+        },
+        "after_first_24": {
+          "count": 48,
+          "seconds": 4685.75,
+          "new_chains": 19,
+          "per_gpu_hour": 14.597,
+          "depth_counts": [
+            16,
+            16,
+            16
+          ]
+        }
+      },
+      "fixed1": {
+        "count": 71,
+        "seconds": 7127.33,
+        "new_chains": 0,
+        "per_gpu_hour": 0.0,
+        "depth_counts": [
+          71,
+          0,
+          0
+        ],
+        "first_24": {
+          "count": 24,
+          "seconds": 2581.9,
+          "new_chains": 0,
+          "per_gpu_hour": 0.0,
+          "depth_counts": [
+            24,
+            0,
+            0
+          ]
+        },
+        "after_first_24": {
+          "count": 47,
+          "seconds": 4545.43,
+          "new_chains": 0,
+          "per_gpu_hour": 0.0,
+          "depth_counts": [
+            47,
+            0,
+            0
+          ]
+        }
+      },
+      "fixed2": {
+        "count": 73,
+        "seconds": 7162.29,
+        "new_chains": 12,
+        "per_gpu_hour": 6.032,
+        "depth_counts": [
+          0,
+          73,
+          0
+        ],
+        "first_24": {
+          "count": 24,
+          "seconds": 2362.19,
+          "new_chains": 6,
+          "per_gpu_hour": 9.144,
+          "depth_counts": [
+            0,
+            24,
+            0
+          ]
+        },
+        "after_first_24": {
+          "count": 49,
+          "seconds": 4800.09,
+          "new_chains": 6,
+          "per_gpu_hour": 4.5,
+          "depth_counts": [
+            0,
+            49,
+            0
+          ]
+        }
+      },
+      "fixed3": {
+        "count": 73,
+        "seconds": 7176.05,
+        "new_chains": 51,
+        "per_gpu_hour": 25.585,
+        "depth_counts": [
+          0,
+          0,
+          73
+        ],
+        "first_24": {
+          "count": 24,
+          "seconds": 2356.87,
+          "new_chains": 15,
+          "per_gpu_hour": 22.912,
+          "depth_counts": [
+            0,
+            0,
+            24
+          ]
+        },
+        "after_first_24": {
+          "count": 49,
+          "seconds": 4819.18,
+          "new_chains": 36,
+          "per_gpu_hour": 26.893,
+          "depth_counts": [
+            0,
+            0,
+            49
+          ]
+        }
+      },
+      "adaptive": {
+        "count": 71,
+        "seconds": 7150.86,
+        "new_chains": 38,
+        "per_gpu_hour": 19.131,
+        "depth_counts": [
+          9,
+          16,
+          46
+        ],
+        "first_24": {
+          "count": 24,
+          "seconds": 2536.7,
+          "new_chains": 12,
+          "per_gpu_hour": 17.03,
+          "depth_counts": [
+            4,
+            8,
+            12
+          ]
+        },
+        "after_first_24": {
+          "count": 47,
+          "seconds": 4614.16,
+          "new_chains": 26,
+          "per_gpu_hour": 20.285,
+          "depth_counts": [
+            5,
+            8,
+            34
+          ]
+        }
+      },
+      "adaptive23": {
+        "count": 73,
+        "seconds": 7173.93,
+        "new_chains": 43,
+        "per_gpu_hour": 21.578,
+        "depth_counts": [
+          0,
+          17,
+          56
+        ],
+        "first_24": {
+          "count": 24,
+          "seconds": 2359.2,
+          "new_chains": 10,
+          "per_gpu_hour": 15.259,
+          "depth_counts": [
+            0,
+            12,
+            12
+          ]
+        },
+        "after_first_24": {
+          "count": 49,
+          "seconds": 4814.73,
+          "new_chains": 33,
+          "per_gpu_hour": 24.674,
+          "depth_counts": [
+            0,
+            5,
+            44
+          ]
+        }
+      },
+      "mean_rotating_rate": 11.401,
+      "adaptive_vs_mean_rotation": 1.678
+    }
+  },
+  "all_recoveries": {
+    "equal_decisions": {
+      "rotate0": {
+        "count": 96,
+        "seconds": 9465.58,
+        "new_chains": 79,
+        "per_gpu_hour": 30.046,
+        "depth_counts": [
+          32,
+          32,
+          32
+        ],
+        "first_24": {
+          "count": 24,
+          "seconds": 2427.42,
+          "new_chains": 20,
+          "per_gpu_hour": 29.661,
+          "depth_counts": [
+            8,
+            8,
+            8
+          ]
+        },
+        "after_first_24": {
+          "count": 72,
+          "seconds": 7038.16,
+          "new_chains": 59,
+          "per_gpu_hour": 30.178,
+          "depth_counts": [
+            24,
+            24,
+            24
+          ]
+        }
+      },
+      "rotate1": {
+        "count": 96,
+        "seconds": 9437.93,
+        "new_chains": 76,
+        "per_gpu_hour": 28.989,
+        "depth_counts": [
+          32,
+          32,
+          32
+        ],
+        "first_24": {
+          "count": 24,
+          "seconds": 2360.87,
+          "new_chains": 25,
+          "per_gpu_hour": 38.121,
+          "depth_counts": [
+            8,
+            8,
+            8
+          ]
+        },
+        "after_first_24": {
+          "count": 72,
+          "seconds": 7077.06,
+          "new_chains": 51,
+          "per_gpu_hour": 25.943,
+          "depth_counts": [
+            24,
+            24,
+            24
+          ]
+        }
+      },
+      "rotate2": {
+        "count": 96,
+        "seconds": 9544.1,
+        "new_chains": 90,
+        "per_gpu_hour": 33.948,
+        "depth_counts": [
+          32,
+          32,
+          32
+        ],
+        "first_24": {
+          "count": 24,
+          "seconds": 2512.66,
+          "new_chains": 28,
+          "per_gpu_hour": 40.117,
+          "depth_counts": [
+            8,
+            8,
+            8
+          ]
+        },
+        "after_first_24": {
+          "count": 72,
+          "seconds": 7031.44,
+          "new_chains": 62,
+          "per_gpu_hour": 31.743,
+          "depth_counts": [
+            24,
+            24,
+            24
+          ]
+        }
+      },
+      "fixed1": {
+        "count": 96,
+        "seconds": 9545.06,
+        "new_chains": 7,
+        "per_gpu_hour": 2.64,
+        "depth_counts": [
+          96,
+          0,
+          0
+        ],
+        "first_24": {
+          "count": 24,
+          "seconds": 2581.9,
+          "new_chains": 5,
+          "per_gpu_hour": 6.972,
+          "depth_counts": [
+            24,
+            0,
+            0
+          ]
+        },
+        "after_first_24": {
+          "count": 72,
+          "seconds": 6963.16,
+          "new_chains": 2,
+          "per_gpu_hour": 1.034,
+          "depth_counts": [
+            72,
+            0,
+            0
+          ]
+        }
+      },
+      "fixed2": {
+        "count": 96,
+        "seconds": 9455.69,
+        "new_chains": 46,
+        "per_gpu_hour": 17.513,
+        "depth_counts": [
+          0,
+          96,
+          0
+        ],
+        "first_24": {
+          "count": 24,
+          "seconds": 2362.19,
+          "new_chains": 18,
+          "per_gpu_hour": 27.432,
+          "depth_counts": [
+            0,
+            24,
+            0
+          ]
+        },
+        "after_first_24": {
+          "count": 72,
+          "seconds": 7093.5,
+          "new_chains": 28,
+          "per_gpu_hour": 14.21,
+          "depth_counts": [
+            0,
+            72,
+            0
+          ]
+        }
+      },
+      "fixed3": {
+        "count": 96,
+        "seconds": 9446.86,
+        "new_chains": 120,
+        "per_gpu_hour": 45.729,
+        "depth_counts": [
+          0,
+          0,
+          96
+        ],
+        "first_24": {
+          "count": 24,
+          "seconds": 2356.87,
+          "new_chains": 40,
+          "per_gpu_hour": 61.098,
+          "depth_counts": [
+            0,
+            0,
+            24
+          ]
+        },
+        "after_first_24": {
+          "count": 72,
+          "seconds": 7089.99,
+          "new_chains": 80,
+          "per_gpu_hour": 40.621,
+          "depth_counts": [
+            0,
+            0,
+            72
+          ]
+        }
+      },
+      "adaptive": {
+        "count": 96,
+        "seconds": 9612.77,
+        "new_chains": 112,
+        "per_gpu_hour": 41.944,
+        "depth_counts": [
+          10,
+          10,
+          76
+        ],
+        "first_24": {
+          "count": 24,
+          "seconds": 2535.53,
+          "new_chains": 31,
+          "per_gpu_hour": 44.014,
+          "depth_counts": [
+            4,
+            5,
+            15
+          ]
+        },
+        "after_first_24": {
+          "count": 72,
+          "seconds": 7077.24,
+          "new_chains": 81,
+          "per_gpu_hour": 41.203,
+          "depth_counts": [
+            6,
+            5,
+            61
+          ]
+        }
+      },
+      "adaptive23": {
+        "count": 96,
+        "seconds": 9435.77,
+        "new_chains": 128,
+        "per_gpu_hour": 48.835,
+        "depth_counts": [
+          0,
+          22,
+          74
+        ],
+        "first_24": {
+          "count": 24,
+          "seconds": 2363.83,
+          "new_chains": 36,
+          "per_gpu_hour": 54.826,
+          "depth_counts": [
+            0,
+            5,
+            19
+          ]
+        },
+        "after_first_24": {
+          "count": 72,
+          "seconds": 7071.94,
+          "new_chains": 92,
+          "per_gpu_hour": 46.833,
+          "depth_counts": [
+            0,
+            17,
+            55
+          ]
+        }
+      },
+      "mean_rotating_rate": 30.994,
+      "adaptive_vs_mean_rotation": 1.353
+    },
+    "two_worker_hours": {
+      "rotate0": {
+        "count": 72,
+        "seconds": 7109.99,
+        "new_chains": 61,
+        "per_gpu_hour": 30.886,
+        "depth_counts": [
+          24,
+          24,
+          24
+        ],
+        "first_24": {
+          "count": 24,
+          "seconds": 2427.42,
+          "new_chains": 20,
+          "per_gpu_hour": 29.661,
+          "depth_counts": [
+            8,
+            8,
+            8
+          ]
+        },
+        "after_first_24": {
+          "count": 48,
+          "seconds": 4682.56,
+          "new_chains": 41,
+          "per_gpu_hour": 31.521,
+          "depth_counts": [
+            16,
+            16,
+            16
+          ]
+        }
+      },
+      "rotate1": {
+        "count": 73,
+        "seconds": 7150.05,
+        "new_chains": 65,
+        "per_gpu_hour": 32.727,
+        "depth_counts": [
+          24,
+          25,
+          24
+        ],
+        "first_24": {
+          "count": 24,
+          "seconds": 2360.87,
+          "new_chains": 25,
+          "per_gpu_hour": 38.121,
+          "depth_counts": [
+            8,
+            8,
+            8
+          ]
+        },
+        "after_first_24": {
+          "count": 49,
+          "seconds": 4789.18,
+          "new_chains": 40,
+          "per_gpu_hour": 30.068,
+          "depth_counts": [
+            16,
+            17,
+            16
+          ]
+        }
+      },
+      "rotate2": {
+        "count": 72,
+        "seconds": 7198.42,
+        "new_chains": 65,
+        "per_gpu_hour": 32.507,
+        "depth_counts": [
+          24,
+          24,
+          24
+        ],
+        "first_24": {
+          "count": 24,
+          "seconds": 2512.66,
+          "new_chains": 28,
+          "per_gpu_hour": 40.117,
+          "depth_counts": [
+            8,
+            8,
+            8
+          ]
+        },
+        "after_first_24": {
+          "count": 48,
+          "seconds": 4685.75,
+          "new_chains": 37,
+          "per_gpu_hour": 28.427,
+          "depth_counts": [
+            16,
+            16,
+            16
+          ]
+        }
+      },
+      "fixed1": {
+        "count": 71,
+        "seconds": 7127.33,
+        "new_chains": 7,
+        "per_gpu_hour": 3.536,
+        "depth_counts": [
+          71,
+          0,
+          0
+        ],
+        "first_24": {
+          "count": 24,
+          "seconds": 2581.9,
+          "new_chains": 5,
+          "per_gpu_hour": 6.972,
+          "depth_counts": [
+            24,
+            0,
+            0
+          ]
+        },
+        "after_first_24": {
+          "count": 47,
+          "seconds": 4545.43,
+          "new_chains": 2,
+          "per_gpu_hour": 1.584,
+          "depth_counts": [
+            47,
+            0,
+            0
+          ]
+        }
+      },
+      "fixed2": {
+        "count": 73,
+        "seconds": 7162.29,
+        "new_chains": 38,
+        "per_gpu_hour": 19.1,
+        "depth_counts": [
+          0,
+          73,
+          0
+        ],
+        "first_24": {
+          "count": 24,
+          "seconds": 2362.19,
+          "new_chains": 18,
+          "per_gpu_hour": 27.432,
+          "depth_counts": [
+            0,
+            24,
+            0
+          ]
+        },
+        "after_first_24": {
+          "count": 49,
+          "seconds": 4800.09,
+          "new_chains": 20,
+          "per_gpu_hour": 15.0,
+          "depth_counts": [
+            0,
+            49,
+            0
+          ]
+        }
+      },
+      "fixed3": {
+        "count": 73,
+        "seconds": 7176.05,
+        "new_chains": 103,
+        "per_gpu_hour": 51.672,
+        "depth_counts": [
+          0,
+          0,
+          73
+        ],
+        "first_24": {
+          "count": 24,
+          "seconds": 2356.87,
+          "new_chains": 40,
+          "per_gpu_hour": 61.098,
+          "depth_counts": [
+            0,
+            0,
+            24
+          ]
+        },
+        "after_first_24": {
+          "count": 49,
+          "seconds": 4819.18,
+          "new_chains": 63,
+          "per_gpu_hour": 47.062,
+          "depth_counts": [
+            0,
+            0,
+            49
+          ]
+        }
+      },
+      "adaptive": {
+        "count": 71,
+        "seconds": 7149.68,
+        "new_chains": 93,
+        "per_gpu_hour": 46.827,
+        "depth_counts": [
+          8,
+          7,
+          56
+        ],
+        "first_24": {
+          "count": 24,
+          "seconds": 2535.53,
+          "new_chains": 31,
+          "per_gpu_hour": 44.014,
+          "depth_counts": [
+            4,
+            5,
+            15
+          ]
+        },
+        "after_first_24": {
+          "count": 47,
+          "seconds": 4614.15,
+          "new_chains": 62,
+          "per_gpu_hour": 48.373,
+          "depth_counts": [
+            4,
+            2,
+            41
+          ]
+        }
+      },
+      "adaptive23": {
+        "count": 73,
+        "seconds": 7174.51,
+        "new_chains": 106,
+        "per_gpu_hour": 53.188,
+        "depth_counts": [
+          0,
+          15,
+          58
+        ],
+        "first_24": {
+          "count": 24,
+          "seconds": 2363.83,
+          "new_chains": 36,
+          "per_gpu_hour": 54.826,
+          "depth_counts": [
+            0,
+            5,
+            19
+          ]
+        },
+        "after_first_24": {
+          "count": 49,
+          "seconds": 4810.68,
+          "new_chains": 70,
+          "per_gpu_hour": 52.383,
+          "depth_counts": [
+            0,
+            10,
+            39
+          ]
+        }
+      },
+      "mean_rotating_rate": 32.04,
+      "adaptive_vs_mean_rotation": 1.462
+    }
+  },
+  "later_check": {
+    "start_utc": "2026-12-21T00:32:00Z",
+    "waves_including_warmup": 325,
+    "metrics": {
+      "rotate0": {
+        "count": 6,
+        "seconds": 591.62,
+        "new_chains": 1,
+        "per_gpu_hour": 6.085,
+        "depth_counts": [
+          2,
+          2,
+          2
+        ],
+        "first_24": {
+          "count": 6,
+          "seconds": 591.62,
+          "new_chains": 1,
+          "per_gpu_hour": 6.085,
+          "depth_counts": [
+            2,
+            2,
+            2
+          ]
+        },
+        "after_first_24": {
+          "count": 0,
+          "seconds": 0,
+          "new_chains": 0,
+          "per_gpu_hour": null,
+          "depth_counts": [
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "rotate1": {
+        "count": 6,
+        "seconds": 587.56,
+        "new_chains": 3,
+        "per_gpu_hour": 18.381,
+        "depth_counts": [
+          2,
+          2,
+          2
+        ],
+        "first_24": {
+          "count": 6,
+          "seconds": 587.56,
+          "new_chains": 3,
+          "per_gpu_hour": 18.381,
+          "depth_counts": [
+            2,
+            2,
+            2
+          ]
+        },
+        "after_first_24": {
+          "count": 0,
+          "seconds": 0,
+          "new_chains": 0,
+          "per_gpu_hour": null,
+          "depth_counts": [
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "rotate2": {
+        "count": 6,
+        "seconds": 592.73,
+        "new_chains": 4,
+        "per_gpu_hour": 24.294,
+        "depth_counts": [
+          2,
+          2,
+          2
+        ],
+        "first_24": {
+          "count": 6,
+          "seconds": 592.73,
+          "new_chains": 4,
+          "per_gpu_hour": 24.294,
+          "depth_counts": [
+            2,
+            2,
+            2
+          ]
+        },
+        "after_first_24": {
+          "count": 0,
+          "seconds": 0,
+          "new_chains": 0,
+          "per_gpu_hour": null,
+          "depth_counts": [
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "fixed1": {
+        "count": 6,
+        "seconds": 581.96,
+        "new_chains": 0,
+        "per_gpu_hour": 0.0,
+        "depth_counts": [
+          6,
+          0,
+          0
+        ],
+        "first_24": {
+          "count": 6,
+          "seconds": 581.96,
+          "new_chains": 0,
+          "per_gpu_hour": 0.0,
+          "depth_counts": [
+            6,
+            0,
+            0
+          ]
+        },
+        "after_first_24": {
+          "count": 0,
+          "seconds": 0,
+          "new_chains": 0,
+          "per_gpu_hour": null,
+          "depth_counts": [
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "fixed2": {
+        "count": 6,
+        "seconds": 594.01,
+        "new_chains": 0,
+        "per_gpu_hour": 0.0,
+        "depth_counts": [
+          0,
+          6,
+          0
+        ],
+        "first_24": {
+          "count": 6,
+          "seconds": 594.01,
+          "new_chains": 0,
+          "per_gpu_hour": 0.0,
+          "depth_counts": [
+            0,
+            6,
+            0
+          ]
+        },
+        "after_first_24": {
+          "count": 0,
+          "seconds": 0,
+          "new_chains": 0,
+          "per_gpu_hour": null,
+          "depth_counts": [
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "fixed3": {
+        "count": 6,
+        "seconds": 595.95,
+        "new_chains": 6,
+        "per_gpu_hour": 36.244,
+        "depth_counts": [
+          0,
+          0,
+          6
+        ],
+        "first_24": {
+          "count": 6,
+          "seconds": 595.95,
+          "new_chains": 6,
+          "per_gpu_hour": 36.244,
+          "depth_counts": [
+            0,
+            0,
+            6
+          ]
+        },
+        "after_first_24": {
+          "count": 0,
+          "seconds": 0,
+          "new_chains": 0,
+          "per_gpu_hour": null,
+          "depth_counts": [
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "adaptive": {
+        "count": 6,
+        "seconds": 595.95,
+        "new_chains": 6,
+        "per_gpu_hour": 36.244,
+        "depth_counts": [
+          0,
+          0,
+          6
+        ],
+        "first_24": {
+          "count": 6,
+          "seconds": 595.95,
+          "new_chains": 6,
+          "per_gpu_hour": 36.244,
+          "depth_counts": [
+            0,
+            0,
+            6
+          ]
+        },
+        "after_first_24": {
+          "count": 0,
+          "seconds": 0,
+          "new_chains": 0,
+          "per_gpu_hour": null,
+          "depth_counts": [
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "adaptive23": {
+        "count": 6,
+        "seconds": 595.95,
+        "new_chains": 6,
+        "per_gpu_hour": 36.244,
+        "depth_counts": [
+          0,
+          0,
+          6
+        ],
+        "first_24": {
+          "count": 6,
+          "seconds": 595.95,
+          "new_chains": 6,
+          "per_gpu_hour": 36.244,
+          "depth_counts": [
+            0,
+            0,
+            6
+          ]
+        },
+        "after_first_24": {
+          "count": 0,
+          "seconds": 0,
+          "new_chains": 0,
+          "per_gpu_hour": null,
+          "depth_counts": [
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "mean_rotating_rate": 16.253
+    }
+  }
+}

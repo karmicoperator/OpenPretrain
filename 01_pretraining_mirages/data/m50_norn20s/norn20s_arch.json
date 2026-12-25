@@ -1,0 +1,394 @@
+[
+  {
+    "tag": "S0_PR416_Anchor_Arch",
+    "scale": "mid",
+    "steps": 500,
+    "final_raw": 4.40959,
+    "final_ema": 4.40647,
+    "delta_ema": 0.0,
+    "wall_s": 543.6,
+    "peak_vram_gb": 14.61,
+    "fwdbwd_ratio": 1.0,
+    "step_ratio": 1.0,
+    "time_ratio": 1.0,
+    "proj_8xh100_s": 29.46,
+    "history": [
+      {
+        "step": 0,
+        "val_raw": 10.81631,
+        "val_ema": 10.81631
+      },
+      {
+        "step": 150,
+        "val_raw": 5.1859,
+        "val_ema": 5.1859
+      },
+      {
+        "step": 225,
+        "val_raw": 5.01235,
+        "val_ema": 5.01235
+      },
+      {
+        "step": 300,
+        "val_raw": 4.75243,
+        "val_ema": 4.75243
+      },
+      {
+        "step": 360,
+        "val_raw": 4.61612,
+        "val_ema": 4.61612
+      },
+      {
+        "step": 420,
+        "val_raw": 4.51874,
+        "val_ema": 4.51874
+      },
+      {
+        "step": 460,
+        "val_raw": 4.45411,
+        "val_ema": 4.45411
+      },
+      {
+        "step": 500,
+        "val_raw": 4.40959,
+        "val_ema": 4.40647
+      }
+    ]
+  },
+  {
+    "tag": "S1_AllMoE_16Exp_Narrow",
+    "scale": "mid",
+    "steps": 500,
+    "final_raw": 4.56861,
+    "final_ema": 4.5679,
+    "delta_ema": 0.16143,
+    "wall_s": 556.3,
+    "peak_vram_gb": 14.64,
+    "fwdbwd_ratio": 1.0246,
+    "step_ratio": 1.2395,
+    "time_ratio": 1.0152,
+    "proj_8xh100_s": 37.08,
+    "history": [
+      {
+        "step": 0,
+        "val_raw": 10.81587,
+        "val_ema": 10.81587
+      },
+      {
+        "step": 150,
+        "val_raw": 5.59994,
+        "val_ema": 5.59994
+      },
+      {
+        "step": 225,
+        "val_raw": 5.14905,
+        "val_ema": 5.14905
+      },
+      {
+        "step": 300,
+        "val_raw": 4.97106,
+        "val_ema": 4.97106
+      },
+      {
+        "step": 360,
+        "val_raw": 4.81725,
+        "val_ema": 4.81725
+      },
+      {
+        "step": 420,
+        "val_raw": 4.70269,
+        "val_ema": 4.70269
+      },
+      {
+        "step": 460,
+        "val_raw": 4.62266,
+        "val_ema": 4.62266
+      },
+      {
+        "step": 500,
+        "val_raw": 4.56861,
+        "val_ema": 4.5679
+      }
+    ]
+  },
+  {
+    "tag": "S2_WarmGrow_Depth35pct",
+    "scale": "mid",
+    "steps": 500,
+    "final_raw": 4.53588,
+    "final_ema": 4.53343,
+    "delta_ema": 0.12696,
+    "wall_s": 530.8,
+    "peak_vram_gb": 14.61,
+    "fwdbwd_ratio": 0.9999,
+    "step_ratio": 1.184,
+    "time_ratio": 0.9747,
+    "proj_8xh100_s": 34.0,
+    "history": [
+      {
+        "step": 0,
+        "val_raw": 10.81631,
+        "val_ema": 10.81631
+      },
+      {
+        "step": 150,
+        "val_raw": 6.06623,
+        "val_ema": 6.06623
+      },
+      {
+        "step": 225,
+        "val_raw": 5.16095,
+        "val_ema": 5.16095
+      },
+      {
+        "step": 300,
+        "val_raw": 4.95541,
+        "val_ema": 4.95541
+      },
+      {
+        "step": 360,
+        "val_raw": 4.77672,
+        "val_ema": 4.77672
+      },
+      {
+        "step": 420,
+        "val_raw": 4.6624,
+        "val_ema": 4.6624
+      },
+      {
+        "step": 460,
+        "val_raw": 4.58854,
+        "val_ema": 4.58854
+      },
+      {
+        "step": 500,
+        "val_raw": 4.53588,
+        "val_ema": 4.53343
+      }
+    ]
+  },
+  {
+    "tag": "S3_LowDim3x_Ngram_Plus4Gram",
+    "scale": "mid",
+    "steps": 500,
+    "final_raw": 4.62729,
+    "final_ema": 4.62723,
+    "delta_ema": 0.22076,
+    "wall_s": 538.5,
+    "peak_vram_gb": 13.67,
+    "fwdbwd_ratio": 0.9979,
+    "step_ratio": 1.3413,
+    "time_ratio": 0.9337,
+    "proj_8xh100_s": 36.9,
+    "history": [
+      {
+        "step": 0,
+        "val_raw": 10.81504,
+        "val_ema": 10.81504
+      },
+      {
+        "step": 150,
+        "val_raw": 5.74821,
+        "val_ema": 5.74821
+      },
+      {
+        "step": 225,
+        "val_raw": 5.14797,
+        "val_ema": 5.14797
+      },
+      {
+        "step": 300,
+        "val_raw": 5.00318,
+        "val_ema": 5.00318
+      },
+      {
+        "step": 360,
+        "val_raw": 4.89154,
+        "val_ema": 4.89154
+      },
+      {
+        "step": 420,
+        "val_raw": 4.79825,
+        "val_ema": 4.79825
+      },
+      {
+        "step": 460,
+        "val_raw": 4.69078,
+        "val_ema": 4.69078
+      },
+      {
+        "step": 500,
+        "val_raw": 4.62729,
+        "val_ema": 4.62723
+      }
+    ]
+  },
+  {
+    "tag": "S4_Unbiased_Stratified_P6144",
+    "scale": "mid",
+    "steps": 500,
+    "final_raw": 4.45336,
+    "final_ema": 4.45395,
+    "delta_ema": 0.04748,
+    "wall_s": 224.7,
+    "peak_vram_gb": 14.61,
+    "fwdbwd_ratio": 0.3201,
+    "step_ratio": 1.0652,
+    "time_ratio": 0.8992,
+    "proj_8xh100_s": 28.22,
+    "history": [
+      {
+        "step": 0,
+        "val_raw": 10.81631,
+        "val_ema": 10.81631
+      },
+      {
+        "step": 150,
+        "val_raw": 5.39369,
+        "val_ema": 5.39369
+      },
+      {
+        "step": 225,
+        "val_raw": 5.03102,
+        "val_ema": 5.03102
+      },
+      {
+        "step": 300,
+        "val_raw": 4.83029,
+        "val_ema": 4.83029
+      },
+      {
+        "step": 360,
+        "val_raw": 4.68545,
+        "val_ema": 4.68545
+      },
+      {
+        "step": 420,
+        "val_raw": 4.58325,
+        "val_ema": 4.58325
+      },
+      {
+        "step": 460,
+        "val_raw": 4.51539,
+        "val_ema": 4.51539
+      },
+      {
+        "step": 500,
+        "val_raw": 4.45336,
+        "val_ema": 4.45395
+      }
+    ]
+  },
+  {
+    "tag": "S5_ExcessLoss_Top65_SelHead",
+    "scale": "mid",
+    "steps": 500,
+    "final_raw": 4.48655,
+    "final_ema": 4.50193,
+    "delta_ema": 0.09546,
+    "wall_s": 448.9,
+    "peak_vram_gb": 14.73,
+    "fwdbwd_ratio": 0.7318,
+    "step_ratio": 1.1354,
+    "time_ratio": 0.9412,
+    "proj_8xh100_s": 31.49,
+    "history": [
+      {
+        "step": 0,
+        "val_raw": 10.81631,
+        "val_ema": 10.81631
+      },
+      {
+        "step": 150,
+        "val_raw": 6.62625,
+        "val_ema": 6.62625
+      },
+      {
+        "step": 225,
+        "val_raw": 6.59606,
+        "val_ema": 6.59606
+      },
+      {
+        "step": 300,
+        "val_raw": 6.69991,
+        "val_ema": 6.69991
+      },
+      {
+        "step": 360,
+        "val_raw": 6.69413,
+        "val_ema": 6.69413
+      },
+      {
+        "step": 420,
+        "val_raw": 6.63664,
+        "val_ema": 6.63664
+      },
+      {
+        "step": 460,
+        "val_raw": 4.6436,
+        "val_ema": 4.6436
+      },
+      {
+        "step": 500,
+        "val_raw": 4.48655,
+        "val_ema": 4.50193
+      }
+    ]
+  },
+  {
+    "tag": "S6_Centered_MoD_MLP_62pct",
+    "scale": "mid",
+    "steps": 500,
+    "final_raw": 4.37693,
+    "final_ema": 4.37358,
+    "delta_ema": -0.03289,
+    "wall_s": 536.0,
+    "peak_vram_gb": 14.56,
+    "fwdbwd_ratio": 0.9852,
+    "step_ratio": 0.9408,
+    "time_ratio": 0.9909,
+    "proj_8xh100_s": 27.46,
+    "history": [
+      {
+        "step": 0,
+        "val_raw": 10.81626,
+        "val_ema": 10.81626
+      },
+      {
+        "step": 150,
+        "val_raw": 5.12547,
+        "val_ema": 5.12547
+      },
+      {
+        "step": 225,
+        "val_raw": 4.83893,
+        "val_ema": 4.83893
+      },
+      {
+        "step": 300,
+        "val_raw": 4.70063,
+        "val_ema": 4.70063
+      },
+      {
+        "step": 360,
+        "val_raw": 4.56819,
+        "val_ema": 4.56819
+      },
+      {
+        "step": 420,
+        "val_raw": 4.47983,
+        "val_ema": 4.47983
+      },
+      {
+        "step": 460,
+        "val_raw": 4.42129,
+        "val_ema": 4.42129
+      },
+      {
+        "step": 500,
+        "val_raw": 4.37693,
+        "val_ema": 4.37358
+      }
+    ]
+  }
+]

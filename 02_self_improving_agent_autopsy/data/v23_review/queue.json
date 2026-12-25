@@ -1,0 +1,549 @@
+{
+  "by_domain": {
+    "compiled_polyglot": {
+      "dev_reference_matches": 139,
+      "eligible": 0,
+      "eligible_chains": 0,
+      "eligible_chains_with_rate_one": 0,
+      "pairs": 697,
+      "prompts": 355,
+      "same_dev_language_chain": 139,
+      "source": {
+        "reference": 697
+      }
+    },
+    "python_algo": {
+      "dev_reference_matches": 69,
+      "eligible": 211,
+      "eligible_chains": 134,
+      "eligible_chains_with_rate_one": 78,
+      "pairs": 718,
+      "prompts": 250,
+      "same_dev_language_chain": 269,
+      "source": {
+        "model_recovery": 378,
+        "raw_passed": 182,
+        "reference": 158
+      }
+    },
+    "swe_polyglot": {
+      "dev_reference_matches": 0,
+      "eligible": 0,
+      "eligible_chains": 0,
+      "eligible_chains_with_rate_one": 0,
+      "pairs": 430,
+      "prompts": 2,
+      "same_dev_language_chain": 0,
+      "source": {
+        "model_recovery": 149,
+        "raw_passed": 137,
+        "reference": 144
+      }
+    }
+  },
+  "compiled_by_language": {
+    "cpp20": 219,
+    "go": 240,
+    "rust": 238
+  },
+  "compiled_failures_without_main_pattern": 694,
+  "distinct_matched_dev_pipeline_tasks": 55,
+  "first_wave_completed": "2026-12-20T20:40:30.797+00:00",
+  "goldilocks": 0,
+  "last_wave_completed": "2026-12-21T00:22:19.653+00:00",
+  "learner_decisions_at_cutoff": 3,
+  "ledger_heads": {
+    "trainer": "0c407e46a85c4365ad88dd580e5a2a22ca9d4d8595727278c0a2a387a7995d32",
+    "worker_rtx4090_w1": "26da24fdd5745441df25c88aab40de1764a33af49808fda4865fdf192aee4d84",
+    "worker_rtx4090_w2": "df941db02255b81ec8d0d41ffae03fe39cdbf0ddc8009f722b08da27470449f7",
+    "worker_rtx4090_w3": "fab76e0ad1d15215ad68545a0679d948847a46d14d9d201d5508ef47f1e35cf4"
+  },
+  "promotions_at_cutoff": 0,
+  "quarantines": 19,
+  "raw_assisted_pairs": {
+    "0.0/0.5": 311,
+    "0.0/0.75": 999,
+    "0.0/1.0": 216,
+    "1.0/0.0": 75,
+    "1.0/0.5": 244
+  },
+  "reconstructed_draws": [
+    {
+      "alternative_first_24": {
+        "dev_reference_matches": 0,
+        "eligible": 24,
+        "eligible_chains": 24,
+        "eligible_chains_with_rate_one": 24,
+        "pairs": 24,
+        "prompts": 24,
+        "same_dev_language_chain": 0,
+        "source": {
+          "model_recovery": 24
+        }
+      },
+      "draw": {
+        "dev_reference_matches": 0,
+        "eligible": 19,
+        "eligible_chains": 18,
+        "eligible_chains_with_rate_one": 3,
+        "pairs": 64,
+        "prompts": 61,
+        "same_dev_language_chain": 0,
+        "source": {
+          "model_recovery": 19,
+          "raw_passed": 5,
+          "reference": 40
+        }
+      },
+      "pool": {
+        "dev_reference_matches": 89,
+        "eligible": 85,
+        "eligible_chains": 70,
+        "eligible_chains_with_rate_one": 36,
+        "pairs": 746,
+        "prompts": 337,
+        "same_dev_language_chain": 159,
+        "source": {
+          "model_recovery": 206,
+          "raw_passed": 128,
+          "reference": 412
+        }
+      },
+      "reconstructed_first_24": {
+        "dev_reference_matches": 0,
+        "eligible": 12,
+        "eligible_chains": 11,
+        "eligible_chains_with_rate_one": 2,
+        "pairs": 24,
+        "prompts": 23,
+        "same_dev_language_chain": 0,
+        "source": {
+          "model_recovery": 12,
+          "reference": 12
+        }
+      },
+      "returned": 682,
+      "utc": "2026-12-20T22:03:39.983+00:00"
+    },
+    {
+      "alternative_first_24": {
+        "dev_reference_matches": 0,
+        "eligible": 24,
+        "eligible_chains": 24,
+        "eligible_chains_with_rate_one": 24,
+        "pairs": 24,
+        "prompts": 24,
+        "same_dev_language_chain": 0,
+        "source": {
+          "model_recovery": 24
+        }
+      },
+      "draw": {
+        "dev_reference_matches": 0,
+        "eligible": 16,
+        "eligible_chains": 16,
+        "eligible_chains_with_rate_one": 6,
+        "pairs": 64,
+        "prompts": 63,
+        "same_dev_language_chain": 2,
+        "source": {
+          "model_recovery": 17,
+          "raw_passed": 11,
+          "reference": 36
+        }
+      },
+      "pool": {
+        "dev_reference_matches": 90,
+        "eligible": 72,
+        "eligible_chains": 57,
+        "eligible_chains_with_rate_one": 35,
+        "pairs": 732,
+        "prompts": 301,
+        "same_dev_language_chain": 168,
+        "source": {
+          "model_recovery": 208,
+          "raw_passed": 132,
+          "reference": 392
+        }
+      },
+      "reconstructed_first_24": {
+        "dev_reference_matches": 0,
+        "eligible": 8,
+        "eligible_chains": 8,
+        "eligible_chains_with_rate_one": 4,
+        "pairs": 24,
+        "prompts": 24,
+        "same_dev_language_chain": 0,
+        "source": {
+          "model_recovery": 8,
+          "reference": 16
+        }
+      },
+      "returned": 668,
+      "utc": "2026-12-20T22:09:37.510+00:00"
+    },
+    {
+      "alternative_first_24": {
+        "dev_reference_matches": 0,
+        "eligible": 24,
+        "eligible_chains": 24,
+        "eligible_chains_with_rate_one": 24,
+        "pairs": 24,
+        "prompts": 24,
+        "same_dev_language_chain": 0,
+        "source": {
+          "model_recovery": 24
+        }
+      },
+      "draw": {
+        "dev_reference_matches": 0,
+        "eligible": 18,
+        "eligible_chains": 18,
+        "eligible_chains_with_rate_one": 11,
+        "pairs": 64,
+        "prompts": 64,
+        "same_dev_language_chain": 0,
+        "source": {
+          "model_recovery": 18,
+          "raw_passed": 7,
+          "reference": 39
+        }
+      },
+      "pool": {
+        "dev_reference_matches": 93,
+        "eligible": 62,
+        "eligible_chains": 47,
+        "eligible_chains_with_rate_one": 31,
+        "pairs": 716,
+        "prompts": 261,
+        "same_dev_language_chain": 174,
+        "source": {
+          "model_recovery": 203,
+          "raw_passed": 131,
+          "reference": 382
+        }
+      },
+      "reconstructed_first_24": {
+        "dev_reference_matches": 0,
+        "eligible": 7,
+        "eligible_chains": 7,
+        "eligible_chains_with_rate_one": 5,
+        "pairs": 24,
+        "prompts": 24,
+        "same_dev_language_chain": 0,
+        "source": {
+          "model_recovery": 7,
+          "reference": 17
+        }
+      },
+      "returned": 652,
+      "utc": "2026-12-20T22:15:34.098+00:00"
+    },
+    {
+      "alternative_first_24": {
+        "dev_reference_matches": 0,
+        "eligible": 24,
+        "eligible_chains": 24,
+        "eligible_chains_with_rate_one": 24,
+        "pairs": 24,
+        "prompts": 24,
+        "same_dev_language_chain": 0,
+        "source": {
+          "model_recovery": 24
+        }
+      },
+      "draw": {
+        "dev_reference_matches": 1,
+        "eligible": 26,
+        "eligible_chains": 26,
+        "eligible_chains_with_rate_one": 14,
+        "pairs": 64,
+        "prompts": 61,
+        "same_dev_language_chain": 2,
+        "source": {
+          "model_recovery": 29,
+          "raw_passed": 6,
+          "reference": 29
+        }
+      },
+      "pool": {
+        "dev_reference_matches": 110,
+        "eligible": 64,
+        "eligible_chains": 46,
+        "eligible_chains_with_rate_one": 30,
+        "pairs": 805,
+        "prompts": 255,
+        "same_dev_language_chain": 206,
+        "source": {
+          "model_recovery": 236,
+          "raw_passed": 143,
+          "reference": 426
+        }
+      },
+      "reconstructed_first_24": {
+        "dev_reference_matches": 1,
+        "eligible": 10,
+        "eligible_chains": 10,
+        "eligible_chains_with_rate_one": 6,
+        "pairs": 24,
+        "prompts": 24,
+        "same_dev_language_chain": 2,
+        "source": {
+          "model_recovery": 11,
+          "reference": 13
+        }
+      },
+      "returned": 741,
+      "utc": "2026-12-20T22:35:51.048+00:00"
+    },
+    {
+      "alternative_first_24": {
+        "dev_reference_matches": 0,
+        "eligible": 24,
+        "eligible_chains": 24,
+        "eligible_chains_with_rate_one": 23,
+        "pairs": 24,
+        "prompts": 24,
+        "same_dev_language_chain": 0,
+        "source": {
+          "model_recovery": 24
+        }
+      },
+      "draw": {
+        "dev_reference_matches": 2,
+        "eligible": 21,
+        "eligible_chains": 19,
+        "eligible_chains_with_rate_one": 11,
+        "pairs": 64,
+        "prompts": 61,
+        "same_dev_language_chain": 4,
+        "source": {
+          "model_recovery": 22,
+          "raw_passed": 8,
+          "reference": 34
+        }
+      },
+      "pool": {
+        "dev_reference_matches": 126,
+        "eligible": 58,
+        "eligible_chains": 36,
+        "eligible_chains_with_rate_one": 23,
+        "pairs": 903,
+        "prompts": 248,
+        "same_dev_language_chain": 238,
+        "source": {
+          "model_recovery": 246,
+          "raw_passed": 163,
+          "reference": 494
+        }
+      },
+      "reconstructed_first_24": {
+        "dev_reference_matches": 1,
+        "eligible": 10,
+        "eligible_chains": 10,
+        "eligible_chains_with_rate_one": 2,
+        "pairs": 24,
+        "prompts": 24,
+        "same_dev_language_chain": 1,
+        "source": {
+          "model_recovery": 10,
+          "reference": 14
+        }
+      },
+      "returned": 839,
+      "utc": "2026-12-20T22:56:01.441+00:00"
+    },
+    {
+      "alternative_first_24": {
+        "dev_reference_matches": 0,
+        "eligible": 24,
+        "eligible_chains": 24,
+        "eligible_chains_with_rate_one": 22,
+        "pairs": 24,
+        "prompts": 24,
+        "same_dev_language_chain": 0,
+        "source": {
+          "model_recovery": 24
+        }
+      },
+      "draw": {
+        "dev_reference_matches": 0,
+        "eligible": 16,
+        "eligible_chains": 15,
+        "eligible_chains_with_rate_one": 8,
+        "pairs": 64,
+        "prompts": 62,
+        "same_dev_language_chain": 1,
+        "source": {
+          "model_recovery": 19,
+          "raw_passed": 4,
+          "reference": 41
+        }
+      },
+      "pool": {
+        "dev_reference_matches": 146,
+        "eligible": 60,
+        "eligible_chains": 35,
+        "eligible_chains_with_rate_one": 22,
+        "pairs": 1086,
+        "prompts": 262,
+        "same_dev_language_chain": 289,
+        "source": {
+          "model_recovery": 297,
+          "raw_passed": 192,
+          "reference": 597
+        }
+      },
+      "reconstructed_first_24": {
+        "dev_reference_matches": 0,
+        "eligible": 5,
+        "eligible_chains": 5,
+        "eligible_chains_with_rate_one": 2,
+        "pairs": 24,
+        "prompts": 24,
+        "same_dev_language_chain": 1,
+        "source": {
+          "model_recovery": 7,
+          "reference": 17
+        }
+      },
+      "returned": 1022,
+      "utc": "2026-12-20T23:29:04.043+00:00"
+    },
+    {
+      "alternative_first_24": {
+        "dev_reference_matches": 0,
+        "eligible": 24,
+        "eligible_chains": 24,
+        "eligible_chains_with_rate_one": 21,
+        "pairs": 24,
+        "prompts": 24,
+        "same_dev_language_chain": 0,
+        "source": {
+          "model_recovery": 24
+        }
+      },
+      "draw": {
+        "dev_reference_matches": 2,
+        "eligible": 18,
+        "eligible_chains": 18,
+        "eligible_chains_with_rate_one": 10,
+        "pairs": 64,
+        "prompts": 63,
+        "same_dev_language_chain": 3,
+        "source": {
+          "model_recovery": 20,
+          "raw_passed": 9,
+          "reference": 35
+        }
+      },
+      "pool": {
+        "dev_reference_matches": 161,
+        "eligible": 64,
+        "eligible_chains": 36,
+        "eligible_chains_with_rate_one": 21,
+        "pairs": 1165,
+        "prompts": 246,
+        "same_dev_language_chain": 322,
+        "source": {
+          "model_recovery": 324,
+          "raw_passed": 217,
+          "reference": 624
+        }
+      },
+      "reconstructed_first_24": {
+        "dev_reference_matches": 0,
+        "eligible": 10,
+        "eligible_chains": 10,
+        "eligible_chains_with_rate_one": 3,
+        "pairs": 24,
+        "prompts": 24,
+        "same_dev_language_chain": 0,
+        "source": {
+          "model_recovery": 10,
+          "reference": 14
+        }
+      },
+      "returned": 1101,
+      "utc": "2026-12-20T23:45:19.935+00:00"
+    },
+    {
+      "alternative_first_24": {
+        "dev_reference_matches": 0,
+        "eligible": 24,
+        "eligible_chains": 24,
+        "eligible_chains_with_rate_one": 20,
+        "pairs": 24,
+        "prompts": 24,
+        "same_dev_language_chain": 0,
+        "source": {
+          "model_recovery": 24
+        }
+      },
+      "draw": {
+        "dev_reference_matches": 4,
+        "eligible": 15,
+        "eligible_chains": 15,
+        "eligible_chains_with_rate_one": 5,
+        "pairs": 64,
+        "prompts": 64,
+        "same_dev_language_chain": 4,
+        "source": {
+          "model_recovery": 15,
+          "raw_passed": 7,
+          "reference": 42
+        }
+      },
+      "pool": {
+        "dev_reference_matches": 193,
+        "eligible": 70,
+        "eligible_chains": 38,
+        "eligible_chains_with_rate_one": 20,
+        "pairs": 1331,
+        "prompts": 274,
+        "same_dev_language_chain": 377,
+        "source": {
+          "model_recovery": 365,
+          "raw_passed": 252,
+          "reference": 714
+        }
+      },
+      "reconstructed_first_24": {
+        "dev_reference_matches": 1,
+        "eligible": 6,
+        "eligible_chains": 6,
+        "eligible_chains_with_rate_one": 1,
+        "pairs": 24,
+        "prompts": 24,
+        "same_dev_language_chain": 1,
+        "source": {
+          "model_recovery": 6,
+          "reference": 18
+        }
+      },
+      "returned": 1267,
+      "utc": "2026-12-21T00:15:10.012+00:00"
+    }
+  ],
+  "source": "Original v23 workers, two assisted samples requested, delta 0.",
+  "suite_hash": "29c447972cfd4db0c81721ca9859efed56f7b78c20f68c590b4a321cde5be725",
+  "total": {
+    "dev_reference_matches": 208,
+    "eligible": 211,
+    "eligible_chains": 134,
+    "eligible_chains_with_rate_one": 78,
+    "pairs": 1845,
+    "prompts": 607,
+    "same_dev_language_chain": 408,
+    "source": {
+      "model_recovery": 527,
+      "raw_passed": 319,
+      "reference": 999
+    }
+  },
+  "unique_dev_reference_matches": 41,
+  "verified_shard_count": 297,
+  "wave_count": 289,
+  "worker_gpu_seconds": 28541.465,
+  "worker_reloads": 0
+}

@@ -1,0 +1,96 @@
+{
+  "draws": [
+    {
+      "utc": "2026-12-20T22:03:39.983+00:00",
+      "new_in_current_top24": 11,
+      "current_model_recoveries": 12,
+      "cumulative_available": 70,
+      "new_in_alternative_24": 24,
+      "new_if_both_assisted_pass": 24
+    },
+    {
+      "utc": "2026-12-20T22:09:37.510+00:00",
+      "new_in_current_top24": 7,
+      "current_model_recoveries": 8,
+      "cumulative_available": 73,
+      "new_in_alternative_24": 24,
+      "new_if_both_assisted_pass": 14
+    },
+    {
+      "utc": "2026-12-20T22:15:34.098+00:00",
+      "new_in_current_top24": 7,
+      "current_model_recoveries": 7,
+      "cumulative_available": 77,
+      "new_in_alternative_24": 24,
+      "new_if_both_assisted_pass": 2
+    },
+    {
+      "utc": "2026-12-20T22:35:51.048+00:00",
+      "new_in_current_top24": 8,
+      "current_model_recoveries": 11,
+      "cumulative_available": 91,
+      "new_in_alternative_24": 19,
+      "new_if_both_assisted_pass": 9
+    },
+    {
+      "utc": "2026-12-20T22:56:01.441+00:00",
+      "new_in_current_top24": 9,
+      "current_model_recoveries": 10,
+      "cumulative_available": 102,
+      "new_in_alternative_24": 11,
+      "new_if_both_assisted_pass": 7
+    },
+    {
+      "utc": "2026-12-20T23:29:04.043+00:00",
+      "new_in_current_top24": 4,
+      "current_model_recoveries": 7,
+      "cumulative_available": 115,
+      "new_in_alternative_24": 13,
+      "new_if_both_assisted_pass": 8
+    },
+    {
+      "utc": "2026-12-20T23:45:19.935+00:00",
+      "new_in_current_top24": 8,
+      "current_model_recoveries": 10,
+      "cumulative_available": 124,
+      "new_in_alternative_24": 9,
+      "new_if_both_assisted_pass": 6
+    },
+    {
+      "utc": "2026-12-21T00:15:10.012+00:00",
+      "new_in_current_top24": 5,
+      "current_model_recoveries": 6,
+      "cumulative_available": 131,
+      "new_in_alternative_24": 7,
+      "new_if_both_assisted_pass": 6
+    },
+    {
+      "utc": "2026-12-21T00:31:12.036+00:00",
+      "new_in_current_top24": 10,
+      "current_model_recoveries": 13,
+      "cumulative_available": 138,
+      "new_in_alternative_24": 7,
+      "new_if_both_assisted_pass": 5
+    }
+  ],
+  "current_first_24": {
+    "pairs": 216,
+    "prompts": 197,
+    "source": {
+      "model_recovery": 84,
+      "reference": 132
+    },
+    "eligible": 79,
+    "eligible_chains": 69,
+    "eligible_chains_with_rate_one": 29,
+    "dev_reference_matches": 3,
+    "same_dev_language_chain": 6
+  },
+  "distinct_in_current": 69,
+  "distinct_if_each_training_family_used_once": 138,
+  "distinct_if_both_pass": 81,
+  "demand": 216,
+  "actual_wave_cost_s": 32063.441,
+  "total_observed_eligible": 149,
+  "note": "Fixed recorded worker outputs and draw times. Current represents reconstructed ranking before replay, not completed updates. Alternative keeps an unused composition pending until selected and withholds repeated credit across draws."
+}

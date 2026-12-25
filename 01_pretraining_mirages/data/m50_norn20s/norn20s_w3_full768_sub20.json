@@ -1,0 +1,58 @@
+[
+  {
+    "tag": "F0_PR416_Full768_ExactAnchor",
+    "scale": "full",
+    "steps": 600,
+    "final_raw": 4.00238,
+    "final_ema": 3.99617,
+    "delta_ema": 0.0,
+    "wall_s": 986.9,
+    "peak_vram_gb": 15.82,
+    "fwdbwd_ratio": 1.0,
+    "step_ratio": 1.0,
+    "time_ratio": 1.0,
+    "proj_8xh100_s": 29.46,
+    "history": [
+      {
+        "step": 0,
+        "val_raw": 10.82002,
+        "val_ema": 10.82002
+      },
+      {
+        "step": 180,
+        "val_raw": 4.67661,
+        "val_ema": 4.67661
+      },
+      {
+        "step": 270,
+        "val_raw": 4.42204,
+        "val_ema": 4.42204
+      },
+      {
+        "step": 360,
+        "val_raw": 4.26728,
+        "val_ema": 4.26728
+      },
+      {
+        "step": 432,
+        "val_raw": 4.1636,
+        "val_ema": 4.1636
+      },
+      {
+        "step": 504,
+        "val_raw": 4.08445,
+        "val_ema": 4.08445
+      },
+      {
+        "step": 552,
+        "val_raw": 4.04607,
+        "val_ema": 4.04607
+      },
+      {
+        "step": 600,
+        "val_raw": 4.00238,
+        "val_ema": 3.99617
+      }
+    ]
+  }
+]

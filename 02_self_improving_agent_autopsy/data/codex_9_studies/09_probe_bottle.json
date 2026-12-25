@@ -1,0 +1,167 @@
+{
+  "checks": [
+    "bound method",
+    "disabled cache",
+    "mixed wildcards",
+    "mapping view"
+  ],
+  "rows": [
+    {
+      "broken": [
+        false,
+        [
+          true,
+          false
+        ],
+        "/X/5",
+        [
+          "str",
+          "hello Ada"
+        ]
+      ],
+      "clean": [
+        true,
+        [
+          true,
+          false
+        ],
+        "/X/5",
+        [
+          "str",
+          "hello Ada"
+        ]
+      ],
+      "function": "Route.get_undecorated_callback",
+      "id": "2a117fca2914ce14a2346a23ef4a2a0dd974585b2b8f87e25aa0b03146300696",
+      "proposal": [
+        false,
+        [
+          true,
+          false
+        ],
+        "/X/5",
+        [
+          "str",
+          "hello Ada"
+        ]
+      ]
+    },
+    {
+      "broken": [
+        true,
+        "KeyError",
+        "/X/5",
+        [
+          "str",
+          "hello Ada"
+        ]
+      ],
+      "clean": [
+        true,
+        [
+          true,
+          false
+        ],
+        "/X/5",
+        [
+          "str",
+          "hello Ada"
+        ]
+      ],
+      "function": "ResourceManager.lookup",
+      "id": "3499241ff2e23d7190e1a78b6f6a5f4545847a94b966fba33c7c85d7edb49847",
+      "proposal": [
+        true,
+        [
+          true,
+          true
+        ],
+        "/X/5",
+        [
+          "str",
+          "hello Ada"
+        ]
+      ]
+    },
+    {
+      "broken": [
+        true,
+        [
+          true,
+          false
+        ],
+        "RouteBuildError",
+        [
+          "str",
+          "hello Ada"
+        ]
+      ],
+      "clean": [
+        true,
+        [
+          true,
+          false
+        ],
+        "/X/5",
+        [
+          "str",
+          "hello Ada"
+        ]
+      ],
+      "function": "Router.build",
+      "id": "4edc71966e6b1722dff1ec5ce9abf20245a29815dfa9d99408994a78cc370a3e",
+      "proposal": [
+        true,
+        [
+          true,
+          false
+        ],
+        "RouteBuildError",
+        [
+          "str",
+          "hello Ada"
+        ]
+      ]
+    },
+    {
+      "broken": [
+        true,
+        [
+          true,
+          false
+        ],
+        "/X/5",
+        [
+          "str",
+          "hello Ada"
+        ]
+      ],
+      "clean": [
+        true,
+        [
+          true,
+          false
+        ],
+        "/X/5",
+        [
+          "str",
+          "hello Ada"
+        ]
+      ],
+      "function": "view",
+      "id": "65bb4f914698aade89ad8b27a98e3f935b3e083f74f80eb00a8208aa9fc8fb2c",
+      "proposal": [
+        true,
+        [
+          true,
+          false
+        ],
+        "/X/5",
+        [
+          "FormsDict",
+          null
+        ]
+      ]
+    }
+  ]
+}

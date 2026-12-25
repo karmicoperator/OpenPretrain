@@ -1,0 +1,153 @@
+{
+  "prompts": 380,
+  "domains": {
+    "compiled_polyglot": {
+      "n": 407,
+      "rates": {
+        "0.75": 407
+      },
+      "gold": 376,
+      "p_med": 166,
+      "w_med": 667,
+      "f_med": 623,
+      "trim704_win": 196,
+      "trim704_fail": 98,
+      "trim704_either": 196,
+      "trim832_either": 86,
+      "prompt_too_long": 0,
+      "fails_missing_main": 405,
+      "wins_have_main": 407,
+      "standalone": 0
+    },
+    "python_algo": {
+      "n": 204,
+      "rates": {
+        "0.75": 59,
+        "1.0": 73,
+        "0.5": 72
+      },
+      "gold": 190,
+      "p_med": 184.0,
+      "w_med": 360.5,
+      "f_med": 685.0,
+      "trim704_win": 0,
+      "trim704_fail": 83,
+      "trim704_either": 83,
+      "trim832_either": 0,
+      "prompt_too_long": 0
+    },
+    "swe_debug": {
+      "n": 231,
+      "rates": {
+        "0.75": 170,
+        "1.0": 47,
+        "0.5": 14
+      },
+      "gold": 216,
+      "p_med": 272,
+      "w_med": 481,
+      "f_med": 550,
+      "trim704_win": 0,
+      "trim704_fail": 0,
+      "trim704_either": 0,
+      "trim832_either": 0,
+      "prompt_too_long": 0
+    }
+  },
+  "start": "2026-12-21T08:14:15+00:00",
+  "end": "2026-12-21T10:18:51+00:00",
+  "records": 842,
+  "draws_for_three_completed_cycles": [
+    {
+      "cycle": 1,
+      "spillover_match": true,
+      "batch": 96,
+      "slots": 36,
+      "goldilocks_count": 0,
+      "by_domain": {
+        "compiled_polyglot": 32,
+        "python_algo": 32,
+        "swe_debug": 32
+      },
+      "compiled_polyglot": {
+        "n": 12,
+        "truncated_winners": 12,
+        "truncated_failures": 8,
+        "fallback": 12
+      },
+      "python_algo": {
+        "n": 12,
+        "truncated_winners": 0,
+        "truncated_failures": 10,
+        "fallback": 3
+      },
+      "swe_debug": {
+        "n": 12,
+        "truncated_winners": 0,
+        "truncated_failures": 0,
+        "fallback": 10
+      }
+    },
+    {
+      "cycle": 2,
+      "spillover_match": true,
+      "batch": 96,
+      "slots": 36,
+      "goldilocks_count": 0,
+      "by_domain": {
+        "compiled_polyglot": 32,
+        "python_algo": 32,
+        "swe_debug": 32
+      },
+      "compiled_polyglot": {
+        "n": 12,
+        "truncated_winners": 12,
+        "truncated_failures": 9,
+        "fallback": 12
+      },
+      "python_algo": {
+        "n": 12,
+        "truncated_winners": 0,
+        "truncated_failures": 10,
+        "fallback": 3
+      },
+      "swe_debug": {
+        "n": 12,
+        "truncated_winners": 0,
+        "truncated_failures": 0,
+        "fallback": 8
+      }
+    },
+    {
+      "cycle": 3,
+      "spillover_match": true,
+      "batch": 96,
+      "slots": 36,
+      "goldilocks_count": 0,
+      "by_domain": {
+        "compiled_polyglot": 32,
+        "python_algo": 32,
+        "swe_debug": 32
+      },
+      "compiled_polyglot": {
+        "n": 12,
+        "truncated_winners": 12,
+        "truncated_failures": 10,
+        "fallback": 12
+      },
+      "python_algo": {
+        "n": 12,
+        "truncated_winners": 0,
+        "truncated_failures": 9,
+        "fallback": 0
+      },
+      "swe_debug": {
+        "n": 12,
+        "truncated_winners": 0,
+        "truncated_failures": 0,
+        "fallback": 9
+      }
+    }
+  ],
+  "note": "Records from workers 25740733 and 25740734. Matches use whole-shard SHA-256 checks and the original spillover order. Draws count the first 36 fresh candidates per cycle before replay and optimization."
+}

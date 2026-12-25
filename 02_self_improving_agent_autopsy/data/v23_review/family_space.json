@@ -1,0 +1,23 @@
+{
+  "skill_primitive_count": 8,
+  "by_depth": {
+    "1": {
+      "raw": 8,
+      "allowed": 0,
+      "seen": 0,
+      "remaining": 0
+    },
+    "2": {
+      "raw": 56,
+      "allowed": 28,
+      "seen": 22,
+      "remaining": 6
+    },
+    "3": {
+      "raw": 336,
+      "allowed": 308,
+      "seen": 127,
+      "remaining": 181
+    }
+  }
+}

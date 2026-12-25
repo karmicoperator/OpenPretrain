@@ -1,0 +1,356 @@
+{
+  "arms": {
+    "fixed": {
+      "accelerating_orders": 1,
+      "first": {
+        "baseline": 4,
+        "candidate": 2,
+        "gains": 0,
+        "losses": 2,
+        "mcnemar_p": 0.5,
+        "mcnemar_scientific": "5.0000000000E-1",
+        "total": 62
+      },
+      "first_to_adaptive": {
+        "baseline": 2,
+        "candidate": 2,
+        "gains": 0,
+        "losses": 0,
+        "mcnemar_p": 1.0,
+        "mcnemar_scientific": "1.0000000000E+0",
+        "total": 62
+      },
+      "macro_pct": [
+        10.0,
+        6.296296296296296,
+        6.296296296296296,
+        6.296296296296296,
+        5.555555555555555,
+        5.555555555555555,
+        5.555555555555555
+      ],
+      "projects": {
+        "boltons": [
+          6.666666666666667,
+          6.666666666666667,
+          6.666666666666667,
+          6.666666666666667,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "funcy": [
+          50.0,
+          50.0,
+          50.0,
+          50.0,
+          50.0,
+          50.0,
+          50.0
+        ],
+        "marshmallow": [
+          33.33333333333333,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "mistune": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "more-itertools": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "pydash": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "schedule": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "sqlparse": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "toolz": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "raw_per_order": [
+        [
+          4,
+          3,
+          3,
+          3,
+          2,
+          2,
+          2
+        ]
+      ]
+    },
+    "recursive": {
+      "accelerating_orders": 1,
+      "first": {
+        "baseline": 4,
+        "candidate": 2,
+        "gains": 0,
+        "losses": 2,
+        "mcnemar_p": 0.5,
+        "mcnemar_scientific": "5.0000000000E-1",
+        "total": 62
+      },
+      "first_to_adaptive": {
+        "baseline": 2,
+        "candidate": 2,
+        "gains": 0,
+        "losses": 0,
+        "mcnemar_p": 1.0,
+        "mcnemar_scientific": "1.0000000000E+0",
+        "total": 62
+      },
+      "macro_pct": [
+        10.0,
+        6.296296296296296,
+        6.296296296296296,
+        6.296296296296296,
+        5.555555555555555,
+        5.555555555555555,
+        5.555555555555555
+      ],
+      "projects": {
+        "boltons": [
+          6.666666666666667,
+          6.666666666666667,
+          6.666666666666667,
+          6.666666666666667,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "funcy": [
+          50.0,
+          50.0,
+          50.0,
+          50.0,
+          50.0,
+          50.0,
+          50.0
+        ],
+        "marshmallow": [
+          33.33333333333333,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "mistune": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "more-itertools": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "pydash": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "schedule": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "sqlparse": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "toolz": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "raw_per_order": [
+        [
+          4,
+          3,
+          3,
+          3,
+          2,
+          2,
+          2
+        ]
+      ]
+    }
+  },
+  "decision": {
+    "acceleration": {
+      "adjusted": 1.0,
+      "losses": 1,
+      "p": 0.75,
+      "passed": false,
+      "points": 2.9629629629629624,
+      "required": 2,
+      "ties": 7,
+      "wins": 1
+    },
+    "gain": {
+      "adjusted": 1.0,
+      "losses": 2,
+      "p": 1.0,
+      "passed": false,
+      "points": -4.444444444444444,
+      "required": 5,
+      "ties": 7,
+      "wins": 0
+    },
+    "over_fixed": {
+      "adjusted": 1.0,
+      "losses": 0,
+      "p": 1.0,
+      "passed": false,
+      "points": 0.0,
+      "required": 2,
+      "ties": 9,
+      "wins": 0
+    }
+  },
+  "exact": {
+    "fixed": [
+      [
+        3,
+        3,
+        3,
+        3,
+        2,
+        2,
+        2
+      ]
+    ],
+    "recursive": [
+      [
+        3,
+        3,
+        3,
+        3,
+        2,
+        2,
+        2
+      ]
+    ]
+  },
+  "lock": {
+    "encoder": {
+      "checkpoint_sha256": "d96ba0f4c47337b2829c8311769bc6b892e9da8d32c5d21e0ee57ac85f21d6c9",
+      "encoder_after": "89b6d0b1ec6697928ec2fb61eb01d4b10cd41bad9c26347ae56836ada71013bb",
+      "encoder_before": "89b6d0b1ec6697928ec2fb61eb01d4b10cd41bad9c26347ae56836ada71013bb",
+      "frozen_encoder_parameters": 107654465,
+      "zero_core_drift_100pct": true
+    },
+    "files": {
+      "plan.json": "fb5ae08887b370240c777a8c38f754f488f2c056ebfce2b4ef4b0a7d12f14c7c",
+      "prompts.json": "807e1ec4540dbc3cf07f7bf952e7ab77d7b440a012b0d58d5f62a464a0348355"
+    },
+    "guard": {
+      "admitted": 130,
+      "considered": 131,
+      "guard_checks": 392,
+      "ngram": 10,
+      "seals": {
+        "he": 164,
+        "mbpp": 257,
+        "stem": 765,
+        "swe": 500
+      }
+    },
+    "unique": 222
+  },
+  "model_sha256": "cc324af070c2ecbfd324a30884d2f951a7ff756aba85cb811a6ec436933bb046",
+  "passed": false,
+  "reasons": {
+    "fixed": {
+      "execution_error": 1,
+      "failed_tests": 39,
+      "invalid_or_unchanged": 20,
+      "passed": 2
+    },
+    "recursive": {
+      "execution_error": 1,
+      "failed_tests": 38,
+      "invalid_or_unchanged": 21,
+      "passed": 2
+    }
+  },
+  "regressing": 56,
+  "replies": "c347d4c42bc41f781a7ac029326ce555eafc4548b5a635675260b618478ae419",
+  "tokens": 4003,
+  "total": 62,
+  "unique_valid": 92,
+  "zero_core_drift_100pct": true
+}

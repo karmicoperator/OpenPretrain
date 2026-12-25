@@ -1,0 +1,17 @@
+{
+  "c1_old": 127.89,
+  "c1_ext": 111.0,
+  "c1p_ext": 105.84,
+  "c2d_s2": 103.34,
+  "total_bits": 24.55,
+  "shares_bits": {
+    "baseline_lr": 16.89,
+    "gate_genes": 5.16,
+    "weight_generator": 2.5
+  },
+  "shares_pct": {
+    "baseline_lr": 68.79837067209776,
+    "gate_genes": 21.018329938900205,
+    "weight_generator": 10.183299389002036
+  }
+}

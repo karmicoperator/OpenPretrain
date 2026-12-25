@@ -1,0 +1,528 @@
+[
+  {
+    "job": "25702669",
+    "k": 96,
+    "cycle": 1,
+    "completed_utc": "2026-12-20T22:09:36+00:00",
+    "baseline": 30,
+    "candidate": 30,
+    "gains": null,
+    "losses": null,
+    "p": null,
+    "logged_core_check_passed": true,
+    "kl": 0.0,
+    "published": false,
+    "rolled_back": true,
+    "wall_s": 359.8721,
+    "rejection": "insufficient_net_wins:0<2",
+    "ops": null,
+    "batch_pairs": 64,
+    "goldilocks": 0
+  },
+  {
+    "job": "25702669",
+    "k": 96,
+    "cycle": 2,
+    "completed_utc": "2026-12-20T22:15:33+00:00",
+    "baseline": 30,
+    "candidate": 30,
+    "gains": null,
+    "losses": null,
+    "p": null,
+    "logged_core_check_passed": true,
+    "kl": 0.0,
+    "published": false,
+    "rolled_back": true,
+    "wall_s": 357.0426,
+    "rejection": "insufficient_net_wins:0<2",
+    "ops": null,
+    "batch_pairs": 64,
+    "goldilocks": 0
+  },
+  {
+    "job": "25707185",
+    "k": 96,
+    "cycle": 1,
+    "completed_utc": "2026-12-20T23:45:18+00:00",
+    "baseline": 27,
+    "candidate": 32,
+    "gains": 15,
+    "losses": 10,
+    "p": 0.212178,
+    "logged_core_check_passed": false,
+    "kl": 0.126295,
+    "published": false,
+    "rolled_back": true,
+    "wall_s": 976.0542,
+    "rejection": "mcnemar_not_significant:p=0.2122>0.1000|base_kl_exceeded:0.1263>0.08|zero_core_drift_failed:[]",
+    "ops": [],
+    "batch_pairs": 64,
+    "goldilocks": 0,
+    "delta": {
+      "compiled_polyglot": 1,
+      "python_algo": 3,
+      "swe_debug": 1
+    },
+    "parent": {
+      "compiled_polyglot": 1,
+      "python_algo": 20,
+      "swe_debug": 6
+    }
+  },
+  {
+    "job": "25710539",
+    "k": 96,
+    "cycle": 1,
+    "completed_utc": "2026-12-21T00:31:10+00:00",
+    "baseline": 27,
+    "candidate": 31,
+    "gains": 12,
+    "losses": 8,
+    "p": 0.251722,
+    "logged_core_check_passed": false,
+    "kl": 0.140693,
+    "published": false,
+    "rolled_back": true,
+    "wall_s": 963.1154,
+    "rejection": "mcnemar_not_significant:p=0.2517>0.1000|base_kl_exceeded:0.1407>0.08|zero_core_drift_failed:tensors=[]:h0_bit_exact=False",
+    "ops": [],
+    "batch_pairs": 64,
+    "goldilocks": 0,
+    "delta": {
+      "compiled_polyglot": 1,
+      "python_algo": -1,
+      "swe_debug": 4
+    },
+    "parent": {
+      "compiled_polyglot": 1,
+      "python_algo": 20,
+      "swe_debug": 6
+    }
+  },
+  {
+    "job": "25713900",
+    "k": 96,
+    "cycle": 1,
+    "completed_utc": "2026-12-21T01:21:57+00:00",
+    "baseline": 30,
+    "candidate": 25,
+    "gains": 6,
+    "losses": 11,
+    "p": 0.928268,
+    "logged_core_check_passed": false,
+    "kl": 0.089018,
+    "published": false,
+    "rolled_back": true,
+    "wall_s": 1100.0579,
+    "rejection": "stratum_regression_veto:swe_debug=-10.00pp<-2.50pp|base_kl_exceeded:0.0890>0.08|zero_core_drift_failed:tensors=[]:h0_bit_exact=False:max_diff=1.141e+00",
+    "ops": [],
+    "batch_pairs": 64,
+    "goldilocks": 0,
+    "delta": {
+      "compiled_polyglot": 0,
+      "python_algo": -1,
+      "swe_debug": -4
+    },
+    "parent": {
+      "compiled_polyglot": 1,
+      "python_algo": 20,
+      "swe_debug": 9
+    }
+  },
+  {
+    "job": "25720283",
+    "k": 96,
+    "cycle": 1,
+    "completed_utc": "2026-12-21T03:10:06+00:00",
+    "baseline": 28,
+    "candidate": 27,
+    "gains": 3,
+    "losses": 4,
+    "p": 0.773438,
+    "logged_core_check_passed": true,
+    "kl": 0.005716,
+    "published": false,
+    "rolled_back": true,
+    "wall_s": 1132.1289,
+    "rejection": "stratum_regression_veto:swe_debug=-5.00pp<-2.50pp",
+    "ops": [],
+    "batch_pairs": 64,
+    "goldilocks": 0,
+    "delta": {
+      "compiled_polyglot": 0,
+      "python_algo": 1,
+      "swe_debug": -2
+    },
+    "parent": {
+      "compiled_polyglot": 2,
+      "python_algo": 18,
+      "swe_debug": 8
+    }
+  },
+  {
+    "job": "25698000",
+    "k": 160,
+    "cycle": 1,
+    "completed_utc": "2026-12-21T04:04:56+00:00",
+    "baseline": 59,
+    "candidate": 60,
+    "gains": 6,
+    "losses": 5,
+    "p": 0.5,
+    "logged_core_check_passed": true,
+    "kl": 0.0219,
+    "published": false,
+    "rolled_back": true,
+    "wall_s": 1576.1828,
+    "rejection": "stratum_regression_veto:swe_debug=-5.00pp<-2.50pp",
+    "ops": [
+      "grow_recurrent_depth_loop"
+    ],
+    "batch_pairs": 96,
+    "goldilocks": 0,
+    "delta": {
+      "compiled_polyglot": 3,
+      "python_algo": 0,
+      "swe_debug": -2
+    },
+    "parent": {
+      "compiled_polyglot": 3,
+      "python_algo": 29,
+      "swe_debug": 27
+    }
+  },
+  {
+    "job": "25698000",
+    "k": 160,
+    "cycle": 2,
+    "completed_utc": "2026-12-21T04:24:25+00:00",
+    "baseline": 59,
+    "candidate": 60,
+    "gains": 7,
+    "losses": 6,
+    "p": 0.5,
+    "logged_core_check_passed": true,
+    "kl": 0.017141,
+    "published": false,
+    "rolled_back": true,
+    "wall_s": 1168.0649,
+    "rejection": "stratum_regression_veto:swe_debug=-5.00pp<-2.50pp",
+    "ops": [],
+    "batch_pairs": 96,
+    "goldilocks": 0,
+    "delta": {
+      "compiled_polyglot": 4,
+      "python_algo": -1,
+      "swe_debug": -2
+    },
+    "parent": {
+      "compiled_polyglot": 3,
+      "python_algo": 29,
+      "swe_debug": 27
+    }
+  },
+  {
+    "job": "25698000",
+    "k": 160,
+    "cycle": 3,
+    "completed_utc": "2026-12-21T04:50:17+00:00",
+    "baseline": 59,
+    "candidate": 60,
+    "gains": 8,
+    "losses": 7,
+    "p": 0.5,
+    "logged_core_check_passed": true,
+    "kl": 0.023034,
+    "published": false,
+    "rolled_back": true,
+    "wall_s": 1552.1098,
+    "rejection": "stratum_regression_veto:swe_debug=-10.00pp<-2.50pp",
+    "ops": [
+      "grow_recurrent_depth_loop"
+    ],
+    "batch_pairs": 96,
+    "goldilocks": 0,
+    "delta": {
+      "compiled_polyglot": 4,
+      "python_algo": 1,
+      "swe_debug": -4
+    },
+    "parent": {
+      "compiled_polyglot": 3,
+      "python_algo": 29,
+      "swe_debug": 27
+    }
+  },
+  {
+    "job": "25698000",
+    "k": 160,
+    "cycle": 4,
+    "completed_utc": "2026-12-21T05:07:41+00:00",
+    "baseline": 59,
+    "candidate": 63,
+    "gains": 10,
+    "losses": 6,
+    "p": 0.227249,
+    "logged_core_check_passed": true,
+    "kl": 0.029081,
+    "published": false,
+    "rolled_back": true,
+    "wall_s": 1043.7969,
+    "rejection": "stratum_regression_veto:swe_debug=-5.00pp<-2.50pp",
+    "ops": [],
+    "batch_pairs": 96,
+    "goldilocks": 0,
+    "delta": {
+      "compiled_polyglot": 7,
+      "python_algo": -1,
+      "swe_debug": -2
+    },
+    "parent": {
+      "compiled_polyglot": 3,
+      "python_algo": 29,
+      "swe_debug": 27
+    }
+  },
+  {
+    "job": "25698000",
+    "k": 160,
+    "cycle": 5,
+    "completed_utc": "2026-12-21T05:26:01+00:00",
+    "baseline": 59,
+    "candidate": 62,
+    "gains": 9,
+    "losses": 6,
+    "p": 0.303619,
+    "logged_core_check_passed": true,
+    "kl": 0.015977,
+    "published": false,
+    "rolled_back": true,
+    "wall_s": 1100.1847,
+    "rejection": "mcnemar_not_significant:p=0.3036>0.1000",
+    "ops": [],
+    "batch_pairs": 96,
+    "goldilocks": 0,
+    "delta": {
+      "compiled_polyglot": 2,
+      "python_algo": 2,
+      "swe_debug": -1
+    },
+    "parent": {
+      "compiled_polyglot": 3,
+      "python_algo": 29,
+      "swe_debug": 27
+    }
+  },
+  {
+    "job": "25698000",
+    "k": 160,
+    "cycle": 6,
+    "completed_utc": "2026-12-21T05:44:23+00:00",
+    "baseline": 59,
+    "candidate": 61,
+    "gains": 9,
+    "losses": 7,
+    "p": 0.40181,
+    "logged_core_check_passed": true,
+    "kl": 0.028289,
+    "published": false,
+    "rolled_back": true,
+    "wall_s": 1101.4799,
+    "rejection": "stratum_regression_veto:swe_debug=-15.00pp<-2.50pp",
+    "ops": [],
+    "batch_pairs": 96,
+    "goldilocks": 0,
+    "delta": {
+      "compiled_polyglot": 4,
+      "python_algo": 4,
+      "swe_debug": -6
+    },
+    "parent": {
+      "compiled_polyglot": 3,
+      "python_algo": 29,
+      "swe_debug": 27
+    }
+  },
+  {
+    "job": "25730534",
+    "k": 112,
+    "cycle": 1,
+    "completed_utc": "2026-12-21T07:06:25+00:00",
+    "baseline": 46,
+    "candidate": 44,
+    "gains": 8,
+    "losses": 10,
+    "p": 0.759659,
+    "logged_core_check_passed": true,
+    "kl": 0.000792,
+    "published": false,
+    "rolled_back": true,
+    "wall_s": 1468.8063,
+    "rejection": "stratum_regression_veto:python_algo=-5.00pp<-2.50pp",
+    "ops": [],
+    "batch_pairs": 96,
+    "goldilocks": 0,
+    "delta": {
+      "compiled_polyglot": 0,
+      "python_algo": -2,
+      "swe_debug": 0
+    },
+    "parent": {
+      "compiled_polyglot": 2,
+      "python_algo": 24,
+      "swe_debug": 20
+    }
+  },
+  {
+    "job": "25730534",
+    "k": 112,
+    "cycle": 2,
+    "completed_utc": "2026-12-21T07:33:27+00:00",
+    "baseline": 46,
+    "candidate": 43,
+    "gains": 8,
+    "losses": 11,
+    "p": 0.820358,
+    "logged_core_check_passed": true,
+    "kl": 0.005047,
+    "published": false,
+    "rolled_back": true,
+    "wall_s": 1622.303,
+    "rejection": "stratum_regression_veto:python_algo=-7.50pp<-2.50pp",
+    "ops": [
+      "edit_curriculum_grpo_policy"
+    ],
+    "batch_pairs": 96,
+    "goldilocks": 0,
+    "delta": {
+      "compiled_polyglot": -1,
+      "python_algo": -3,
+      "swe_debug": 1
+    },
+    "parent": {
+      "compiled_polyglot": 2,
+      "python_algo": 24,
+      "swe_debug": 20
+    }
+  },
+  {
+    "job": "25730534",
+    "k": 112,
+    "cycle": 3,
+    "completed_utc": "2026-12-21T08:00:37+00:00",
+    "baseline": 46,
+    "candidate": 46,
+    "gains": 8,
+    "losses": 8,
+    "p": 0.59819,
+    "logged_core_check_passed": true,
+    "kl": 0.007222,
+    "published": false,
+    "rolled_back": true,
+    "wall_s": 1629.4689,
+    "rejection": "stratum_regression_veto:python_algo=-7.50pp<-2.50pp",
+    "ops": [],
+    "batch_pairs": 96,
+    "goldilocks": 0,
+    "delta": {
+      "compiled_polyglot": -1,
+      "python_algo": -3,
+      "swe_debug": 4
+    },
+    "parent": {
+      "compiled_polyglot": 2,
+      "python_algo": 24,
+      "swe_debug": 20
+    }
+  },
+  {
+    "job": "25740731",
+    "k": 112,
+    "cycle": 1,
+    "completed_utc": "2026-12-21T09:04:58+00:00",
+    "baseline": 49,
+    "candidate": 50,
+    "gains": 11,
+    "losses": 10,
+    "p": 0.5,
+    "logged_core_check_passed": true,
+    "kl": 0.104774,
+    "published": false,
+    "rolled_back": true,
+    "wall_s": 1571.6526,
+    "rejection": "stratum_regression_veto:swe_debug=-5.00pp<-2.50pp|base_kl_exceeded:0.1048>0.08",
+    "ops": [],
+    "batch_pairs": 96,
+    "goldilocks": 0,
+    "delta": {
+      "compiled_polyglot": 1,
+      "python_algo": 2,
+      "swe_debug": -2
+    },
+    "parent": {
+      "compiled_polyglot": 2,
+      "python_algo": 22,
+      "swe_debug": 25
+    }
+  },
+  {
+    "job": "25740731",
+    "k": 112,
+    "cycle": 2,
+    "completed_utc": "2026-12-21T09:33:15+00:00",
+    "baseline": 49,
+    "candidate": 47,
+    "gains": 4,
+    "losses": 6,
+    "p": 0.828125,
+    "logged_core_check_passed": true,
+    "kl": 0.018922,
+    "published": false,
+    "rolled_back": true,
+    "wall_s": 1697.2266,
+    "rejection": "stratum_regression_veto:swe_debug=-7.50pp<-2.50pp",
+    "ops": [],
+    "batch_pairs": 96,
+    "goldilocks": 0,
+    "delta": {
+      "compiled_polyglot": 1,
+      "python_algo": 0,
+      "swe_debug": -3
+    },
+    "parent": {
+      "compiled_polyglot": 2,
+      "python_algo": 22,
+      "swe_debug": 25
+    }
+  },
+  {
+    "job": "25740731",
+    "k": 112,
+    "cycle": 3,
+    "completed_utc": "2026-12-21T09:58:24+00:00",
+    "baseline": 49,
+    "candidate": 41,
+    "gains": 6,
+    "losses": 14,
+    "p": 0.979305,
+    "logged_core_check_passed": true,
+    "kl": 0.021358,
+    "published": false,
+    "rolled_back": true,
+    "wall_s": 1509.226,
+    "rejection": "stratum_regression_veto:swe_debug=-17.50pp<-2.50pp",
+    "ops": [],
+    "batch_pairs": 96,
+    "goldilocks": 0,
+    "delta": {
+      "compiled_polyglot": 0,
+      "python_algo": -1,
+      "swe_debug": -7
+    },
+    "parent": {
+      "compiled_polyglot": 2,
+      "python_algo": 22,
+      "swe_debug": 25
+    }
+  }
+]

@@ -1,0 +1,66 @@
+{
+  "track": "w2_cpu_review",
+  "status": "completed",
+  "audit_timestamp_utc": "2026-12-21T01:17:57Z",
+  "report_path": "<HOME>/wall2-latent-thinking/workflows/w2_cpu_review/REPORT.md",
+  "remote_report_path": "~/wall2-latent-thinking/workflows/w2_cpu_review/REPORT.md",
+  "audit_results_json": "<HOME>/wall2-latent-thinking/workflows/w2_cpu_review/audit_results.json",
+  "sha256": {
+    "audit_codex_cpu_jobs.py": "b4bb4d03c40e58725e4b454be4b77f697b3db02919887d77d48786471c30f0ba",
+    "test_audit_codex_cpu_jobs.py": "fe2f45fb094b65b5e0f5c33896818ecaa8d41fc5165be1f72934c3c9d7b2ac81",
+    "audit_results.json": "f398239643f325a1b5c9b19171d37f72bea02e37df14510b4b82b9a31eda5648"
+  },
+  "submitted_cpu_jobs": [
+    "25716569 (FAILED 1:0 in 14s: caught 2**1777 float overflow in exact_binomial_two_sided; fixed with fractions.Fraction)",
+    "25716887 (COMPLETED 0:0 in 24s: first full NumPy read-only audit on cpu-invest)",
+    "25717887 (COMPLETED 0:0 in 29s: final full NumPy read-only audit on cpu-invest capturing completed 25711458 + 25708150 held.npz)"
+  ],
+  "codex_job_counts": {
+    "completed_verified_handed_over": [
+      "25712069",
+      "25711031",
+      "25713096",
+      "25711458"
+    ],
+    "completed_verified_fixed_ref": [
+      "25710338",
+      "25710609",
+      "25710955",
+      "25706892"
+    ],
+    "running_with_partial_artifacts": [
+      "25708150",
+      "25706117",
+      "25705443",
+      "25709455",
+      "25711927",
+      "25713421",
+      "25712031"
+    ],
+    "failed_excluded": [
+      "25710246"
+    ]
+  },
+  "pinned_handoff_hashes_all_matched": true,
+  "key_findings": [
+    "Four handed-over jobs reached COMPLETED (0:0) after Codex's 00:56 UTC handoff \u2014 25712069 (Study 27 Dense null+swap), 25711031 (Study 24 full ref/short/long/actual), 25713096 (Study 25 independent greedy check), and 25711458 (Study 21/23 R4 numerals + foil + demo + fold) \u2014 bringing verified completions to 8/15 valid jobs (plus 25708150 held.npz 49,152-token and 25706117 WinoGrande 1,267-item sub-stages complete on disk).",
+    "Study 17 Matched Held Text (49,152 targets, 25710609 + 25708150 held.npz, provisional pending R4 LAMBADA words): S24 (2.86536 nats, 1.105x D22) fails against K6adapt (2.86268; diff -0.00268 [-0.00670, +0.00132]), loses to unadapted D22 (2.59202) by -0.27335 nats [-0.29552, -0.25062] (-1.24 pp), and loses to equally adapted D22adapt (2.37151) by -0.49386 nats [-0.51554, -0.47207] (-4.99 pp). At matched <=1x D22, S21 loses to D22adapt by -0.58745 nats (-6.42 pp); at 0.493x D22, S10 loses to D10adapt by -0.30338 nats (-3.20 pp). Zero24 (2.91372) alone recovers 70.5% of S24's gain over K6 from zero hidden state.",
+    "Study 21 Counterfactual Foil & Study 25 Greedy Decoding (COMPLETED 25710955, 25711458, 25713096): On 128 altered-solution pairs, R4 S24 false-digit copying explodes from 5 to 57/128 (44.5%; 49 true->foil, 0 foil->true; uptake +40.62 pp [+32.03, +49.22], p=4.44e-16) \u2014 +19.53 pp [+12.50, +27.34] HIGHER blind copying than D22adapt (5->32/128, 25.0%); K6adapt jumps 5->48/128 (37.5%). On 512 direct questions, 25713096 (1,536/1,536 flags matched to 25710955) proves D10adapt's 16/512 score is modal collapse ('10\\n' emitted on 197/512 items; permutation-shuffle p=0.0738 global, p=0.1305 doubly stratified) plus heavy prompt-number copying (198 vs 70.5 expected, p<5e-5).",
+    "Study 24 Sequence-Boundary Intervention (COMPLETED 25711031): Falsifies the single-BOS-vector hypothesis across all 4 panels (BOS-only is 2.10% ref, 2.11% short, 1.54% long, 0.17% actual; long-actual full diff = +0.00410 nats [+0.00260, +0.00568]), while proving that 128-token context truncation inflates apparent supervised gain by 2.48x (+0.22282 short -> +0.09002 long, short-long = +0.13281 [+0.12492, +0.14066]; +0.08592 nats / +1.76 pp genuine non-BOS gain remains at 512 tokens).",
+    "Study 27 Dense Prior Drift & Wrong-Question Swap (COMPLETED 25712069): Full 4,048 C22=40.57%, U22=29.46%, M22=36.36% (-4.21 pp [-6.61, -1.83], 817 fixes vs 960 breaks), sumM22=42.46% (+1.89 pp [-0.30, +4.05], 708 vs 689, 1.52x compute). Newly completed 1,012 swap subset proves W22 (wrong question, 28.76%) equals question-removed U22 (29.20%; diff -0.44 pp), C22-W22 = +12.44 pp [+8.82, +16.00] (p=1.17e-27), and prior subtraction collapses wrong-question accuracy to chance (WM22=25.42%, sumWM22=25.83%).",
+    "Depth Saturation & Transfer (25705443, 25706117, 25711927, 25713421): Exact rational verification confirms all 2,061/4,048 R4 late-depth QA misses have a single rival strictly dominating gold across K4,K5,K6,K8 (K6->K8 changes only 12/4,048). Newly complete R4 WinoGrande (n=1,267, provisional) shows exact K2->K6 flatness (54.93%->54.93%, 64 vs 64, p=1.00), zero transfer from Study 13 truth adaptation (55.01%, +0.08 pp vs K6), and all R4 arms losing to D22 (58.88%) by -3.63 to -4.66 pp (p<=0.033). R8/R16 dev LM (8,192 tok, provisional) saturate by K6 (2.9256) and K8->K16 (2.9284->2.9280) and lag D22 dev (2.5533) by ~0.37 nats.",
+    "Study 23 Projection Folding (COMPLETED 25711458) & Study 15/19 Credit (COMPLETED 25706892): Folding S24 into R4's adapter is numerically exact (max_logit=8.30e-5, nll_delta=6.86e-11, 0 argmax flips) with low-rank update (stable_rank=7.44), but causal FLOPs remain above D22 (1.0973x D22, 0.4395x K6). In Study 15/19, 2-pass BPTT already recovers 99.3% of 8-pass BPTT's 1-step NLL gain; 2-lag filtering cuts gradient MSE 23.02% yet adds only +0.0000218 [-0.0000133, +0.0000589] nats (1 fix, 1 break)."
+  ],
+  "verification_checks": [
+    "All 5 pinned SHA-256 prefixes from WALL2-HANDOFF.md independently verified (5/5 exact match).",
+    "9/9 executable unit tests in test_audit_codex_cpu_jobs.py PASS locally (0.056s) and remotely on cpu-invest (0.143s), including pure-stdlib .npy/.npz parsing, large-n exact rational binomial p-values (n=1,777), exact rational Study 26 dominance, Study 24 boundary decomposition, Study 21 foil metrics, and read-only guard refusing writes inside codex-root.",
+    "Exact machine-precision reconciliation against pre-computed Codex CSVs: Study 27 dense_null macro/CI exact match; Study 24 short scores max_abs_err=0.0; Study 17 dense_full text max_abs_err=1.78e-15; Study 13 output held text max_abs_err=8.88e-15; Study 21 dense_full foil exact match; Study 25 greedy 25713096 matches all 1,536/1,536 flags/arm in 25710955.",
+    "Read-only discipline verified: zero files modified or created inside ~/wall2-codex-review-20261220/; zero GPU jobs submitted; zero running SLURM jobs altered."
+  ],
+  "disagreements_or_caveats": [
+    "Seven of the 11 handed-over jobs remain RUNNING at audit time (25708150 LAMBADA words, 25706117 PIQA 15/38, 25705443 warm starts, 25709455 useful held + replication/r4, 25711927 R8 held+QA, 25713421 R16 held+QA, 25712031 R4 Study 27 null/swap/repeat); all metrics from those jobs are explicitly quarantined as provisional partial artifacts.",
+    "R4 Study 27 prior-drift test T = C6 - (U6 - U2) remains open pending 25712031 completion; Dense Study 27 completion (25712069) shows M22 hurts (-4.21 pp) and sumM22 is statistically flat (+1.89 pp, CI crosses 0 at 1.52x compute).",
+    "All audited measurements are on public TinyLlama / Recurrent-TinyLlama checkpoints on CPU; none are scores for Ouro / Track R1 (separate GPU runs) and CPU wall-clock timings do not establish GPU throughput.",
+    "Ready-now analysis.sbatch joins (bos 25711031 full, drift swap dense=25712069, digits full dense=25710955 r4=25711458, prior demo dense=25710955 r4=25711458) were audited read-only in our own directory rather than executed inside Codex's frozen folder to obey strict read-only isolation."
+  ]
+}

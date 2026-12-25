@@ -1,0 +1,226 @@
+[
+  {
+    "tag": "S0_PR416_ExactAnchor",
+    "scale": "fast",
+    "steps": 500,
+    "final_raw": 4.18045,
+    "final_ema": 4.17513,
+    "delta_ema": 0.0,
+    "wall_s": 533.1,
+    "peak_vram_gb": 14.09,
+    "fwdbwd_ratio": 1.0,
+    "step_ratio": 1.0,
+    "time_ratio": 1.0,
+    "proj_8xh100_s": 29.46,
+    "history": [
+      {
+        "step": 0,
+        "val_raw": 10.81553,
+        "val_ema": 10.81553
+      },
+      {
+        "step": 150,
+        "val_raw": 4.85279,
+        "val_ema": 4.85279
+      },
+      {
+        "step": 225,
+        "val_raw": 4.59247,
+        "val_ema": 4.59247
+      },
+      {
+        "step": 300,
+        "val_raw": 4.45085,
+        "val_ema": 4.45085
+      },
+      {
+        "step": 360,
+        "val_raw": 4.3496,
+        "val_ema": 4.3496
+      },
+      {
+        "step": 420,
+        "val_raw": 4.27198,
+        "val_ema": 4.27198
+      },
+      {
+        "step": 460,
+        "val_raw": 4.21798,
+        "val_ema": 4.21798
+      },
+      {
+        "step": 500,
+        "val_raw": 4.18045,
+        "val_ema": 4.17513
+      }
+    ]
+  },
+  {
+    "tag": "S5_LowRank256_NgramTable_OrthANVIL",
+    "scale": "fast",
+    "steps": 500,
+    "final_raw": 4.16475,
+    "final_ema": 4.16032,
+    "delta_ema": -0.01481,
+    "wall_s": 553.4,
+    "peak_vram_gb": 13.74,
+    "fwdbwd_ratio": 1.0009,
+    "step_ratio": 0.9686,
+    "time_ratio": 0.929,
+    "proj_8xh100_s": 26.51,
+    "history": [
+      {
+        "step": 0,
+        "val_raw": 10.81545,
+        "val_ema": 10.81545
+      },
+      {
+        "step": 150,
+        "val_raw": 4.8268,
+        "val_ema": 4.8268
+      },
+      {
+        "step": 225,
+        "val_raw": 4.56973,
+        "val_ema": 4.56973
+      },
+      {
+        "step": 300,
+        "val_raw": 4.4312,
+        "val_ema": 4.4312
+      },
+      {
+        "step": 360,
+        "val_raw": 4.32544,
+        "val_ema": 4.32544
+      },
+      {
+        "step": 420,
+        "val_raw": 4.2518,
+        "val_ema": 4.2518
+      },
+      {
+        "step": 460,
+        "val_raw": 4.20259,
+        "val_ema": 4.20259
+      },
+      {
+        "step": 500,
+        "val_raw": 4.16475,
+        "val_ema": 4.16032
+      }
+    ]
+  },
+  {
+    "tag": "S6_ClonedProgressiveStacking_25pct",
+    "scale": "fast",
+    "steps": 500,
+    "final_raw": 4.18884,
+    "final_ema": 4.18346,
+    "delta_ema": 0.00833,
+    "wall_s": 526.6,
+    "peak_vram_gb": 14.09,
+    "fwdbwd_ratio": 1.0007,
+    "step_ratio": 1.0161,
+    "time_ratio": 0.9569,
+    "proj_8xh100_s": 28.65,
+    "history": [
+      {
+        "step": 0,
+        "val_raw": 10.81552,
+        "val_ema": 10.81552
+      },
+      {
+        "step": 150,
+        "val_raw": 4.88022,
+        "val_ema": 4.88022
+      },
+      {
+        "step": 225,
+        "val_raw": 4.61427,
+        "val_ema": 4.61427
+      },
+      {
+        "step": 300,
+        "val_raw": 4.46974,
+        "val_ema": 4.46974
+      },
+      {
+        "step": 360,
+        "val_raw": 4.36244,
+        "val_ema": 4.36244
+      },
+      {
+        "step": 420,
+        "val_raw": 4.28334,
+        "val_ema": 4.28334
+      },
+      {
+        "step": 460,
+        "val_raw": 4.22857,
+        "val_ema": 4.22857
+      },
+      {
+        "step": 500,
+        "val_raw": 4.18884,
+        "val_ema": 4.18346
+      }
+    ]
+  },
+  {
+    "tag": "S7_CleanSpeedCombo_FreqIS6K_12ExpAltMoE_Ng8",
+    "scale": "fast",
+    "steps": 500,
+    "final_raw": 4.19039,
+    "final_ema": 4.18718,
+    "delta_ema": 0.01205,
+    "wall_s": 218.2,
+    "peak_vram_gb": 14.24,
+    "fwdbwd_ratio": 1.0112,
+    "step_ratio": 1.0234,
+    "time_ratio": 0.7892,
+    "proj_8xh100_s": 23.8,
+    "history": [
+      {
+        "step": 0,
+        "val_raw": 10.81608,
+        "val_ema": 10.81608
+      },
+      {
+        "step": 150,
+        "val_raw": 4.88274,
+        "val_ema": 4.88274
+      },
+      {
+        "step": 225,
+        "val_raw": 4.61893,
+        "val_ema": 4.61893
+      },
+      {
+        "step": 300,
+        "val_raw": 4.47114,
+        "val_ema": 4.47114
+      },
+      {
+        "step": 360,
+        "val_raw": 4.37179,
+        "val_ema": 4.37179
+      },
+      {
+        "step": 420,
+        "val_raw": 4.29288,
+        "val_ema": 4.29288
+      },
+      {
+        "step": 460,
+        "val_raw": 4.23814,
+        "val_ema": 4.23814
+      },
+      {
+        "step": 500,
+        "val_raw": 4.19039,
+        "val_ema": 4.18718
+      }
+    ]
+  }
+]

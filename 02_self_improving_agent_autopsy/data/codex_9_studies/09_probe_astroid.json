@@ -1,0 +1,33 @@
+{
+  "id": "33ff2d1dfea54c8a1f607a532a297ebd5127bf78b45c13d32d3f92f35a8047f9",
+  "pairs": [
+    "child/known",
+    "known/child",
+    "unknown/unknown",
+    "unknown/known",
+    "child/object"
+  ],
+  "results": {
+    "broken": [
+      false,
+      true,
+      true,
+      false,
+      false
+    ],
+    "clean": [
+      true,
+      false,
+      "_NonDeducibleTypeHierarchy",
+      "_NonDeducibleTypeHierarchy",
+      false
+    ],
+    "proposal_1": [
+      true,
+      false,
+      true,
+      false,
+      true
+    ]
+  }
+}

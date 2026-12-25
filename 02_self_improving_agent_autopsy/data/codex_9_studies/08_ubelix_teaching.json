@@ -1,0 +1,1192 @@
+{
+  "chain": [],
+  "costs": {
+    "fixed": [
+      {
+        "calls": 128,
+        "generated": 18913,
+        "prompt": 54057
+      },
+      {
+        "calls": 128,
+        "generated": 18946,
+        "prompt": 67116
+      },
+      {
+        "calls": 128,
+        "generated": 18946,
+        "prompt": 67116
+      },
+      {
+        "calls": 128,
+        "generated": 18946,
+        "prompt": 66971
+      },
+      {
+        "calls": 128,
+        "generated": 18946,
+        "prompt": 66990
+      },
+      {
+        "calls": 128,
+        "generated": 18815,
+        "prompt": 61624
+      },
+      {
+        "calls": 128,
+        "generated": 18815,
+        "prompt": 61624
+      }
+    ],
+    "recursive": [
+      {
+        "calls": 128,
+        "generated": 18913,
+        "prompt": 54057
+      },
+      {
+        "calls": 128,
+        "generated": 18946,
+        "prompt": 67116
+      },
+      {
+        "calls": 128,
+        "generated": 18946,
+        "prompt": 67116
+      },
+      {
+        "calls": 128,
+        "generated": 18946,
+        "prompt": 66971
+      },
+      {
+        "calls": 128,
+        "generated": 18946,
+        "prompt": 66990
+      },
+      {
+        "calls": 128,
+        "generated": 18815,
+        "prompt": 61624
+      },
+      {
+        "calls": 128,
+        "generated": 18815,
+        "prompt": 61624
+      }
+    ]
+  },
+  "empty_vs_final": {
+    "baseline": 7,
+    "candidate": 7,
+    "gains": 0,
+    "losses": 0,
+    "mcnemar_p": 1.0,
+    "mcnemar_scientific": "1.0000000000E+0",
+    "total": 71
+  },
+  "encoder_sha256": "89b6d0b1ec6697928ec2fb61eb01d4b10cd41bad9c26347ae56836ada71013bb",
+  "exact": {
+    "fixed": [
+      6,
+      6,
+      6,
+      6,
+      6,
+      6,
+      6
+    ],
+    "recursive": [
+      6,
+      6,
+      6,
+      6,
+      6,
+      6,
+      6
+    ]
+  },
+  "first_vs_empty": {
+    "baseline": 7,
+    "candidate": 7,
+    "gains": 0,
+    "losses": 0,
+    "mcnemar_p": 1.0,
+    "mcnemar_scientific": "1.0000000000E+0",
+    "total": 71
+  },
+  "first_vs_final": {
+    "baseline": 7,
+    "candidate": 7,
+    "gains": 0,
+    "losses": 0,
+    "mcnemar_p": 1.0,
+    "mcnemar_scientific": "1.0000000000E+0",
+    "total": 71
+  },
+  "fixed_vs_final": {
+    "baseline": 7,
+    "candidate": 7,
+    "gains": 0,
+    "losses": 0,
+    "mcnemar_p": 1.0,
+    "mcnemar_scientific": "1.0000000000E+0",
+    "total": 71
+  },
+  "located": 35,
+  "losses": [],
+  "metrics": {
+    "arms": {
+      "fixed": {
+        "accelerating_orders": 0,
+        "first": {
+          "baseline": 7,
+          "candidate": 7,
+          "gains": 0,
+          "losses": 0,
+          "mcnemar_p": 1.0,
+          "mcnemar_scientific": "1.0000000000E+0",
+          "total": 71
+        },
+        "first_to_adaptive": {
+          "baseline": 7,
+          "candidate": 7,
+          "gains": 0,
+          "losses": 0,
+          "mcnemar_p": 1.0,
+          "mcnemar_scientific": "1.0000000000E+0",
+          "total": 71
+        },
+        "macro_pct": [
+          9.0625,
+          9.0625,
+          9.0625,
+          9.0625,
+          9.0625,
+          9.0625,
+          9.0625
+        ],
+        "projects": {
+          "dominate": [
+            25.0,
+            25.0,
+            25.0,
+            25.0,
+            25.0,
+            25.0,
+            25.0
+          ],
+          "flashtext": [
+            20.0,
+            20.0,
+            20.0,
+            20.0,
+            20.0,
+            20.0,
+            20.0
+          ],
+          "freezegun": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "grafanalib": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "inflect": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "langdetect": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "pypika": [
+            20.0,
+            20.0,
+            20.0,
+            20.0,
+            20.0,
+            20.0,
+            20.0
+          ],
+          "python-colorlog": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "python-pinyin": [
+            20.0,
+            20.0,
+            20.0,
+            20.0,
+            20.0,
+            20.0,
+            20.0
+          ],
+          "python-qrcode": [
+            40.0,
+            40.0,
+            40.0,
+            40.0,
+            40.0,
+            40.0,
+            40.0
+          ],
+          "python-string-similarity": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "result": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "soupsieve": [
+            20.0,
+            20.0,
+            20.0,
+            20.0,
+            20.0,
+            20.0,
+            20.0
+          ],
+          "stackprinter": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "thefuzz": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "xmltodict": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "raw_per_order": [
+          [
+            7,
+            7,
+            7,
+            7,
+            7,
+            7,
+            7
+          ]
+        ]
+      },
+      "recursive": {
+        "accelerating_orders": 0,
+        "first": {
+          "baseline": 7,
+          "candidate": 7,
+          "gains": 0,
+          "losses": 0,
+          "mcnemar_p": 1.0,
+          "mcnemar_scientific": "1.0000000000E+0",
+          "total": 71
+        },
+        "first_to_adaptive": {
+          "baseline": 7,
+          "candidate": 7,
+          "gains": 0,
+          "losses": 0,
+          "mcnemar_p": 1.0,
+          "mcnemar_scientific": "1.0000000000E+0",
+          "total": 71
+        },
+        "macro_pct": [
+          9.0625,
+          9.0625,
+          9.0625,
+          9.0625,
+          9.0625,
+          9.0625,
+          9.0625
+        ],
+        "projects": {
+          "dominate": [
+            25.0,
+            25.0,
+            25.0,
+            25.0,
+            25.0,
+            25.0,
+            25.0
+          ],
+          "flashtext": [
+            20.0,
+            20.0,
+            20.0,
+            20.0,
+            20.0,
+            20.0,
+            20.0
+          ],
+          "freezegun": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "grafanalib": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "inflect": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "langdetect": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "pypika": [
+            20.0,
+            20.0,
+            20.0,
+            20.0,
+            20.0,
+            20.0,
+            20.0
+          ],
+          "python-colorlog": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "python-pinyin": [
+            20.0,
+            20.0,
+            20.0,
+            20.0,
+            20.0,
+            20.0,
+            20.0
+          ],
+          "python-qrcode": [
+            40.0,
+            40.0,
+            40.0,
+            40.0,
+            40.0,
+            40.0,
+            40.0
+          ],
+          "python-string-similarity": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "result": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "soupsieve": [
+            20.0,
+            20.0,
+            20.0,
+            20.0,
+            20.0,
+            20.0,
+            20.0
+          ],
+          "stackprinter": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "thefuzz": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "xmltodict": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "raw_per_order": [
+          [
+            7,
+            7,
+            7,
+            7,
+            7,
+            7,
+            7
+          ]
+        ]
+      }
+    },
+    "decision": {
+      "acceleration": {
+        "adjusted": 1.0,
+        "losses": 0,
+        "p": 1.0,
+        "passed": false,
+        "points": 0.0,
+        "required": 2,
+        "ties": 16,
+        "wins": 0
+      },
+      "gain": {
+        "adjusted": 1.0,
+        "losses": 0,
+        "p": 1.0,
+        "passed": false,
+        "points": 0.0,
+        "required": 5,
+        "ties": 16,
+        "wins": 0
+      },
+      "over_fixed": {
+        "adjusted": 1.0,
+        "losses": 0,
+        "p": 1.0,
+        "passed": false,
+        "points": 0.0,
+        "required": 2,
+        "ties": 16,
+        "wins": 0
+      }
+    },
+    "passed": false
+  },
+  "model_sha256": "509287f78cb4d4cf6b3843734733b914b2c158e43e22a7f4bf5e963800894d3c",
+  "new": [],
+  "only_public": 8,
+  "passed": false,
+  "per_project": {
+    "dominate": {
+      "first": 1,
+      "fixed": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "recursive": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "total": 4
+    },
+    "flashtext": {
+      "first": 1,
+      "fixed": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "recursive": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "total": 5
+    },
+    "freezegun": {
+      "first": 0,
+      "fixed": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "recursive": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "total": 5
+    },
+    "grafanalib": {
+      "first": 0,
+      "fixed": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "recursive": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "total": 5
+    },
+    "inflect": {
+      "first": 0,
+      "fixed": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "recursive": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "total": 5
+    },
+    "langdetect": {
+      "first": 0,
+      "fixed": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "recursive": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "total": 5
+    },
+    "pypika": {
+      "first": 1,
+      "fixed": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "recursive": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "total": 5
+    },
+    "python-colorlog": {
+      "first": 0,
+      "fixed": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "recursive": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "total": 4
+    },
+    "python-pinyin": {
+      "first": 1,
+      "fixed": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "recursive": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "total": 5
+    },
+    "python-qrcode": {
+      "first": 2,
+      "fixed": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "recursive": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "total": 5
+    },
+    "python-string-similarity": {
+      "first": 0,
+      "fixed": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "recursive": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "total": 1
+    },
+    "result": {
+      "first": 0,
+      "fixed": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "recursive": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "total": 2
+    },
+    "soupsieve": {
+      "first": 1,
+      "fixed": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "recursive": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "total": 5
+    },
+    "stackprinter": {
+      "first": 0,
+      "fixed": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "recursive": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "total": 5
+    },
+    "thefuzz": {
+      "first": 0,
+      "fixed": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "recursive": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "total": 5
+    },
+    "xmltodict": {
+      "first": 0,
+      "fixed": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "recursive": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "total": 5
+    }
+  },
+  "practice": {
+    "fixed": [
+      {
+        "admitted": 2,
+        "admitted_with_parent": 0,
+        "bank": 2,
+        "calls": 18,
+        "generated": 2602,
+        "prompt": 7459,
+        "status": {
+          "failed": 1,
+          "pass": 2,
+          "public_miss": 7
+        },
+        "using_parent": 0
+      },
+      {
+        "admitted": 0,
+        "admitted_with_parent": 0,
+        "bank": 2,
+        "calls": 20,
+        "generated": 2685,
+        "prompt": 7820,
+        "status": {
+          "public_miss": 10
+        },
+        "using_parent": 0
+      },
+      {
+        "admitted": 1,
+        "admitted_with_parent": 0,
+        "bank": 3,
+        "calls": 19,
+        "generated": 2921,
+        "prompt": 8060,
+        "status": {
+          "pass": 1,
+          "public_miss": 9
+        },
+        "using_parent": 0
+      },
+      {
+        "admitted": 1,
+        "admitted_with_parent": 0,
+        "bank": 4,
+        "calls": 18,
+        "generated": 2624,
+        "prompt": 7204,
+        "status": {
+          "failed": 1,
+          "pass": 1,
+          "public_miss": 8
+        },
+        "using_parent": 0
+      },
+      {
+        "admitted": 3,
+        "admitted_with_parent": 0,
+        "bank": 7,
+        "calls": 16,
+        "generated": 1748,
+        "prompt": 5942,
+        "status": {
+          "failed": 1,
+          "pass": 3,
+          "public_miss": 6
+        },
+        "using_parent": 0
+      },
+      {
+        "admitted": 0,
+        "admitted_with_parent": 0,
+        "bank": 7,
+        "calls": 20,
+        "generated": 3343,
+        "prompt": 8593,
+        "status": {
+          "public_miss": 10
+        },
+        "using_parent": 0
+      }
+    ],
+    "recursive": [
+      {
+        "admitted": 2,
+        "admitted_with_parent": 0,
+        "bank": 2,
+        "calls": 18,
+        "generated": 2602,
+        "prompt": 7459,
+        "status": {
+          "failed": 1,
+          "pass": 2,
+          "public_miss": 7
+        },
+        "using_parent": 0
+      },
+      {
+        "admitted": 0,
+        "admitted_with_parent": 0,
+        "bank": 2,
+        "calls": 20,
+        "generated": 2641,
+        "prompt": 9975,
+        "status": {
+          "public_miss": 10
+        },
+        "using_parent": 10
+      },
+      {
+        "admitted": 1,
+        "admitted_with_parent": 0,
+        "bank": 3,
+        "calls": 19,
+        "generated": 2946,
+        "prompt": 9983,
+        "status": {
+          "failed": 1,
+          "pass": 1,
+          "public_miss": 8
+        },
+        "using_parent": 9
+      },
+      {
+        "admitted": 1,
+        "admitted_with_parent": 0,
+        "bank": 4,
+        "calls": 18,
+        "generated": 2585,
+        "prompt": 9060,
+        "status": {
+          "failed": 1,
+          "pass": 1,
+          "public_miss": 8
+        },
+        "using_parent": 8
+      },
+      {
+        "admitted": 3,
+        "admitted_with_parent": 0,
+        "bank": 7,
+        "calls": 16,
+        "generated": 1746,
+        "prompt": 6898,
+        "status": {
+          "failed": 1,
+          "pass": 3,
+          "public_miss": 6
+        },
+        "using_parent": 6
+      },
+      {
+        "admitted": 0,
+        "admitted_with_parent": 0,
+        "bank": 7,
+        "calls": 20,
+        "generated": 3245,
+        "prompt": 9893,
+        "status": {
+          "public_miss": 10
+        },
+        "using_parent": 10
+      }
+    ]
+  },
+  "projects": 16,
+  "public": {
+    "fixed": [
+      14,
+      14,
+      14,
+      14,
+      14,
+      15,
+      15
+    ],
+    "recursive": [
+      14,
+      14,
+      14,
+      14,
+      14,
+      15,
+      15
+    ]
+  },
+  "status": {
+    "fixed": [
+      {
+        "failed": 7,
+        "invalid": 34,
+        "pass": 7,
+        "public_miss": 23
+      },
+      {
+        "failed": 7,
+        "invalid": 36,
+        "pass": 7,
+        "public_miss": 21
+      },
+      {
+        "failed": 7,
+        "invalid": 36,
+        "pass": 7,
+        "public_miss": 21
+      },
+      {
+        "failed": 7,
+        "invalid": 36,
+        "pass": 7,
+        "public_miss": 21
+      },
+      {
+        "failed": 7,
+        "invalid": 36,
+        "pass": 7,
+        "public_miss": 21
+      },
+      {
+        "failed": 8,
+        "invalid": 34,
+        "pass": 7,
+        "public_miss": 22
+      },
+      {
+        "failed": 8,
+        "invalid": 34,
+        "pass": 7,
+        "public_miss": 22
+      }
+    ],
+    "recursive": [
+      {
+        "failed": 7,
+        "invalid": 34,
+        "pass": 7,
+        "public_miss": 23
+      },
+      {
+        "failed": 7,
+        "invalid": 36,
+        "pass": 7,
+        "public_miss": 21
+      },
+      {
+        "failed": 7,
+        "invalid": 36,
+        "pass": 7,
+        "public_miss": 21
+      },
+      {
+        "failed": 7,
+        "invalid": 36,
+        "pass": 7,
+        "public_miss": 21
+      },
+      {
+        "failed": 7,
+        "invalid": 36,
+        "pass": 7,
+        "public_miss": 21
+      },
+      {
+        "failed": 8,
+        "invalid": 34,
+        "pass": 7,
+        "public_miss": 22
+      },
+      {
+        "failed": 8,
+        "invalid": 34,
+        "pass": 7,
+        "public_miss": 22
+      }
+    ]
+  },
+  "total": 71,
+  "train": 60,
+  "unique": {
+    "calls": 396,
+    "generated": 58163,
+    "prompt": 197172,
+    "truncated": 4
+  },
+  "zero_core_drift_100pct": true
+}

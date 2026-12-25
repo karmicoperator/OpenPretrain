@@ -1,0 +1,104 @@
+{
+  "tag": "NORN20s_v44_CleanSub20_840st_H100",
+  "total_steps": 839,
+  "stage_steps": [
+    168,
+    243,
+    358,
+    50,
+    20
+  ],
+  "stage_weighted_8xh100_base_s": 24.802,
+  "tokens_M": 244.92,
+  "args": {
+    "tag": "NORN20s_v44_CleanSub20_840st_H100",
+    "data_dir": "<CLUSTER_HOME>/hive-mind/benchmarks/modded-nanogpt/data/fineweb10B",
+    "out_json": "<CLUSTER_HOME>/hive-mind/runs/m50_norn20s/real328_norn20s_v44_840st_h100.json",
+    "seed": 42,
+    "step_scale": 0.8,
+    "ngram_rows": 16777216,
+    "ngram_slots_bits": 23,
+    "val_tokens": 10485760,
+    "shift1_cplm": false,
+    "cplm_recency": false,
+    "triton_exact_suffix": false,
+    "canon_aware_copy": true,
+    "utf8_canon_mask": true,
+    "top2_stream_ngram": true,
+    "iso_init": true,
+    "layer_rope": true,
+    "every_step_tiny_adam": true,
+    "fp32_master_vocab": true,
+    "head_eigen_adam": true,
+    "head_lr_mul": 1.15,
+    "mod_mlp_cap": 1.0,
+    "alt_2step_moe": true,
+    "stratified_p": 6144,
+    "freq_is_stratified": true,
+    "moe_experts": 12,
+    "t6_track3_opt": true,
+    "ngram_period8_late": false,
+    "stage2_trim": false,
+    "stage0_trim": true,
+    "cpu_ngram_shard": false,
+    "mbs_toks_scale": 1.0,
+    "low_rank_ngram_dim": 256,
+    "online_unigram_bias": true,
+    "direct_ngram_head_skip": true,
+    "wsd_power": 1.2,
+    "shared_ve_all_attn": true,
+    "row_gains": true
+  },
+  "final_val_ema": 3.4432,
+  "final_lm_nll": 3.70823,
+  "history": [
+    {
+      "step": 419,
+      "tokens_M": 88.87,
+      "val_raw": 3.83274,
+      "val_ema": 3.83274,
+      "lm_nll": 4.13028,
+      "wall_s": 555.3
+    },
+    {
+      "step": 587,
+      "tokens_M": 154.93,
+      "val_raw": 3.62607,
+      "val_ema": 3.62607,
+      "lm_nll": 3.94051,
+      "wall_s": 874.8
+    },
+    {
+      "step": 713,
+      "tokens_M": 204.47,
+      "val_raw": 3.52205,
+      "val_ema": 3.52205,
+      "lm_nll": 3.81446,
+      "wall_s": 1115.6
+    },
+    {
+      "step": 788,
+      "tokens_M": 232.56,
+      "val_raw": 3.47066,
+      "val_ema": 3.47066,
+      "lm_nll": 3.75383,
+      "wall_s": 1275.5
+    },
+    {
+      "step": 822,
+      "tokens_M": 242.84,
+      "val_raw": 3.45586,
+      "val_ema": 3.45586,
+      "lm_nll": 3.73442,
+      "wall_s": 1376.7
+    },
+    {
+      "step": 839,
+      "tokens_M": 244.92,
+      "val_raw": 3.45172,
+      "val_ema": 3.4432,
+      "lm_nll": 3.70823,
+      "wall_s": 1480.9
+    }
+  ]
+}

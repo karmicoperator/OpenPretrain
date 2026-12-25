@@ -1,0 +1,176 @@
+{
+  "indoc_suffix": {
+    "W2048": {
+      "total_eval_tokens": 2096128,
+      "wall_s": 4.26,
+      "frac_L_ge_2": 0.1946,
+      "frac_L_ge_3": 0.08151,
+      "frac_L_ge_4": 0.04278,
+      "est_nats_gain_conservative": 0.00814,
+      "est_nats_gain_moderate": 0.03131,
+      "by_L": {
+        "0": {
+          "frac": 0.43273,
+          "top1_acc": 0.0,
+          "any_acc": 0.0,
+          "mean_recency_pcopy": 0.0
+        },
+        "1": {
+          "frac": 0.37268,
+          "top1_acc": 0.129,
+          "any_acc": 0.2637,
+          "mean_recency_pcopy": 0.1237
+        },
+        "2": {
+          "frac": 0.11309,
+          "top1_acc": 0.2641,
+          "any_acc": 0.3251,
+          "mean_recency_pcopy": 0.2585
+        },
+        "3": {
+          "frac": 0.03873,
+          "top1_acc": 0.3922,
+          "any_acc": 0.4301,
+          "mean_recency_pcopy": 0.3886
+        },
+        "4": {
+          "frac": 0.01735,
+          "top1_acc": 0.4613,
+          "any_acc": 0.4906,
+          "mean_recency_pcopy": 0.4589
+        },
+        "5": {
+          "frac": 0.00877,
+          "top1_acc": 0.515,
+          "any_acc": 0.5409,
+          "mean_recency_pcopy": 0.5122
+        },
+        "6": {
+          "frac": 0.00484,
+          "top1_acc": 0.564,
+          "any_acc": 0.5842,
+          "mean_recency_pcopy": 0.5605
+        },
+        "7": {
+          "frac": 0.00288,
+          "top1_acc": 0.6135,
+          "any_acc": 0.6369,
+          "mean_recency_pcopy": 0.6143
+        },
+        "8": {
+          "frac": 0.00894,
+          "top1_acc": 0.7771,
+          "any_acc": 0.7923,
+          "mean_recency_pcopy": 0.7758
+        }
+      }
+    },
+    "W8192": {
+      "total_eval_tokens": 2096128,
+      "wall_s": 5.04,
+      "frac_L_ge_2": 0.20487,
+      "frac_L_ge_3": 0.08686,
+      "frac_L_ge_4": 0.04589,
+      "est_nats_gain_conservative": 0.00845,
+      "est_nats_gain_moderate": 0.03239,
+      "by_L": {
+        "0": {
+          "frac": 0.42266,
+          "top1_acc": 0.0,
+          "any_acc": 0.0,
+          "mean_recency_pcopy": 0.0
+        },
+        "1": {
+          "frac": 0.37247,
+          "top1_acc": 0.1289,
+          "any_acc": 0.2693,
+          "mean_recency_pcopy": 0.1232
+        },
+        "2": {
+          "frac": 0.11801,
+          "top1_acc": 0.2601,
+          "any_acc": 0.3263,
+          "mean_recency_pcopy": 0.254
+        },
+        "3": {
+          "frac": 0.04097,
+          "top1_acc": 0.387,
+          "any_acc": 0.4302,
+          "mean_recency_pcopy": 0.3831
+        },
+        "4": {
+          "frac": 0.01851,
+          "top1_acc": 0.4584,
+          "any_acc": 0.4925,
+          "mean_recency_pcopy": 0.456
+        },
+        "5": {
+          "frac": 0.00947,
+          "top1_acc": 0.5109,
+          "any_acc": 0.5404,
+          "mean_recency_pcopy": 0.5076
+        },
+        "6": {
+          "frac": 0.00524,
+          "top1_acc": 0.5562,
+          "any_acc": 0.5788,
+          "mean_recency_pcopy": 0.5523
+        },
+        "7": {
+          "frac": 0.00309,
+          "top1_acc": 0.6108,
+          "any_acc": 0.6348,
+          "mean_recency_pcopy": 0.6113
+        },
+        "8": {
+          "frac": 0.00958,
+          "top1_acc": 0.7755,
+          "any_acc": 0.792,
+          "mean_recency_pcopy": 0.7736
+        }
+      }
+    }
+  },
+  "stream_ngrams_200M": {
+    "3gram": {
+      "order": 3,
+      "wall_s": 0.33,
+      "cov_all": 0.51315,
+      "acc_all": 0.1772,
+      "cov_hi_conf": 0.04362,
+      "acc_hi_conf": 0.8374,
+      "cov_vhi_conf": 0.02357,
+      "acc_vhi_conf": 0.9518
+    },
+    "4gram": {
+      "order": 4,
+      "wall_s": 0.34,
+      "cov_all": 0.21605,
+      "acc_all": 0.2203,
+      "cov_hi_conf": 0.0264,
+      "acc_hi_conf": 0.8516,
+      "cov_vhi_conf": 0.01487,
+      "acc_vhi_conf": 0.9604
+    },
+    "5gram": {
+      "order": 5,
+      "wall_s": 0.36,
+      "cov_all": 0.08147,
+      "acc_all": 0.285,
+      "cov_hi_conf": 0.01405,
+      "acc_hi_conf": 0.8816,
+      "cov_vhi_conf": 0.00836,
+      "acc_vhi_conf": 0.969
+    },
+    "6gram": {
+      "order": 6,
+      "wall_s": 0.37,
+      "cov_all": 0.03301,
+      "acc_all": 0.388,
+      "cov_hi_conf": 0.00813,
+      "acc_hi_conf": 0.9118,
+      "cov_vhi_conf": 0.00509,
+      "acc_vhi_conf": 0.9784
+    }
+  }
+}

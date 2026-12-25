@@ -1,0 +1,531 @@
+{
+  "date": "2026-12-18",
+  "parent": "0286710",
+  "training_snapshot": "5210b94",
+  "evaluation_snapshot": "4a840f6",
+  "training_job": 25492757,
+  "proposal_job": 25494036,
+  "qos": "job_gratis",
+  "trace_sha256": "e91e707bddc2ad68bc7b07d58913fce79d9ac1a59b6f8effbdecc4fca2af8a46",
+  "adapter_sha256": "629defb4de96c46847d9698ae77f1ed06225d04ff7036c79d0a4be979a0b52a3",
+  "repair": {
+    "quix": {
+      "eligible": 25,
+      "excluded": {
+        "is_valid_parenthesization": "no failing public test",
+        "knapsack": "reference failed or timed out",
+        "levenshtein": "reference failed or timed out",
+        "longest_common_subsequence": "reference failed or timed out",
+        "possible_change": "reference failed or timed out",
+        "quicksort": "no failing public test"
+      },
+      "ub": {
+        "pristine_single": 5,
+        "forward": 3,
+        "library": 2,
+        "predictor": 3,
+        "hivemind_full": 2,
+        "shuffled": 1
+      },
+      "permuted": {
+        "pristine_single": 5,
+        "forward": 4,
+        "library": 2,
+        "predictor": 4,
+        "hivemind_full": 2,
+        "shuffled": 0
+      },
+      "paired": {
+        "forward": {
+          "new": 1,
+          "regressed": 3,
+          "mcnemar_two_sided": 0.625,
+          "groups": 25,
+          "group_signflip_p": 0.625
+        },
+        "library": {
+          "new": 1,
+          "regressed": 4,
+          "mcnemar_two_sided": 0.375,
+          "groups": 25,
+          "group_signflip_p": 0.375
+        },
+        "predictor": {
+          "new": 1,
+          "regressed": 3,
+          "mcnemar_two_sided": 0.625,
+          "groups": 25,
+          "group_signflip_p": 0.625
+        },
+        "hivemind_full": {
+          "new": 1,
+          "regressed": 4,
+          "mcnemar_two_sided": 0.375,
+          "groups": 25,
+          "group_signflip_p": 0.375
+        },
+        "shuffled": {
+          "new": 1,
+          "regressed": 5,
+          "mcnemar_two_sided": 0.21875,
+          "groups": 25,
+          "group_signflip_p": 0.21875
+        }
+      },
+      "failures": {
+        "partial_repair": 2,
+        "no_improvement": 20,
+        "public_pass_private_fail": 1
+      },
+      "depths": {
+        "1": 2
+      },
+      "calls": {
+        "pristine_single": 176,
+        "forward": 185,
+        "library": 185,
+        "predictor": 187,
+        "hivemind_full": 194,
+        "shuffled": 188
+      },
+      "learning_curve": {
+        "6": {
+          "pristine_single": 5,
+          "forward": 2,
+          "library": 2,
+          "predictor": 2,
+          "hivemind_full": 2,
+          "shuffled": 2
+        },
+        "12": {
+          "pristine_single": 5,
+          "forward": 3,
+          "library": 2,
+          "predictor": 3,
+          "hivemind_full": 2,
+          "shuffled": 2
+        },
+        "24": {
+          "pristine_single": 5,
+          "forward": 3,
+          "library": 2,
+          "predictor": 3,
+          "hivemind_full": 2,
+          "shuffled": 1
+        }
+      }
+    },
+    "single": {
+      "eligible": 42,
+      "excluded": {
+        "change": "reference failed or timed out",
+        "knapsack": "reference failed or timed out",
+        "nth-prime": "reference failed or timed out"
+      },
+      "ub": {
+        "pristine_single": 12,
+        "forward": 21,
+        "library": 15,
+        "predictor": 20,
+        "hivemind_full": 18,
+        "shuffled": 16
+      },
+      "permuted": {
+        "pristine_single": 12,
+        "forward": 20,
+        "library": 15,
+        "predictor": 21,
+        "hivemind_full": 19,
+        "shuffled": 15
+      },
+      "paired": {
+        "forward": {
+          "new": 10,
+          "regressed": 1,
+          "mcnemar_two_sided": 0.01171875,
+          "groups": 14,
+          "group_signflip_p": 0.03515625
+        },
+        "library": {
+          "new": 3,
+          "regressed": 0,
+          "mcnemar_two_sided": 0.25,
+          "groups": 14,
+          "group_signflip_p": 0.25
+        },
+        "predictor": {
+          "new": 9,
+          "regressed": 1,
+          "mcnemar_two_sided": 0.021484375,
+          "groups": 14,
+          "group_signflip_p": 0.0625
+        },
+        "hivemind_full": {
+          "new": 7,
+          "regressed": 1,
+          "mcnemar_two_sided": 0.0703125,
+          "groups": 14,
+          "group_signflip_p": 0.109375
+        },
+        "shuffled": {
+          "new": 5,
+          "regressed": 1,
+          "mcnemar_two_sided": 0.21875,
+          "groups": 14,
+          "group_signflip_p": 0.3125
+        }
+      },
+      "failures": {
+        "no_improvement": 16,
+        "partial_repair": 7,
+        "public_pass_private_fail": 1
+      },
+      "depths": {
+        "1": 18
+      },
+      "calls": {
+        "pristine_single": 279,
+        "forward": 225,
+        "library": 256,
+        "predictor": 225,
+        "hivemind_full": 236,
+        "shuffled": 259
+      },
+      "learning_curve": {
+        "6": {
+          "pristine_single": 12,
+          "forward": 20,
+          "library": 14,
+          "predictor": 17,
+          "hivemind_full": 17,
+          "shuffled": 12
+        },
+        "12": {
+          "pristine_single": 12,
+          "forward": 20,
+          "library": 13,
+          "predictor": 20,
+          "hivemind_full": 19,
+          "shuffled": 12
+        },
+        "24": {
+          "pristine_single": 12,
+          "forward": 21,
+          "library": 15,
+          "predictor": 20,
+          "hivemind_full": 18,
+          "shuffled": 16
+        }
+      }
+    },
+    "double": {
+      "eligible": 39,
+      "excluded": {
+        "acronym": "no qualifying mutant",
+        "change": "reference failed or timed out",
+        "knapsack": "reference failed or timed out",
+        "nth-prime": "reference failed or timed out"
+      },
+      "ub": {
+        "pristine_single": 2,
+        "forward": 7,
+        "library": 5,
+        "predictor": 7,
+        "hivemind_full": 7,
+        "shuffled": 4
+      },
+      "permuted": {
+        "pristine_single": 2,
+        "forward": 5,
+        "library": 5,
+        "predictor": 7,
+        "hivemind_full": 7,
+        "shuffled": 4
+      },
+      "paired": {
+        "forward": {
+          "new": 5,
+          "regressed": 0,
+          "mcnemar_two_sided": 0.0625,
+          "groups": 13,
+          "group_signflip_p": 0.125
+        },
+        "library": {
+          "new": 3,
+          "regressed": 0,
+          "mcnemar_two_sided": 0.25,
+          "groups": 13,
+          "group_signflip_p": 0.5
+        },
+        "predictor": {
+          "new": 5,
+          "regressed": 0,
+          "mcnemar_two_sided": 0.0625,
+          "groups": 13,
+          "group_signflip_p": 0.125
+        },
+        "hivemind_full": {
+          "new": 5,
+          "regressed": 0,
+          "mcnemar_two_sided": 0.0625,
+          "groups": 13,
+          "group_signflip_p": 0.125
+        },
+        "shuffled": {
+          "new": 3,
+          "regressed": 1,
+          "mcnemar_two_sided": 0.625,
+          "groups": 13,
+          "group_signflip_p": 0.75
+        }
+      },
+      "failures": {
+        "no_improvement": 19,
+        "partial_repair": 13
+      },
+      "depths": {
+        "2": 7
+      },
+      "calls": {
+        "pristine_single": 304,
+        "forward": 278,
+        "library": 292,
+        "predictor": 278,
+        "hivemind_full": 280,
+        "shuffled": 292
+      },
+      "learning_curve": {
+        "6": {
+          "pristine_single": 2,
+          "forward": 5,
+          "library": 3,
+          "predictor": 6,
+          "hivemind_full": 6,
+          "shuffled": 3
+        },
+        "12": {
+          "pristine_single": 2,
+          "forward": 6,
+          "library": 4,
+          "predictor": 6,
+          "hivemind_full": 6,
+          "shuffled": 4
+        },
+        "24": {
+          "pristine_single": 2,
+          "forward": 7,
+          "library": 5,
+          "predictor": 7,
+          "hivemind_full": 7,
+          "shuffled": 4
+        }
+      }
+    }
+  },
+  "localization": {
+    "location": {
+      "train": 116,
+      "dev": 40,
+      "hits": {
+        "pristine_single": {
+          "1": 14,
+          "3": 23,
+          "5": 26,
+          "10": 31
+        },
+        "hivemind_full": {
+          "1": 16,
+          "3": 26,
+          "5": 31,
+          "10": 35
+        }
+      },
+      "paired": {
+        "1": {
+          "new": 5,
+          "regressed": 3,
+          "mcnemar_two_sided": 0.7265625,
+          "groups": 4,
+          "group_signflip_p": 0.5
+        },
+        "3": {
+          "new": 5,
+          "regressed": 2,
+          "mcnemar_two_sided": 0.453125,
+          "groups": 4,
+          "group_signflip_p": 0.75
+        },
+        "5": {
+          "new": 6,
+          "regressed": 1,
+          "mcnemar_two_sided": 0.125,
+          "groups": 4,
+          "group_signflip_p": 0.5
+        },
+        "10": {
+          "new": 5,
+          "regressed": 1,
+          "mcnemar_two_sided": 0.21875,
+          "groups": 4,
+          "group_signflip_p": 0.5
+        }
+      }
+    },
+    "location.regions": {
+      "train": 103,
+      "dev": 40,
+      "hits": {
+        "pristine_single": {
+          "1": 6,
+          "3": 11,
+          "5": 12,
+          "10": 20
+        },
+        "hivemind_full": {
+          "1": 5,
+          "3": 13,
+          "5": 18,
+          "10": 19
+        }
+      },
+      "paired": {
+        "1": {
+          "new": 4,
+          "regressed": 5,
+          "mcnemar_two_sided": 1,
+          "groups": 4,
+          "group_signflip_p": 1.0
+        },
+        "3": {
+          "new": 5,
+          "regressed": 3,
+          "mcnemar_two_sided": 0.7265625,
+          "groups": 4,
+          "group_signflip_p": 0.75
+        },
+        "5": {
+          "new": 8,
+          "regressed": 2,
+          "mcnemar_two_sided": 0.109375,
+          "groups": 4,
+          "group_signflip_p": 0.125
+        },
+        "10": {
+          "new": 2,
+          "regressed": 3,
+          "mcnemar_two_sided": 1,
+          "groups": 4,
+          "group_signflip_p": 1.0
+        }
+      }
+    }
+  },
+  "single_edit_diagnostic": {
+    "dataset": "quix_posthoc_single_edit_coverage",
+    "zero_core_drift_100pct": true,
+    "host_spine": "No model, exhaustive root edits only",
+    "tasks": 25,
+    "reachable": 10,
+    "public_reachable": 12,
+    "candidates": 2055
+  },
+  "training": {
+    "checkpoint_sha256": "d96ba0f4c47337b2829c8311769bc6b892e9da8d32c5d21e0ee57ac85f21d6c9",
+    "encoder_before": "89b6d0b1ec6697928ec2fb61eb01d4b10cd41bad9c26347ae56836ada71013bb",
+    "encoder_after": "89b6d0b1ec6697928ec2fb61eb01d4b10cd41bad9c26347ae56836ada71013bb",
+    "frozen_encoder_parameters": 107654465,
+    "zero_core_drift_100pct": true,
+    "seeds": [
+      101,
+      211,
+      307
+    ],
+    "epochs": 32,
+    "groups": 203,
+    "transitions": 2680,
+    "training_exercises": 24,
+    "seals": {
+      "he": 164,
+      "mbpp": 257,
+      "swe": 500,
+      "stem": 765
+    },
+    "promoted": 17,
+    "seconds": 35.45272746900446,
+    "adapter_parameters": 70350
+  },
+  "training_demo": {
+    "id": "dask__dask-9528",
+    "archive_sha256": "36caf8582b06d83b3696d2601872e3ada276d7c0a689ccf43add823ec5b3dcce",
+    "commit": "f382d9e8439f5ed200da6ce66df7b2b33a0fc500",
+    "role": "training demonstration, hand-authored skill",
+    "public_attempts": 1,
+    "base": {
+      "target_rc": 1,
+      "regressions": "1 failed, 49 passed, 13 skipped, 68 deselected in 0.32s"
+    },
+    "teacher": {
+      "target_rc": 0,
+      "regressions": "50 passed, 13 skipped, 68 deselected in 0.28s"
+    },
+    "teacher-repeat": {
+      "target_rc": 0
+    },
+    "wrong": {
+      "target_rc": 1,
+      "regressions": "1 failed, 49 passed, 13 skipped, 68 deselected in 0.31s"
+    },
+    "candidate": {
+      "target_rc": 0,
+      "regressions": "50 passed, 13 skipped, 68 deselected in 0.28s"
+    }
+  },
+  "qwen": {
+    "pydantic__pydantic-9135": {
+      "reason": "expected one change",
+      "accepted": false
+    },
+    "pydantic__pydantic-8352": {
+      "code": 1,
+      "summary": "1 failed in 0.40s",
+      "regressions": "1 failed, 6 passed, 367 deselected in 0.40s",
+      "accepted": false
+    }
+  },
+  "qwen_preflight": {
+    "pydantic__pydantic-9135": {
+      "base": {
+        "code": 1,
+        "summary": "1 failed in 0.41s"
+      },
+      "reference": {
+        "code": 0,
+        "summary": "1 passed in 0.36s",
+        "regressions": "7 passed, 377 deselected in 0.25s",
+        "accepted": true
+      }
+    },
+    "pydantic__pydantic-8352": {
+      "base": {
+        "code": 1,
+        "summary": "1 failed in 0.28s"
+      },
+      "reference": {
+        "code": 0,
+        "summary": "1 passed in 0.24s",
+        "regressions": "7 passed, 367 deselected in 0.26s",
+        "accepted": true
+      }
+    }
+  },
+  "qwen_drift": {
+    "before": "23d0e5594c79f6aab89b4206d317ac69126b3c1bb961009c2905c2f1fc06533d",
+    "after": "23d0e5594c79f6aab89b4206d317ac69126b3c1bb961009c2905c2f1fc06533d",
+    "zero_core_drift_100pct": true
+  },
+  "integrated_master": "3f9b0c6",
+  "qwen_notes": {
+    "pydantic__pydantic-9135": "incomplete SEARCH block at the generation cap",
+    "pydantic__pydantic-8352": "NameError referring to BaseModel"
+  }
+}

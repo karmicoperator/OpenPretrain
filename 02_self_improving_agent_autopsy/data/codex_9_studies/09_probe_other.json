@@ -1,0 +1,101 @@
+{
+  "rows": [
+    {
+      "broken": [
+        "{a: 2, b: 1}\n",
+        [
+          "allow_unicode",
+          "default_flow_style"
+        ]
+      ],
+      "clean": [
+        "b: 1\na: 2\n",
+        [
+          "allow_unicode",
+          "sort_keys"
+        ]
+      ],
+      "id": "6ad540c125585233ac9529e6c7544702148182ace4be6ee1f30d30e5cbaf47d9",
+      "project": "apispec",
+      "proposal": [
+        "b: 1\na: 2\n",
+        [
+          "allow_unicode",
+          "default_flow_style",
+          "sort_keys"
+        ]
+      ]
+    },
+    {
+      "broken": [
+        [
+          "Color",
+          "Color",
+          "BLUE",
+          2
+        ],
+        [
+          "NewColor",
+          "NewColor",
+          "BLUE",
+          2
+        ]
+      ],
+      "clean": [
+        [
+          "Color",
+          "Color",
+          "BLUE",
+          2
+        ],
+        [
+          "NewColor",
+          "NewColor",
+          "BLUE",
+          2
+        ]
+      ],
+      "id": "0bdbec9d2b609f013cea1295b69a15923ef07c81650ea315e27bceed2bf16196",
+      "project": "graphene",
+      "proposal": [
+        [
+          "Color",
+          "Color",
+          "BLUE",
+          2
+        ],
+        [
+          "NewColor",
+          "NewColor",
+          "BLUE",
+          2
+        ]
+      ]
+    },
+    {
+      "broken": [
+        [
+          1,
+          2
+        ],
+        "AttributeError"
+      ],
+      "clean": [
+        [
+          1,
+          2
+        ],
+        []
+      ],
+      "id": "32e34cf041bc910608fa6f941a14c52190a55f12daba5cf2388fc46193a8e17a",
+      "project": "alive-progress",
+      "proposal": [
+        [
+          1,
+          2
+        ],
+        "AttributeError"
+      ]
+    }
+  ]
+}

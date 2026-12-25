@@ -1,0 +1,617 @@
+{
+  "method": "Retrospective conditional projection. No candidate approved or run.",
+  "results": [
+    {
+      "job": "25707185",
+      "cycle": 1,
+      "k": 96,
+      "parent": 27,
+      "global": 32,
+      "generation_only_projection": 31,
+      "possible_gains_losses": [
+        [
+          8,
+          4
+        ],
+        [
+          9,
+          5
+        ],
+        [
+          10,
+          6
+        ],
+        [
+          11,
+          7
+        ],
+        [
+          12,
+          8
+        ],
+        [
+          13,
+          9
+        ],
+        [
+          14,
+          10
+        ]
+      ],
+      "p_range": [
+        0.193848,
+        0.270628
+      ],
+      "dev_gate_projection": "none",
+      "feasible_domain_allocations": 14
+    },
+    {
+      "job": "25710539",
+      "cycle": 1,
+      "k": 96,
+      "parent": 27,
+      "global": 31,
+      "generation_only_projection": 27,
+      "possible_gains_losses": [
+        [
+          2,
+          2
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          5,
+          5
+        ],
+        [
+          6,
+          6
+        ],
+        [
+          7,
+          7
+        ],
+        [
+          8,
+          8
+        ]
+      ],
+      "p_range": [
+        0.59819,
+        0.6875
+      ],
+      "dev_gate_projection": "none",
+      "feasible_domain_allocations": 14
+    },
+    {
+      "job": "25713900",
+      "cycle": 1,
+      "k": 96,
+      "parent": 30,
+      "global": 25,
+      "generation_only_projection": 29,
+      "possible_gains_losses": [
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          6,
+          7
+        ]
+      ],
+      "p_range": [
+        0.709473,
+        0.875
+      ],
+      "dev_gate_projection": "none",
+      "feasible_domain_allocations": 12
+    },
+    {
+      "job": "25720283",
+      "cycle": 1,
+      "k": 96,
+      "parent": 28,
+      "global": 27,
+      "generation_only_projection": 29,
+      "possible_gains_losses": [
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          2
+        ]
+      ],
+      "p_range": [
+        0.5,
+        0.5
+      ],
+      "dev_gate_projection": "none",
+      "feasible_domain_allocations": 6
+    },
+    {
+      "job": "25698000",
+      "cycle": 1,
+      "k": 160,
+      "parent": 59,
+      "global": 60,
+      "generation_only_projection": 62,
+      "possible_gains_losses": [
+        [
+          3,
+          0
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          6,
+          3
+        ]
+      ],
+      "p_range": [
+        0.125,
+        0.253906
+      ],
+      "dev_gate_projection": "none",
+      "feasible_domain_allocations": 10
+    },
+    {
+      "job": "25698000",
+      "cycle": 2,
+      "k": 160,
+      "parent": 59,
+      "global": 60,
+      "generation_only_projection": 62,
+      "possible_gains_losses": [
+        [
+          4,
+          1
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          6,
+          3
+        ],
+        [
+          7,
+          4
+        ]
+      ],
+      "p_range": [
+        0.1875,
+        0.274414
+      ],
+      "dev_gate_projection": "none",
+      "feasible_domain_allocations": 10
+    },
+    {
+      "job": "25698000",
+      "cycle": 3,
+      "k": 160,
+      "parent": 59,
+      "global": 60,
+      "generation_only_projection": 64,
+      "possible_gains_losses": [
+        [
+          5,
+          0
+        ],
+        [
+          6,
+          1
+        ],
+        [
+          7,
+          2
+        ],
+        [
+          8,
+          3
+        ]
+      ],
+      "p_range": [
+        0.03125,
+        0.113281
+      ],
+      "dev_gate_projection": "some",
+      "feasible_domain_allocations": 10
+    },
+    {
+      "job": "25698000",
+      "cycle": 4,
+      "k": 160,
+      "parent": 59,
+      "global": 63,
+      "generation_only_projection": 65,
+      "possible_gains_losses": [
+        [
+          7,
+          1
+        ],
+        [
+          8,
+          2
+        ],
+        [
+          9,
+          3
+        ],
+        [
+          10,
+          4
+        ]
+      ],
+      "p_range": [
+        0.035156,
+        0.089783
+      ],
+      "dev_gate_projection": "all",
+      "feasible_domain_allocations": 10
+    },
+    {
+      "job": "25698000",
+      "cycle": 5,
+      "k": 160,
+      "parent": 59,
+      "global": 62,
+      "generation_only_projection": 63,
+      "possible_gains_losses": [
+        [
+          4,
+          0
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          6,
+          2
+        ],
+        [
+          7,
+          3
+        ],
+        [
+          8,
+          4
+        ],
+        [
+          9,
+          5
+        ]
+      ],
+      "p_range": [
+        0.0625,
+        0.211975
+      ],
+      "dev_gate_projection": "some",
+      "feasible_domain_allocations": 18
+    },
+    {
+      "job": "25698000",
+      "cycle": 6,
+      "k": 160,
+      "parent": 59,
+      "global": 61,
+      "generation_only_projection": 67,
+      "possible_gains_losses": [
+        [
+          8,
+          0
+        ],
+        [
+          9,
+          1
+        ]
+      ],
+      "p_range": [
+        0.003906,
+        0.010742
+      ],
+      "dev_gate_projection": "all",
+      "feasible_domain_allocations": 3
+    },
+    {
+      "job": "25730534",
+      "cycle": 1,
+      "k": 112,
+      "parent": 46,
+      "global": 44,
+      "generation_only_projection": 44,
+      "possible_gains_losses": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          5,
+          7
+        ],
+        [
+          6,
+          8
+        ],
+        [
+          7,
+          9
+        ],
+        [
+          8,
+          10
+        ]
+      ],
+      "p_range": [
+        0.759659,
+        1.0
+      ],
+      "dev_gate_projection": "none",
+      "feasible_domain_allocations": 24
+    },
+    {
+      "job": "25730534",
+      "cycle": 2,
+      "k": 112,
+      "parent": 46,
+      "global": 43,
+      "generation_only_projection": 42,
+      "possible_gains_losses": [
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          3,
+          7
+        ],
+        [
+          4,
+          8
+        ],
+        [
+          5,
+          9
+        ],
+        [
+          6,
+          10
+        ],
+        [
+          7,
+          11
+        ]
+      ],
+      "p_range": [
+        0.881058,
+        1.0
+      ],
+      "dev_gate_projection": "none",
+      "feasible_domain_allocations": 15
+    },
+    {
+      "job": "25730534",
+      "cycle": 3,
+      "k": 112,
+      "parent": 46,
+      "global": 46,
+      "generation_only_projection": 42,
+      "possible_gains_losses": [
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          3,
+          7
+        ],
+        [
+          4,
+          8
+        ]
+      ],
+      "p_range": [
+        0.927002,
+        1.0
+      ],
+      "dev_gate_projection": "none",
+      "feasible_domain_allocations": 9
+    },
+    {
+      "job": "25740731",
+      "cycle": 1,
+      "k": 112,
+      "parent": 49,
+      "global": 50,
+      "generation_only_projection": 52,
+      "possible_gains_losses": [
+        [
+          3,
+          0
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          6,
+          3
+        ],
+        [
+          7,
+          4
+        ],
+        [
+          8,
+          5
+        ],
+        [
+          9,
+          6
+        ],
+        [
+          10,
+          7
+        ],
+        [
+          11,
+          8
+        ]
+      ],
+      "p_range": [
+        0.125,
+        0.323803
+      ],
+      "dev_gate_projection": "none",
+      "feasible_domain_allocations": 24
+    },
+    {
+      "job": "25740731",
+      "cycle": 2,
+      "k": 112,
+      "parent": 49,
+      "global": 47,
+      "generation_only_projection": 50,
+      "possible_gains_losses": [
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          4,
+          3
+        ]
+      ],
+      "p_range": [
+        0.5,
+        0.5
+      ],
+      "dev_gate_projection": "none",
+      "feasible_domain_allocations": 9
+    },
+    {
+      "job": "25740731",
+      "cycle": 3,
+      "k": 112,
+      "parent": 49,
+      "global": 41,
+      "generation_only_projection": 48,
+      "possible_gains_losses": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          6,
+          7
+        ]
+      ],
+      "p_range": [
+        0.709473,
+        1.0
+      ],
+      "dev_gate_projection": "none",
+      "feasible_domain_allocations": 18
+    }
+  ]
+}

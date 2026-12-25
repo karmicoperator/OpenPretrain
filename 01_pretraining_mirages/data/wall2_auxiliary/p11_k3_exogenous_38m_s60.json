@@ -1,0 +1,167 @@
+{
+  "ref_arm": "B1-U12A-2X-Modern",
+  "ref_ckpt": "results/p10v2_38m_B1-U12A-2X-Modern_s60_st9000.pt",
+  "n_val_seqs": 2048,
+  "ref_val_A": 3.81493,
+  "models": {
+    "X0-IsoP-AdaptiveNullMoE": {
+      "ckpt": "results/p11_38m_X0-IsoP-AdaptiveNullMoE_s60_st9000.pt",
+      "val_A_2048": 3.78926,
+      "metering": {
+        "measured_mean_real_k": 6.5579,
+        "target_real_k": 6.5,
+        "per_layer_mean_real_k": [
+          6.578,
+          6.462,
+          6.634
+        ],
+        "active_k_histogram_frac": [
+          0.0,
+          0.0003,
+          0.0053,
+          0.0321,
+          0.0859,
+          0.1501,
+          0.2098,
+          0.219,
+          0.165,
+          0.0899,
+          0.0336,
+          0.008,
+          0.001
+        ]
+      },
+      "endogenous_k_vs_own_ce": {
+        "pearson_r": 0.02158,
+        "q1_to_q4_mean_k": [
+          6.5462,
+          6.553,
+          6.5508,
+          6.5815
+        ],
+        "q1_to_q4_bin_mean": [
+          0.4109,
+          2.023,
+          4.3441,
+          8.3791
+        ]
+      },
+      "exogenous_k_vs_ref_ce_B1": {
+        "pearson_r": 0.02147,
+        "q1_to_q4_mean_k": [
+          6.5468,
+          6.5542,
+          6.5489,
+          6.5815
+        ],
+        "q1_to_q4_bin_mean": [
+          0.4221,
+          2.0481,
+          4.379,
+          8.4105
+        ]
+      },
+      "k_vs_delta_ce_B1_minus_model": {
+        "pearson_r": -0.00028,
+        "q1_to_q4_mean_k": [
+          6.59,
+          6.5265,
+          6.5272,
+          6.5878
+        ],
+        "q1_to_q4_bin_mean": [
+          -0.8811,
+          -0.111,
+          0.1442,
+          0.9506
+        ]
+      },
+      "k_sweep_val_A_2048seq": {
+        "K3": 3.78926,
+        "K4": 3.95157,
+        "K6": 4.39386
+      }
+    },
+    "X2-Engram2x-NullMoE64-13L": {
+      "ckpt": "results/p11_38m_X2-Engram2x-NullMoE64-13L_s60_st9000.pt",
+      "val_A_2048": 3.67287,
+      "metering": {
+        "measured_mean_real_k": 4.5892,
+        "target_real_k": 4.5,
+        "per_layer_mean_real_k": [
+          4.825,
+          4.491,
+          4.741,
+          4.775,
+          4.406,
+          4.467,
+          4.677,
+          4.288,
+          4.524,
+          4.51,
+          4.775
+        ],
+        "active_k_histogram_frac": [
+          0.0231,
+          0.0553,
+          0.098,
+          0.1496,
+          0.1852,
+          0.1742,
+          0.1284,
+          0.081,
+          0.0484,
+          0.0292,
+          0.0164,
+          0.0081,
+          0.0031
+        ]
+      },
+      "endogenous_k_vs_own_ce": {
+        "pearson_r": -0.13794,
+        "q1_to_q4_mean_k": [
+          4.8739,
+          4.6346,
+          4.4618,
+          4.3864
+        ],
+        "q1_to_q4_bin_mean": [
+          0.3529,
+          1.8815,
+          4.186,
+          8.2712
+        ]
+      },
+      "exogenous_k_vs_ref_ce_B1": {
+        "pearson_r": -0.13309,
+        "q1_to_q4_mean_k": [
+          4.8615,
+          4.639,
+          4.4595,
+          4.3967
+        ],
+        "q1_to_q4_bin_mean": [
+          0.4221,
+          2.0481,
+          4.379,
+          8.4105
+        ]
+      },
+      "k_vs_delta_ce_B1_minus_model": {
+        "pearson_r": 0.01591,
+        "q1_to_q4_mean_k": [
+          4.5366,
+          4.6644,
+          4.5668,
+          4.5889
+        ],
+        "q1_to_q4_bin_mean": [
+          -0.7932,
+          -0.0546,
+          0.2325,
+          1.1836
+        ]
+      }
+    }
+  }
+}

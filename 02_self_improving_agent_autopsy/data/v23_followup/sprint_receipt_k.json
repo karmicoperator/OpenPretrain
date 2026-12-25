@@ -1,0 +1,297 @@
+{
+  "acquisition_inclusive_speedup": 0.7206263257620548,
+  "buffers_sha256": "31519a4dfb2f973bc8dd77d8b30b33696a1b4f6f683aa295639d8d6399d6c9f2",
+  "control": {
+    "elapsed_s": 177.44226767699,
+    "inputs": 59,
+    "model_calls": 59,
+    "observed": 44,
+    "resolved": 14,
+    "rules_per_minute": 4.733934090208472,
+    "seeded_families": 16
+  },
+  "dataset_s": 1.0913270660093985,
+  "evaluation_speedup": 0.9096488705790746,
+  "experiment": "K",
+  "groups": {
+    "repeat": {
+      "accuracy_accepted": true,
+      "avoided_model_inputs": 17,
+      "baseline": 0,
+      "control": {
+        "attempts_by_origin": {
+          "model": 30
+        },
+        "checks_by_origin": {
+          "model": 792
+        },
+        "elapsed_s": 100.86891528801061,
+        "generation_sizes": [
+          0,
+          0,
+          5,
+          6,
+          7,
+          7
+        ],
+        "inputs": 30,
+        "library_sha256": "68e2156a38d156b69385a53153f3fbd168b90a60a22f77f70305bce4839d6113",
+        "model_calls": 30,
+        "model_s": 96.92532049695728,
+        "observed": 22,
+        "outcomes": {
+          "assertion": 5,
+          "nameerror": 3,
+          "ok": 22
+        },
+        "resolved": 7,
+        "rules_per_minute": 4.163819932045226,
+        "seeded_families": 8,
+        "successes_by_origin": {
+          "model": 22
+        }
+      },
+      "coverage": {
+        "control": 16,
+        "variation": 16
+      },
+      "evaluation_speedup": 0.8381199712477103,
+      "gate": {
+        "baseline_pass_pct": 0.0,
+        "candidate_pass_pct": 50.0,
+        "delta_pp": 50.0,
+        "exact_one_sided": 1.52587890625e-05,
+        "exact_two_sided": 3.0517578125e-05,
+        "max_stratum_drop_pp": 0.0,
+        "mcnemar_p": 1.5e-05,
+        "n_losses": 0,
+        "n_tasks": 32,
+        "n_wins": 16,
+        "promoted": true,
+        "reason": "promoted:delta=+50.00pp,wins=16,losses=0,mcnemar_p=0.0000",
+        "strata": {
+          "compiled_polyglot": {
+            "base": 0,
+            "candidate": 13,
+            "n": 24
+          },
+          "python_algo": {
+            "base": 0,
+            "candidate": 3,
+            "n": 8
+          }
+        },
+        "stratum_deltas": {
+          "compiled_polyglot": 54.167,
+          "python_algo": 37.5
+        },
+        "unresolved": {
+          "compiled_polyglot/other_error": 8,
+          "compiled_polyglot/syntax": 3,
+          "python_algo/assertion": 2,
+          "python_algo/unsafe": 3
+        }
+      },
+      "learning_accepted": true,
+      "learning_speedup": 2.7655863277882613,
+      "matched_fallback_changes": 0,
+      "model_inputs": 32,
+      "policy": 16,
+      "policy_s": 215.635,
+      "pristine_s": 180.728,
+      "program_misses": 0,
+      "routes": {
+        "compiled": 16,
+        "fallback": 16
+      },
+      "seconds_saved": 64.39602913201088,
+      "total": 32,
+      "variation": {
+        "attempts_by_origin": {
+          "model": 13,
+          "variation": 14
+        },
+        "checks_by_origin": {
+          "model": 252,
+          "variation": 504
+        },
+        "elapsed_s": 36.47288615599973,
+        "generation_sizes": [
+          0,
+          0,
+          7,
+          7,
+          7,
+          7
+        ],
+        "inputs": 27,
+        "library_sha256": "221d088f809a38bee88ffc6d24c6ee2de74b723f8a5c9bf341c26af9878d40c0",
+        "model_calls": 13,
+        "model_s": 32.70859736105194,
+        "observed": 21,
+        "outcomes": {
+          "assertion": 6,
+          "ok": 21
+        },
+        "resolved": 7,
+        "rules_per_minute": 11.515403475436525,
+        "seeded_families": 7,
+        "successes_by_origin": {
+          "model": 7,
+          "variation": 14
+        }
+      }
+    },
+    "shift": {
+      "accuracy_accepted": true,
+      "avoided_model_inputs": 17,
+      "baseline": 0,
+      "control": {
+        "attempts_by_origin": {
+          "model": 29
+        },
+        "checks_by_origin": {
+          "model": 792
+        },
+        "elapsed_s": 76.5733523889794,
+        "generation_sizes": [
+          0,
+          0,
+          5,
+          7,
+          7,
+          7
+        ],
+        "inputs": 29,
+        "library_sha256": "63136246e760780872a15ee1cce6163ee00b9f0734fbd5012a64a1b992d8aaa4",
+        "model_calls": 29,
+        "model_s": 72.53041229397058,
+        "observed": 22,
+        "outcomes": {
+          "assertion": 6,
+          "nameerror": 1,
+          "ok": 22
+        },
+        "resolved": 7,
+        "rules_per_minute": 5.484936820664094,
+        "seeded_families": 8,
+        "successes_by_origin": {
+          "model": 22
+        }
+      },
+      "coverage": {
+        "control": 16,
+        "variation": 16
+      },
+      "evaluation_speedup": 0.9966169356202847,
+      "gate": {
+        "baseline_pass_pct": 0.0,
+        "candidate_pass_pct": 50.0,
+        "delta_pp": 50.0,
+        "exact_one_sided": 1.52587890625e-05,
+        "exact_two_sided": 3.0517578125e-05,
+        "max_stratum_drop_pp": 0.0,
+        "mcnemar_p": 1.5e-05,
+        "n_losses": 0,
+        "n_tasks": 32,
+        "n_wins": 16,
+        "promoted": true,
+        "reason": "promoted:delta=+50.00pp,wins=16,losses=0,mcnemar_p=0.0000",
+        "strata": {
+          "compiled_polyglot": {
+            "base": 0,
+            "candidate": 12,
+            "n": 24
+          },
+          "python_algo": {
+            "base": 0,
+            "candidate": 4,
+            "n": 8
+          }
+        },
+        "stratum_deltas": {
+          "compiled_polyglot": 50.0,
+          "python_algo": 50.0
+        },
+        "unresolved": {
+          "compiled_polyglot/other_error": 9,
+          "compiled_polyglot/overflow": 1,
+          "compiled_polyglot/syntax": 2,
+          "python_algo/assertion": 2,
+          "python_algo/unsafe": 2
+        }
+      },
+      "learning_accepted": true,
+      "learning_speedup": 1.1687370337800405,
+      "matched_fallback_changes": 0,
+      "model_inputs": 32,
+      "policy": 16,
+      "policy_s": 177.354,
+      "pristine_s": 176.754,
+      "program_misses": 0,
+      "routes": {
+        "compiled": 16,
+        "fallback": 16
+      },
+      "seconds_saved": 11.055318669008557,
+      "total": 32,
+      "variation": {
+        "attempts_by_origin": {
+          "model": 12,
+          "variation": 15
+        },
+        "checks_by_origin": {
+          "model": 288,
+          "variation": 540
+        },
+        "elapsed_s": 65.51803371997084,
+        "generation_sizes": [
+          0,
+          0,
+          7,
+          7,
+          7,
+          7
+        ],
+        "inputs": 27,
+        "library_sha256": "2d50b13dec3146a24bf18b60e8b2a83ca116fa2f605d1971f7350e2850122c25",
+        "model_calls": 12,
+        "model_s": 61.50711604906246,
+        "observed": 23,
+        "outcomes": {
+          "assertion": 4,
+          "ok": 23
+        },
+        "resolved": 7,
+        "rules_per_minute": 6.41044879025388,
+        "seeded_families": 8,
+        "successes_by_origin": {
+          "model": 8,
+          "variation": 15
+        }
+      }
+    }
+  },
+  "job": "25767084",
+  "joint_accuracy_gate": true,
+  "joint_learning_gate": true,
+  "learning_speedup": 1.7397849523543327,
+  "manifest": "f8d43c0c2f1c0167c5603bda9874a6a70428bc1f7320db2108835e279ea932cf",
+  "peak_vram_gib": 19.368061542510986,
+  "policy_s": 392.98900000000003,
+  "pristine_s": 357.48199999999997,
+  "revision": "07c914ef7081380fa8dce6cfab6a1ee6efea2f92",
+  "runner_s": 1386.9604335569893,
+  "spine_sha256": "b86438c17f0657704927f1af333ce8fef647cb5e1d993908471de3872795963d",
+  "variation": {
+    "elapsed_s": 101.99091987597058,
+    "inputs": 54,
+    "model_calls": 25,
+    "observed": 44,
+    "resolved": 14,
+    "rules_per_minute": 8.236027295581898,
+    "seeded_families": 15
+  },
+  "witness_hash": "1ff3e4f1ee6d809368835490255940d2b7158018492f00930cf38879a3736b71",
+  "zero_core_drift_100pct": true
+}

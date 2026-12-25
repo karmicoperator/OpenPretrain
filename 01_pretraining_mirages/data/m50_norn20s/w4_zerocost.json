@@ -1,0 +1,402 @@
+[
+  {
+    "tag": "W40_PR416_ExactAnchor",
+    "final_ema": 4.17275,
+    "delta_ema": 0.0,
+    "step_ratio": 1.0,
+    "time_ratio": 1.0,
+    "proj_8xh100_s": 29.46,
+    "history": [
+      {
+        "step": 0,
+        "val_raw": 10.81553,
+        "val_ema": 10.81553
+      },
+      {
+        "step": 150,
+        "val_raw": 4.85101,
+        "val_ema": 4.85101
+      },
+      {
+        "step": 225,
+        "val_raw": 4.59121,
+        "val_ema": 4.59121
+      },
+      {
+        "step": 300,
+        "val_raw": 4.45129,
+        "val_ema": 4.45129
+      },
+      {
+        "step": 360,
+        "val_raw": 4.34707,
+        "val_ema": 4.34707
+      },
+      {
+        "step": 420,
+        "val_raw": 4.26821,
+        "val_ema": 4.26821
+      },
+      {
+        "step": 460,
+        "val_raw": 4.2164,
+        "val_ema": 4.2164
+      },
+      {
+        "step": 500,
+        "val_raw": 4.17813,
+        "val_ema": 4.17275
+      }
+    ]
+  },
+  {
+    "tag": "W4a_OnlineUnigramLogPriorBias",
+    "final_ema": 4.16788,
+    "delta_ema": -0.00487,
+    "step_ratio": 0.9907,
+    "time_ratio": 1.0,
+    "proj_8xh100_s": 29.19,
+    "history": [
+      {
+        "step": 0,
+        "val_raw": 10.81553,
+        "val_ema": 10.81553
+      },
+      {
+        "step": 150,
+        "val_raw": 4.81908,
+        "val_ema": 4.81908
+      },
+      {
+        "step": 225,
+        "val_raw": 4.57439,
+        "val_ema": 4.57439
+      },
+      {
+        "step": 300,
+        "val_raw": 4.4354,
+        "val_ema": 4.4354
+      },
+      {
+        "step": 360,
+        "val_raw": 4.33653,
+        "val_ema": 4.33653
+      },
+      {
+        "step": 420,
+        "val_raw": 4.26243,
+        "val_ema": 4.26243
+      },
+      {
+        "step": 460,
+        "val_raw": 4.21101,
+        "val_ema": 4.21101
+      },
+      {
+        "step": 500,
+        "val_raw": 4.17328,
+        "val_ema": 4.16788
+      }
+    ]
+  },
+  {
+    "tag": "W4b_DirectNgramToHead_Skip",
+    "final_ema": 4.17099,
+    "delta_ema": -0.00176,
+    "step_ratio": 0.9966,
+    "time_ratio": 1.0,
+    "proj_8xh100_s": 29.36,
+    "history": [
+      {
+        "step": 0,
+        "val_raw": 10.81557,
+        "val_ema": 10.81557
+      },
+      {
+        "step": 150,
+        "val_raw": 4.85715,
+        "val_ema": 4.85715
+      },
+      {
+        "step": 225,
+        "val_raw": 4.59643,
+        "val_ema": 4.59643
+      },
+      {
+        "step": 300,
+        "val_raw": 4.45221,
+        "val_ema": 4.45221
+      },
+      {
+        "step": 360,
+        "val_raw": 4.34544,
+        "val_ema": 4.34544
+      },
+      {
+        "step": 420,
+        "val_raw": 4.26869,
+        "val_ema": 4.26869
+      },
+      {
+        "step": 460,
+        "val_raw": 4.21529,
+        "val_ema": 4.21529
+      },
+      {
+        "step": 500,
+        "val_raw": 4.17619,
+        "val_ema": 4.17099
+      }
+    ]
+  },
+  {
+    "tag": "W4c_WSD_Power1p2_Schedule",
+    "final_ema": 4.17102,
+    "delta_ema": -0.00173,
+    "step_ratio": 0.9957,
+    "time_ratio": 1.0,
+    "proj_8xh100_s": 29.34,
+    "history": [
+      {
+        "step": 0,
+        "val_raw": 10.81553,
+        "val_ema": 10.81553
+      },
+      {
+        "step": 150,
+        "val_raw": 4.86464,
+        "val_ema": 4.86464
+      },
+      {
+        "step": 225,
+        "val_raw": 4.63379,
+        "val_ema": 4.63379
+      },
+      {
+        "step": 300,
+        "val_raw": 4.47486,
+        "val_ema": 4.47486
+      },
+      {
+        "step": 360,
+        "val_raw": 4.34534,
+        "val_ema": 4.34534
+      },
+      {
+        "step": 420,
+        "val_raw": 4.25477,
+        "val_ema": 4.25477
+      },
+      {
+        "step": 460,
+        "val_raw": 4.20264,
+        "val_ema": 4.20264
+      },
+      {
+        "step": 500,
+        "val_raw": 4.17069,
+        "val_ema": 4.17102
+      }
+    ]
+  },
+  {
+    "tag": "W4d_SharedVE_AllAttnLayers",
+    "final_ema": 4.16441,
+    "delta_ema": -0.00834,
+    "step_ratio": 0.9821,
+    "time_ratio": 0.9844,
+    "proj_8xh100_s": 28.49,
+    "history": [
+      {
+        "step": 0,
+        "val_raw": 10.81598,
+        "val_ema": 10.81598
+      },
+      {
+        "step": 150,
+        "val_raw": 4.84739,
+        "val_ema": 4.84739
+      },
+      {
+        "step": 225,
+        "val_raw": 4.58502,
+        "val_ema": 4.58502
+      },
+      {
+        "step": 300,
+        "val_raw": 4.43714,
+        "val_ema": 4.43714
+      },
+      {
+        "step": 360,
+        "val_raw": 4.3351,
+        "val_ema": 4.3351
+      },
+      {
+        "step": 420,
+        "val_raw": 4.26001,
+        "val_ema": 4.26001
+      },
+      {
+        "step": 460,
+        "val_raw": 4.20778,
+        "val_ema": 4.20778
+      },
+      {
+        "step": 500,
+        "val_raw": 4.16974,
+        "val_ema": 4.16441
+      }
+    ]
+  },
+  {
+    "tag": "W4e_TightA_3Map_PolarOnly",
+    "final_ema": 4.18471,
+    "delta_ema": 0.01196,
+    "step_ratio": 1.0231,
+    "time_ratio": 0.9804,
+    "proj_8xh100_s": 29.55,
+    "history": [
+      {
+        "step": 0,
+        "val_raw": 10.81553,
+        "val_ema": 10.81553
+      },
+      {
+        "step": 150,
+        "val_raw": 4.87507,
+        "val_ema": 4.87507
+      },
+      {
+        "step": 225,
+        "val_raw": 4.60924,
+        "val_ema": 4.60924
+      },
+      {
+        "step": 300,
+        "val_raw": 4.46778,
+        "val_ema": 4.46778
+      },
+      {
+        "step": 360,
+        "val_raw": 4.35727,
+        "val_ema": 4.35727
+      },
+      {
+        "step": 420,
+        "val_raw": 4.28349,
+        "val_ema": 4.28349
+      },
+      {
+        "step": 460,
+        "val_raw": 4.22853,
+        "val_ema": 4.22853
+      },
+      {
+        "step": 500,
+        "val_raw": 4.18935,
+        "val_ema": 4.18471
+      }
+    ]
+  },
+  {
+    "tag": "W4f_PR398_LearnedRowGainsOnly",
+    "final_ema": 4.16763,
+    "delta_ema": -0.00512,
+    "step_ratio": 0.9903,
+    "time_ratio": 1.0007,
+    "proj_8xh100_s": 29.2,
+    "history": [
+      {
+        "step": 0,
+        "val_raw": 10.81553,
+        "val_ema": 10.81553
+      },
+      {
+        "step": 150,
+        "val_raw": 4.85328,
+        "val_ema": 4.85328
+      },
+      {
+        "step": 225,
+        "val_raw": 4.5888,
+        "val_ema": 4.5888
+      },
+      {
+        "step": 300,
+        "val_raw": 4.44675,
+        "val_ema": 4.44675
+      },
+      {
+        "step": 360,
+        "val_raw": 4.341,
+        "val_ema": 4.341
+      },
+      {
+        "step": 420,
+        "val_raw": 4.26323,
+        "val_ema": 4.26323
+      },
+      {
+        "step": 460,
+        "val_raw": 4.21092,
+        "val_ema": 4.21092
+      },
+      {
+        "step": 500,
+        "val_raw": 4.17301,
+        "val_ema": 4.16763
+      }
+    ]
+  },
+  {
+    "tag": "W4g_ZeroCost_AllWave4Stack",
+    "final_ema": 4.14982,
+    "delta_ema": -0.02293,
+    "step_ratio": 0.9427,
+    "time_ratio": 0.9666,
+    "proj_8xh100_s": 26.85,
+    "history": [
+      {
+        "step": 0,
+        "val_raw": 10.81606,
+        "val_ema": 10.81606
+      },
+      {
+        "step": 150,
+        "val_raw": 4.84711,
+        "val_ema": 4.84711
+      },
+      {
+        "step": 225,
+        "val_raw": 4.60225,
+        "val_ema": 4.60225
+      },
+      {
+        "step": 300,
+        "val_raw": 4.4466,
+        "val_ema": 4.4466
+      },
+      {
+        "step": 360,
+        "val_raw": 4.32189,
+        "val_ema": 4.32189
+      },
+      {
+        "step": 420,
+        "val_raw": 4.2342,
+        "val_ema": 4.2342
+      },
+      {
+        "step": 460,
+        "val_raw": 4.18152,
+        "val_ema": 4.18152
+      },
+      {
+        "step": 500,
+        "val_raw": 4.14952,
+        "val_ema": 4.14982
+      }
+    ]
+  }
+]

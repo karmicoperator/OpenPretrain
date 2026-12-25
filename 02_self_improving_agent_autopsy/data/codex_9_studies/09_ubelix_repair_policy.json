@@ -1,0 +1,817 @@
+{
+  "calls": 502,
+  "encoder": "89b6d0b1ec6697928ec2fb61eb01d4b10cd41bad9c26347ae56836ada71013bb",
+  "hidden": 1575,
+  "lineage": false,
+  "model": "509287f78cb4d4cf6b3843734733b914b2c158e43e22a7f4bf5e963800894d3c",
+  "passed": false,
+  "potential": {
+    "baseline": 2,
+    "candidate": 5,
+    "gains": 3,
+    "losses": 0,
+    "mcnemar_p": 0.25,
+    "mcnemar_scientific": "2.5000000000E-1",
+    "total": 110
+  },
+  "practice": 96,
+  "practice_status": {
+    "blocked": 8,
+    "failed": 96,
+    "invalid": 144,
+    "pass": 8
+  },
+  "projects": 12,
+  "prompt": 180821,
+  "seeds": [
+    {
+      "compared_to_fixed": {
+        "baseline": 4,
+        "candidate": 3,
+        "gains": 0,
+        "losses": 1,
+        "mcnemar_p": 1.0,
+        "mcnemar_scientific": "1.0000000000E+0",
+        "total": 110
+      },
+      "compared_to_masked": {
+        "baseline": 3,
+        "candidate": 3,
+        "gains": 0,
+        "losses": 0,
+        "mcnemar_p": 1.0,
+        "mcnemar_scientific": "1.0000000000E+0",
+        "total": 110
+      },
+      "compared_to_start": {
+        "baseline": 2,
+        "candidate": 3,
+        "gains": 1,
+        "losses": 0,
+        "mcnemar_p": 1.0,
+        "mcnemar_scientific": "1.0000000000E+0",
+        "total": 110
+      },
+      "different_practice": 31,
+      "different_test": 20,
+      "divergent_passes": 1,
+      "fixed": {
+        "first_cost": {
+          "generated": 15715,
+          "prompt": 41108
+        },
+        "last_cost": {
+          "generated": 14208,
+          "prompt": 39417
+        },
+        "located": [
+          59,
+          43,
+          46,
+          51,
+          53,
+          54,
+          56
+        ],
+        "practice": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        "public": [
+          8,
+          6,
+          7,
+          8,
+          8,
+          8,
+          9
+        ],
+        "solves": [
+          2,
+          2,
+          3,
+          3,
+          3,
+          3,
+          4
+        ]
+      },
+      "public_gate": {
+        "baseline": 5,
+        "candidate": 5,
+        "gains": 0,
+        "losses": 0,
+        "mcnemar_p": 1.0,
+        "mcnemar_scientific": "1.0000000000E+0",
+        "total": 110
+      },
+      "recursive": {
+        "first_cost": {
+          "generated": 15715,
+          "prompt": 41108
+        },
+        "last_cost": {
+          "generated": 14708,
+          "prompt": 39874
+        },
+        "located": [
+          59,
+          43,
+          40,
+          51,
+          56,
+          55,
+          56
+        ],
+        "practice": [
+          1,
+          1,
+          1,
+          1,
+          0,
+          0
+        ],
+        "public": [
+          8,
+          6,
+          7,
+          7,
+          8,
+          8,
+          8
+        ],
+        "solves": [
+          2,
+          2,
+          2,
+          2,
+          3,
+          3,
+          3
+        ]
+      },
+      "seed": 101
+    },
+    {
+      "compared_to_fixed": {
+        "baseline": 3,
+        "candidate": 3,
+        "gains": 0,
+        "losses": 0,
+        "mcnemar_p": 1.0,
+        "mcnemar_scientific": "1.0000000000E+0",
+        "total": 110
+      },
+      "compared_to_masked": {
+        "baseline": 3,
+        "candidate": 3,
+        "gains": 0,
+        "losses": 0,
+        "mcnemar_p": 1.0,
+        "mcnemar_scientific": "1.0000000000E+0",
+        "total": 110
+      },
+      "compared_to_start": {
+        "baseline": 2,
+        "candidate": 3,
+        "gains": 1,
+        "losses": 0,
+        "mcnemar_p": 1.0,
+        "mcnemar_scientific": "1.0000000000E+0",
+        "total": 110
+      },
+      "different_practice": 20,
+      "different_test": 37,
+      "divergent_passes": 1,
+      "fixed": {
+        "first_cost": {
+          "generated": 15715,
+          "prompt": 41108
+        },
+        "last_cost": {
+          "generated": 14533,
+          "prompt": 39674
+        },
+        "located": [
+          59,
+          45,
+          51,
+          51,
+          53,
+          53,
+          54
+        ],
+        "practice": [
+          0,
+          2,
+          1,
+          0,
+          0,
+          2
+        ],
+        "public": [
+          8,
+          7,
+          8,
+          8,
+          9,
+          7,
+          8
+        ],
+        "solves": [
+          2,
+          2,
+          3,
+          3,
+          4,
+          2,
+          3
+        ]
+      },
+      "public_gate": {
+        "baseline": 5,
+        "candidate": 5,
+        "gains": 0,
+        "losses": 0,
+        "mcnemar_p": 1.0,
+        "mcnemar_scientific": "1.0000000000E+0",
+        "total": 110
+      },
+      "recursive": {
+        "first_cost": {
+          "generated": 15715,
+          "prompt": 41108
+        },
+        "last_cost": {
+          "generated": 14188,
+          "prompt": 39208
+        },
+        "located": [
+          59,
+          45,
+          49,
+          44,
+          46,
+          46,
+          45
+        ],
+        "practice": [
+          0,
+          2,
+          2,
+          0,
+          0,
+          2
+        ],
+        "public": [
+          8,
+          7,
+          7,
+          7,
+          7,
+          7,
+          8
+        ],
+        "solves": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          3
+        ]
+      },
+      "seed": 211
+    },
+    {
+      "compared_to_fixed": {
+        "baseline": 4,
+        "candidate": 3,
+        "gains": 0,
+        "losses": 1,
+        "mcnemar_p": 1.0,
+        "mcnemar_scientific": "1.0000000000E+0",
+        "total": 110
+      },
+      "compared_to_masked": {
+        "baseline": 3,
+        "candidate": 3,
+        "gains": 0,
+        "losses": 0,
+        "mcnemar_p": 1.0,
+        "mcnemar_scientific": "1.0000000000E+0",
+        "total": 110
+      },
+      "compared_to_start": {
+        "baseline": 2,
+        "candidate": 3,
+        "gains": 1,
+        "losses": 0,
+        "mcnemar_p": 1.0,
+        "mcnemar_scientific": "1.0000000000E+0",
+        "total": 110
+      },
+      "different_practice": 20,
+      "different_test": 25,
+      "divergent_passes": 0,
+      "fixed": {
+        "first_cost": {
+          "generated": 15715,
+          "prompt": 41108
+        },
+        "last_cost": {
+          "generated": 14182,
+          "prompt": 39259
+        },
+        "located": [
+          59,
+          51,
+          53,
+          59,
+          55,
+          55,
+          54
+        ],
+        "practice": [
+          0,
+          0,
+          0,
+          1,
+          1,
+          1
+        ],
+        "public": [
+          8,
+          9,
+          10,
+          11,
+          8,
+          9,
+          9
+        ],
+        "solves": [
+          2,
+          2,
+          3,
+          4,
+          3,
+          4,
+          4
+        ]
+      },
+      "public_gate": {
+        "baseline": 5,
+        "candidate": 5,
+        "gains": 0,
+        "losses": 0,
+        "mcnemar_p": 1.0,
+        "mcnemar_scientific": "1.0000000000E+0",
+        "total": 110
+      },
+      "recursive": {
+        "first_cost": {
+          "generated": 15715,
+          "prompt": 41108
+        },
+        "last_cost": {
+          "generated": 14572,
+          "prompt": 39721
+        },
+        "located": [
+          59,
+          51,
+          45,
+          57,
+          49,
+          57,
+          56
+        ],
+        "practice": [
+          0,
+          0,
+          0,
+          1,
+          1,
+          1
+        ],
+        "public": [
+          8,
+          9,
+          9,
+          10,
+          8,
+          8,
+          8
+        ],
+        "solves": [
+          2,
+          2,
+          3,
+          3,
+          3,
+          3,
+          3
+        ]
+      },
+      "seed": 307
+    }
+  ],
+  "stats": {
+    "arms": {
+      "fixed": {
+        "accelerating_orders": 0,
+        "first": {
+          "baseline": 2,
+          "candidate": 4,
+          "gains": 2,
+          "losses": 0,
+          "mcnemar_p": 0.5,
+          "mcnemar_scientific": "5.0000000000E-1",
+          "total": 110
+        },
+        "first_to_adaptive": {
+          "baseline": 4,
+          "candidate": 3,
+          "gains": 0,
+          "losses": 1,
+          "mcnemar_p": 1.0,
+          "mcnemar_scientific": "1.0000000000E+0",
+          "total": 110
+        },
+        "macro_pct": [
+          4.761904761904762,
+          4.761904761904762,
+          5.4563492063492065,
+          5.654761904761905,
+          5.621693121693122,
+          5.39021164021164,
+          5.853174603174604
+        ],
+        "projects": {
+          "PySnooper": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "alive-progress": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "apispec": [
+            50.0,
+            50.0,
+            50.0,
+            50.0,
+            50.0,
+            50.0,
+            50.0
+          ],
+          "astroid": [
+            0.0,
+            0.0,
+            8.333333333333332,
+            8.333333333333332,
+            5.5555555555555545,
+            2.7777777777777772,
+            8.333333333333332
+          ],
+          "bottle": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "cookiecutter": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "faker": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "graphene": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "jsonschema": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "pydicom": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "pygments": [
+            0.0,
+            2.380952380952381,
+            0.0,
+            2.380952380952381,
+            4.761904761904762,
+            4.761904761904762,
+            4.761904761904762
+          ],
+          "sqlglot": [
+            7.142857142857142,
+            4.761904761904762,
+            7.142857142857142,
+            7.142857142857142,
+            7.142857142857142,
+            7.142857142857142,
+            7.142857142857142
+          ]
+        },
+        "raw_per_order": [
+          [
+            2,
+            2,
+            3,
+            3,
+            3,
+            3,
+            4
+          ],
+          [
+            2,
+            2,
+            3,
+            3,
+            4,
+            2,
+            3
+          ],
+          [
+            2,
+            2,
+            3,
+            4,
+            3,
+            4,
+            4
+          ]
+        ]
+      },
+      "recursive": {
+        "accelerating_orders": 2,
+        "first": {
+          "baseline": 2,
+          "candidate": 3,
+          "gains": 1,
+          "losses": 0,
+          "mcnemar_p": 1.0,
+          "mcnemar_scientific": "1.0000000000E+0",
+          "total": 110
+        },
+        "first_to_adaptive": {
+          "baseline": 3,
+          "candidate": 3,
+          "gains": 0,
+          "losses": 0,
+          "mcnemar_p": 1.0,
+          "mcnemar_scientific": "1.0000000000E+0",
+          "total": 110
+        },
+        "macro_pct": [
+          4.761904761904762,
+          4.761904761904762,
+          3.8029100529100526,
+          3.8359788359788354,
+          5.191798941798941,
+          5.224867724867725,
+          5.4563492063492065
+        ],
+        "projects": {
+          "PySnooper": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "alive-progress": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "apispec": [
+            50.0,
+            50.0,
+            33.333333333333336,
+            33.333333333333336,
+            50.0,
+            50.0,
+            50.0
+          ],
+          "astroid": [
+            0.0,
+            0.0,
+            2.7777777777777772,
+            5.5555555555555545,
+            2.7777777777777772,
+            5.5555555555555545,
+            8.333333333333332
+          ],
+          "bottle": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "cookiecutter": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "faker": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "graphene": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "jsonschema": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "pydicom": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "pygments": [
+            0.0,
+            2.380952380952381,
+            2.380952380952381,
+            0.0,
+            2.380952380952381,
+            0.0,
+            0.0
+          ],
+          "sqlglot": [
+            7.142857142857142,
+            4.761904761904762,
+            7.142857142857142,
+            7.142857142857142,
+            7.142857142857142,
+            7.142857142857142,
+            7.142857142857142
+          ]
+        },
+        "raw_per_order": [
+          [
+            2,
+            2,
+            2,
+            2,
+            3,
+            3,
+            3
+          ],
+          [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            3
+          ],
+          [
+            2,
+            2,
+            3,
+            3,
+            3,
+            3,
+            3
+          ]
+        ]
+      }
+    },
+    "decision": {
+      "acceleration": {
+        "adjusted": 1.0,
+        "losses": 1,
+        "p": 0.75,
+        "passed": false,
+        "points": 2.5462962962962963,
+        "required": 2,
+        "ties": 10,
+        "wins": 1
+      },
+      "gain": {
+        "adjusted": 1.0,
+        "losses": 0,
+        "p": 0.5,
+        "passed": false,
+        "points": 0.6944444444444443,
+        "required": 5,
+        "ties": 11,
+        "wins": 1
+      },
+      "over_fixed": {
+        "adjusted": 1.0,
+        "losses": 1,
+        "p": 1.0,
+        "passed": false,
+        "points": -0.3968253968253968,
+        "required": 2,
+        "ties": 11,
+        "wins": 0
+      }
+    },
+    "passed": false
+  },
+  "test_sites": 249,
+  "test_status": {
+    "failed": 7,
+    "invalid": 147,
+    "pass": 5,
+    "public_miss": 90
+  },
+  "todos": {
+    "all_invalid": 15,
+    "missed_passing_site": 2,
+    "no_public_fix": 43,
+    "no_reference_site": 40,
+    "pass": 3,
+    "public_only": 7
+  },
+  "tokens": 63300,
+  "total": 110,
+  "zero_core_drift_100pct": true
+}

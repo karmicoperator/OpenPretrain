@@ -1,0 +1,44 @@
+{
+  "v23_queue": {
+    "total": 2077,
+    "ref_subs": 1121,
+    "ref_sub_pct": 53.97207510832932,
+    "model_rec": 594,
+    "raw_pass": 362,
+    "compiled_total": 782,
+    "compiled_ref_subs": 782,
+    "compiled_missing_main": 779
+  },
+  "v23_followup": {
+    "records": 842,
+    "compiled_total": 407,
+    "compiled_ref_subs": 407,
+    "compiled_missing_main": 405,
+    "depth3_overflow": 36,
+    "depth3_total": 36,
+    "wrapper_fit_after": 28,
+    "answer_tokens_before": 217429,
+    "answer_tokens_after": 124310,
+    "token_reduction_pct": 42.82731374379682,
+    "trainer_rollbacks": 18,
+    "paired_gains": 130,
+    "paired_losses": 129
+  },
+  "behavioral_probes": {
+    "astroid_mismatches": 3,
+    "longer_prompt_mismatches": 6,
+    "longer_prompt_total": 7
+  },
+  "sprint_q_peer_teaching": {
+    "independent_trials": 2000,
+    "forward_trials": 1576,
+    "reverse_trials": 1514,
+    "seeds_won_fwd": 12,
+    "seeds_won_rev": 12
+  },
+  "rsi_theorem": {
+    "pooled_prefix": 1,
+    "per_origin_prefix": 10,
+    "expected_prefix": 15
+  }
+}

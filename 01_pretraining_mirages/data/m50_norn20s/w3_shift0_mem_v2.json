@@ -1,0 +1,282 @@
+[
+  {
+    "tag": "M0_PR416_ExactAnchor",
+    "scale": "fast",
+    "steps": 500,
+    "final_raw": 4.18045,
+    "final_ema": 4.17513,
+    "delta_ema": 0.0,
+    "wall_s": 532.1,
+    "peak_vram_gb": 14.09,
+    "fwdbwd_ratio": 1.0,
+    "step_ratio": 1.0,
+    "time_ratio": 1.0,
+    "proj_8xh100_s": 29.46,
+    "history": [
+      {
+        "step": 0,
+        "val_raw": 10.81553,
+        "val_ema": 10.81553
+      },
+      {
+        "step": 150,
+        "val_raw": 4.85279,
+        "val_ema": 4.85279
+      },
+      {
+        "step": 225,
+        "val_raw": 4.59247,
+        "val_ema": 4.59247
+      },
+      {
+        "step": 300,
+        "val_raw": 4.45085,
+        "val_ema": 4.45085
+      },
+      {
+        "step": 360,
+        "val_raw": 4.3496,
+        "val_ema": 4.3496
+      },
+      {
+        "step": 420,
+        "val_raw": 4.27198,
+        "val_ema": 4.27198
+      },
+      {
+        "step": 460,
+        "val_raw": 4.21798,
+        "val_ema": 4.21798
+      },
+      {
+        "step": 500,
+        "val_raw": 4.18045,
+        "val_ema": 4.17513
+      }
+    ]
+  },
+  {
+    "tag": "M2_Shift0_Decoupled_Top4DirichletStreamNg",
+    "scale": "fast",
+    "steps": 500,
+    "final_raw": 4.16746,
+    "final_ema": 4.16318,
+    "delta_ema": -0.01195,
+    "wall_s": 556.9,
+    "peak_vram_gb": 14.49,
+    "fwdbwd_ratio": 1.0081,
+    "step_ratio": 0.9742,
+    "time_ratio": 1.0114,
+    "proj_8xh100_s": 29.03,
+    "history": [
+      {
+        "step": 0,
+        "val_raw": 10.81553,
+        "val_ema": 10.81553
+      },
+      {
+        "step": 150,
+        "val_raw": 4.82351,
+        "val_ema": 4.82351
+      },
+      {
+        "step": 225,
+        "val_raw": 4.57239,
+        "val_ema": 4.57239
+      },
+      {
+        "step": 300,
+        "val_raw": 4.43421,
+        "val_ema": 4.43421
+      },
+      {
+        "step": 360,
+        "val_raw": 4.32813,
+        "val_ema": 4.32813
+      },
+      {
+        "step": 420,
+        "val_raw": 4.25531,
+        "val_ema": 4.25531
+      },
+      {
+        "step": 460,
+        "val_raw": 4.20476,
+        "val_ema": 4.20476
+      },
+      {
+        "step": 500,
+        "val_raw": 4.16746,
+        "val_ema": 4.16318
+      }
+    ]
+  },
+  {
+    "tag": "M3_Shift0_Decoupled_TritonExactSuffix",
+    "scale": "fast",
+    "steps": 500,
+    "final_raw": 4.18274,
+    "final_ema": 4.1779,
+    "delta_ema": 0.00277,
+    "wall_s": 539.4,
+    "peak_vram_gb": 14.1,
+    "fwdbwd_ratio": 1.0163,
+    "step_ratio": 1.0053,
+    "time_ratio": 1.0154,
+    "proj_8xh100_s": 30.08,
+    "history": [
+      {
+        "step": 0,
+        "val_raw": 9.79696,
+        "val_ema": 9.79696
+      },
+      {
+        "step": 150,
+        "val_raw": 4.8078,
+        "val_ema": 4.8078
+      },
+      {
+        "step": 225,
+        "val_raw": 4.57277,
+        "val_ema": 4.57277
+      },
+      {
+        "step": 300,
+        "val_raw": 4.4396,
+        "val_ema": 4.4396
+      },
+      {
+        "step": 360,
+        "val_raw": 4.34242,
+        "val_ema": 4.34242
+      },
+      {
+        "step": 420,
+        "val_raw": 4.26976,
+        "val_ema": 4.26976
+      },
+      {
+        "step": 460,
+        "val_raw": 4.21909,
+        "val_ema": 4.21909
+      },
+      {
+        "step": 500,
+        "val_raw": 4.18274,
+        "val_ema": 4.1779
+      }
+    ]
+  },
+  {
+    "tag": "M4_Shift0_EvalTrainCalib_DocUni",
+    "scale": "fast",
+    "steps": 500,
+    "final_raw": 4.18045,
+    "final_ema": 4.17513,
+    "delta_ema": 0.0,
+    "wall_s": 541.0,
+    "peak_vram_gb": 14.09,
+    "fwdbwd_ratio": 1.0,
+    "step_ratio": 1.0,
+    "time_ratio": 1.0007,
+    "proj_8xh100_s": 29.48,
+    "history": [
+      {
+        "step": 0,
+        "val_raw": 10.81553,
+        "val_ema": 10.81553
+      },
+      {
+        "step": 150,
+        "val_raw": 4.85279,
+        "val_ema": 4.85279
+      },
+      {
+        "step": 225,
+        "val_raw": 4.59247,
+        "val_ema": 4.59247
+      },
+      {
+        "step": 300,
+        "val_raw": 4.45085,
+        "val_ema": 4.45085
+      },
+      {
+        "step": 360,
+        "val_raw": 4.3496,
+        "val_ema": 4.3496
+      },
+      {
+        "step": 420,
+        "val_raw": 4.27198,
+        "val_ema": 4.27198
+      },
+      {
+        "step": 460,
+        "val_raw": 4.21798,
+        "val_ema": 4.21798
+      },
+      {
+        "step": 500,
+        "val_raw": 4.18045,
+        "val_ema": 4.17513
+      }
+    ]
+  },
+  {
+    "tag": "M5_Shift0_DecoupledMemStack_M2M3M4",
+    "scale": "fast",
+    "steps": 500,
+    "final_raw": 4.18791,
+    "final_ema": 4.18768,
+    "delta_ema": 0.01255,
+    "wall_s": 583.7,
+    "peak_vram_gb": 14.49,
+    "fwdbwd_ratio": 1.0404,
+    "step_ratio": 1.0244,
+    "time_ratio": 1.0375,
+    "proj_8xh100_s": 31.31,
+    "history": [
+      {
+        "step": 0,
+        "val_raw": 9.79696,
+        "val_ema": 9.79696
+      },
+      {
+        "step": 150,
+        "val_raw": 4.78802,
+        "val_ema": 4.78802
+      },
+      {
+        "step": 225,
+        "val_raw": 4.56421,
+        "val_ema": 4.56421
+      },
+      {
+        "step": 300,
+        "val_raw": 4.43399,
+        "val_ema": 4.43399
+      },
+      {
+        "step": 360,
+        "val_raw": 4.34201,
+        "val_ema": 4.34201
+      },
+      {
+        "step": 420,
+        "val_raw": 4.27302,
+        "val_ema": 4.27302
+      },
+      {
+        "step": 460,
+        "val_raw": 4.22401,
+        "val_ema": 4.22401
+      },
+      {
+        "step": 500,
+        "val_raw": 4.18791,
+        "val_ema": 4.18768
+      }
+    ]
+  }
+]

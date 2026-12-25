@@ -1,0 +1,2328 @@
+[
+  {
+    "language": "cpp20",
+    "steps": [
+      "adj_diff_clamp"
+    ],
+    "draw": 0,
+    "n": 10
+  },
+  {
+    "language": "cpp20",
+    "steps": [
+      "adj_diff_clamp",
+      "alt_bias_clamp"
+    ],
+    "draw": 0,
+    "n": 1
+  },
+  {
+    "language": "cpp20",
+    "steps": [
+      "adj_diff_clamp",
+      "alt_bias_clamp",
+      "swap_pairs"
+    ],
+    "draw": 2,
+    "n": 1
+  },
+  {
+    "language": "cpp20",
+    "steps": [
+      "adj_diff_clamp",
+      "clamp_affine"
+    ],
+    "draw": 0,
+    "n": 1
+  },
+  {
+    "language": "cpp20",
+    "steps": [
+      "adj_diff_clamp",
+      "clamp_affine",
+      "rotate_left_k"
+    ],
+    "draw": 4,
+    "n": 1
+  },
+  {
+    "language": "cpp20",
+    "steps": [
+      "adj_diff_clamp",
+      "clamp_affine",
+      "running_max_clamp"
+    ],
+    "draw": 0,
+    "n": 1
+  },
+  {
+    "language": "cpp20",
+    "steps": [
+      "adj_diff_clamp",
+      "even_sq_mod",
+      "swap_pairs"
+    ],
+    "draw": 0,
+    "n": 1
+  },
+  {
+    "language": "cpp20",
+    "steps": [
+      "adj_diff_clamp",
+      "prefix_sum_mod"
+    ],
+    "draw": 0,
+    "n": 2
+  },
+  {
+    "language": "cpp20",
+    "steps": [
+      "adj_diff_clamp",
+      "prefix_sum_mod",
+      "running_max_clamp"
+    ],
+    "draw": 0,
+    "n": 1
+  },
+  {
+    "language": "cpp20",
+    "steps": [
+      "adj_diff_clamp",
+      "rotate_left_k",
+      "prefix_sum_mod"
+    ],
+    "draw": 0,
+    "n": 2
+  },
+  {
+    "language": "cpp20",
+    "steps": [
+      "adj_diff_clamp",
+      "swap_pairs",
+      "rotate_left_k"
+    ],
+    "draw": 0,
+    "n": 1
+  },
+  {
+    "language": "cpp20",
+    "steps": [
+      "alt_bias_clamp"
+    ],
+    "draw": 0,
+    "n": 9
+  },
+  {
+    "language": "cpp20",
+    "steps": [
+      "alt_bias_clamp",
+      "adj_diff_clamp"
+    ],
+    "draw": 0,
+    "n": 1
+  },
+  {
+    "language": "cpp20",
+    "steps": [
+      "alt_bias_clamp",
+      "clamp_affine"
+    ],
+    "draw": 0,
+    "n": 1
+  },
+  {
+    "language": "cpp20",
+    "steps": [
+      "alt_bias_clamp",
+      "clamp_affine",
+      "swap_pairs"
+    ],
+    "draw": 0,
+    "n": 1
+  },
+  {
+    "language": "cpp20",
+    "steps": [
+      "alt_bias_clamp",
+      "rotate_left_k"
+    ],
+    "draw": 0,
+    "n": 1
+  },
+  {
+    "language": "cpp20",
+    "steps": [
+      "alt_bias_clamp",
+      "swap_pairs"
+    ],
+    "draw": 0,
+    "n": 1
+  },
+  {
+    "language": "cpp20",
+    "steps": [
+      "alt_bias_clamp",
+      "swap_pairs",
+      "rotate_left_k"
+    ],
+    "draw": 2,
+    "n": 1
+  },
+  {
+    "language": "cpp20",
+    "steps": [
+      "clamp_affine"
+    ],
+    "draw": 0,
+    "n": 3
+  },
+  {
+    "language": "cpp20",
+    "steps": [
+      "clamp_affine",
+      "alt_bias_clamp"
+    ],
+    "draw": 0,
+    "n": 3
+  },
+  {
+    "language": "cpp20",
+    "steps": [
+      "clamp_affine",
+      "even_sq_mod"
+    ],
+    "draw": 0,
+    "n": 1
+  },
+  {
+    "language": "cpp20",
+    "steps": [
+      "clamp_affine",
+      "even_sq_mod",
+      "running_max_clamp"
+    ],
+    "draw": 0,
+    "n": 1
+  },
+  {
+    "language": "cpp20",
+    "steps": [
+      "clamp_affine",
+      "running_max_clamp"
+    ],
+    "draw": 0,
+    "n": 1
+  },
+  {
+    "language": "cpp20",
+    "steps": [
+      "clamp_affine",
+      "swap_pairs"
+    ],
+    "draw": 0,
+    "n": 2
+  },
+  {
+    "language": "cpp20",
+    "steps": [
+      "clamp_affine",
+      "swap_pairs",
+      "prefix_sum_mod"
+    ],
+    "draw": 0,
+    "n": 1
+  },
+  {
+    "language": "cpp20",
+    "steps": [
+      "even_sq_mod"
+    ],
+    "draw": 0,
+    "n": 7
+  },
+  {
+    "language": "cpp20",
+    "steps": [
+      "even_sq_mod",
+      "adj_diff_clamp"
+    ],
+    "draw": 0,
+    "n": 2
+  },
+  {
+    "language": "cpp20",
+    "steps": [
+      "even_sq_mod",
+      "adj_diff_clamp",
+      "clamp_affine"
+    ],
+    "draw": 0,
+    "n": 1
+  },
+  {
+    "language": "cpp20",
+    "steps": [
+      "even_sq_mod",
+      "alt_bias_clamp"
+    ],
+    "draw": 0,
+    "n": 1
+  },
+  {
+    "language": "cpp20",
+    "steps": [
+      "even_sq_mod",
+      "clamp_affine"
+    ],
+    "draw": 0,
+    "n": 1
+  },
+  {
+    "language": "cpp20",
+    "steps": [
+      "even_sq_mod",
+      "prefix_sum_mod"
+    ],
+    "draw": 0,
+    "n": 2
+  },
+  {
+    "language": "cpp20",
+    "steps": [
+      "even_sq_mod",
+      "prefix_sum_mod",
+      "rotate_left_k"
+    ],
+    "draw": 1,
+    "n": 1
+  },
+  {
+    "language": "cpp20",
+    "steps": [
+      "even_sq_mod",
+      "prefix_sum_mod",
+      "running_max_clamp"
+    ],
+    "draw": 0,
+    "n": 1
+  },
+  {
+    "language": "cpp20",
+    "steps": [
+      "even_sq_mod",
+      "rotate_left_k"
+    ],
+    "draw": 0,
+    "n": 2
+  },
+  {
+    "language": "cpp20",
+    "steps": [
+      "even_sq_mod",
+      "swap_pairs"
+    ],
+    "draw": 0,
+    "n": 1
+  },
+  {
+    "language": "cpp20",
+    "steps": [
+      "prefix_sum_mod"
+    ],
+    "draw": 0,
+    "n": 7
+  },
+  {
+    "language": "cpp20",
+    "steps": [
+      "prefix_sum_mod",
+      "adj_diff_clamp"
+    ],
+    "draw": 0,
+    "n": 1
+  },
+  {
+    "language": "cpp20",
+    "steps": [
+      "prefix_sum_mod",
+      "adj_diff_clamp",
+      "alt_bias_clamp"
+    ],
+    "draw": 0,
+    "n": 1
+  },
+  {
+    "language": "cpp20",
+    "steps": [
+      "prefix_sum_mod",
+      "alt_bias_clamp"
+    ],
+    "draw": 0,
+    "n": 1
+  },
+  {
+    "language": "cpp20",
+    "steps": [
+      "prefix_sum_mod",
+      "even_sq_mod",
+      "alt_bias_clamp"
+    ],
+    "draw": 4,
+    "n": 1
+  },
+  {
+    "language": "cpp20",
+    "steps": [
+      "prefix_sum_mod",
+      "rotate_left_k"
+    ],
+    "draw": 0,
+    "n": 1
+  },
+  {
+    "language": "cpp20",
+    "steps": [
+      "prefix_sum_mod",
+      "running_max_clamp"
+    ],
+    "draw": 0,
+    "n": 1
+  },
+  {
+    "language": "cpp20",
+    "steps": [
+      "prefix_sum_mod",
+      "swap_pairs"
+    ],
+    "draw": 0,
+    "n": 1
+  },
+  {
+    "language": "cpp20",
+    "steps": [
+      "prefix_sum_mod",
+      "swap_pairs",
+      "alt_bias_clamp"
+    ],
+    "draw": 4,
+    "n": 1
+  },
+  {
+    "language": "cpp20",
+    "steps": [
+      "rotate_left_k"
+    ],
+    "draw": 0,
+    "n": 7
+  },
+  {
+    "language": "cpp20",
+    "steps": [
+      "rotate_left_k",
+      "adj_diff_clamp"
+    ],
+    "draw": 0,
+    "n": 2
+  },
+  {
+    "language": "cpp20",
+    "steps": [
+      "rotate_left_k",
+      "alt_bias_clamp",
+      "swap_pairs"
+    ],
+    "draw": 0,
+    "n": 2
+  },
+  {
+    "language": "cpp20",
+    "steps": [
+      "rotate_left_k",
+      "clamp_affine"
+    ],
+    "draw": 0,
+    "n": 3
+  },
+  {
+    "language": "cpp20",
+    "steps": [
+      "rotate_left_k",
+      "swap_pairs",
+      "running_max_clamp"
+    ],
+    "draw": 3,
+    "n": 1
+  },
+  {
+    "language": "cpp20",
+    "steps": [
+      "running_max_clamp"
+    ],
+    "draw": 0,
+    "n": 10
+  },
+  {
+    "language": "cpp20",
+    "steps": [
+      "running_max_clamp",
+      "adj_diff_clamp"
+    ],
+    "draw": 0,
+    "n": 3
+  },
+  {
+    "language": "cpp20",
+    "steps": [
+      "running_max_clamp",
+      "alt_bias_clamp"
+    ],
+    "draw": 0,
+    "n": 1
+  },
+  {
+    "language": "cpp20",
+    "steps": [
+      "running_max_clamp",
+      "even_sq_mod"
+    ],
+    "draw": 0,
+    "n": 1
+  },
+  {
+    "language": "cpp20",
+    "steps": [
+      "running_max_clamp",
+      "even_sq_mod",
+      "clamp_affine"
+    ],
+    "draw": 0,
+    "n": 1
+  },
+  {
+    "language": "cpp20",
+    "steps": [
+      "running_max_clamp",
+      "prefix_sum_mod"
+    ],
+    "draw": 0,
+    "n": 3
+  },
+  {
+    "language": "cpp20",
+    "steps": [
+      "running_max_clamp",
+      "prefix_sum_mod",
+      "even_sq_mod"
+    ],
+    "draw": 4,
+    "n": 1
+  },
+  {
+    "language": "cpp20",
+    "steps": [
+      "running_max_clamp",
+      "rotate_left_k"
+    ],
+    "draw": 0,
+    "n": 3
+  },
+  {
+    "language": "cpp20",
+    "steps": [
+      "swap_pairs"
+    ],
+    "draw": 0,
+    "n": 8
+  },
+  {
+    "language": "cpp20",
+    "steps": [
+      "swap_pairs",
+      "adj_diff_clamp"
+    ],
+    "draw": 0,
+    "n": 1
+  },
+  {
+    "language": "cpp20",
+    "steps": [
+      "swap_pairs",
+      "adj_diff_clamp",
+      "clamp_affine"
+    ],
+    "draw": 0,
+    "n": 1
+  },
+  {
+    "language": "cpp20",
+    "steps": [
+      "swap_pairs",
+      "alt_bias_clamp"
+    ],
+    "draw": 0,
+    "n": 1
+  },
+  {
+    "language": "cpp20",
+    "steps": [
+      "swap_pairs",
+      "clamp_affine",
+      "running_max_clamp"
+    ],
+    "draw": 0,
+    "n": 1
+  },
+  {
+    "language": "cpp20",
+    "steps": [
+      "swap_pairs",
+      "even_sq_mod",
+      "rotate_left_k"
+    ],
+    "draw": 0,
+    "n": 1
+  },
+  {
+    "language": "cpp20",
+    "steps": [
+      "swap_pairs",
+      "prefix_sum_mod",
+      "rotate_left_k"
+    ],
+    "draw": 1,
+    "n": 1
+  },
+  {
+    "language": "cpp20",
+    "steps": [
+      "swap_pairs",
+      "rotate_left_k"
+    ],
+    "draw": 0,
+    "n": 1
+  },
+  {
+    "language": "cpp20",
+    "steps": [
+      "swap_pairs",
+      "rotate_left_k",
+      "even_sq_mod"
+    ],
+    "draw": 0,
+    "n": 1
+  },
+  {
+    "language": "cpp20",
+    "steps": [
+      "swap_pairs",
+      "running_max_clamp",
+      "clamp_affine"
+    ],
+    "draw": 2,
+    "n": 1
+  },
+  {
+    "language": "go",
+    "steps": [
+      "adj_diff_clamp"
+    ],
+    "draw": 0,
+    "n": 9
+  },
+  {
+    "language": "go",
+    "steps": [
+      "adj_diff_clamp",
+      "clamp_affine",
+      "running_max_clamp"
+    ],
+    "draw": 0,
+    "n": 1
+  },
+  {
+    "language": "go",
+    "steps": [
+      "adj_diff_clamp",
+      "prefix_sum_mod",
+      "running_max_clamp"
+    ],
+    "draw": 0,
+    "n": 1
+  },
+  {
+    "language": "go",
+    "steps": [
+      "adj_diff_clamp",
+      "rotate_left_k"
+    ],
+    "draw": 0,
+    "n": 1
+  },
+  {
+    "language": "go",
+    "steps": [
+      "adj_diff_clamp",
+      "rotate_left_k",
+      "even_sq_mod"
+    ],
+    "draw": 1,
+    "n": 1
+  },
+  {
+    "language": "go",
+    "steps": [
+      "adj_diff_clamp",
+      "swap_pairs"
+    ],
+    "draw": 0,
+    "n": 1
+  },
+  {
+    "language": "go",
+    "steps": [
+      "adj_diff_clamp",
+      "swap_pairs",
+      "even_sq_mod"
+    ],
+    "draw": 0,
+    "n": 1
+  },
+  {
+    "language": "go",
+    "steps": [
+      "adj_diff_clamp",
+      "swap_pairs",
+      "rotate_left_k"
+    ],
+    "draw": 0,
+    "n": 1
+  },
+  {
+    "language": "go",
+    "steps": [
+      "alt_bias_clamp"
+    ],
+    "draw": 0,
+    "n": 4
+  },
+  {
+    "language": "go",
+    "steps": [
+      "alt_bias_clamp",
+      "adj_diff_clamp",
+      "even_sq_mod"
+    ],
+    "draw": 0,
+    "n": 1
+  },
+  {
+    "language": "go",
+    "steps": [
+      "alt_bias_clamp",
+      "clamp_affine",
+      "even_sq_mod"
+    ],
+    "draw": 0,
+    "n": 1
+  },
+  {
+    "language": "go",
+    "steps": [
+      "alt_bias_clamp",
+      "clamp_affine",
+      "running_max_clamp"
+    ],
+    "draw": 3,
+    "n": 1
+  },
+  {
+    "language": "go",
+    "steps": [
+      "alt_bias_clamp",
+      "prefix_sum_mod"
+    ],
+    "draw": 0,
+    "n": 1
+  },
+  {
+    "language": "go",
+    "steps": [
+      "alt_bias_clamp",
+      "prefix_sum_mod",
+      "even_sq_mod"
+    ],
+    "draw": 0,
+    "n": 1
+  },
+  {
+    "language": "go",
+    "steps": [
+      "alt_bias_clamp",
+      "rotate_left_k",
+      "clamp_affine"
+    ],
+    "draw": 4,
+    "n": 1
+  },
+  {
+    "language": "go",
+    "steps": [
+      "alt_bias_clamp",
+      "rotate_left_k",
+      "even_sq_mod"
+    ],
+    "draw": 4,
+    "n": 1
+  },
+  {
+    "language": "go",
+    "steps": [
+      "alt_bias_clamp",
+      "running_max_clamp",
+      "prefix_sum_mod"
+    ],
+    "draw": 0,
+    "n": 2
+  },
+  {
+    "language": "go",
+    "steps": [
+      "clamp_affine"
+    ],
+    "draw": 0,
+    "n": 10
+  },
+  {
+    "language": "go",
+    "steps": [
+      "clamp_affine",
+      "adj_diff_clamp"
+    ],
+    "draw": 0,
+    "n": 2
+  },
+  {
+    "language": "go",
+    "steps": [
+      "clamp_affine",
+      "adj_diff_clamp",
+      "rotate_left_k"
+    ],
+    "draw": 4,
+    "n": 1
+  },
+  {
+    "language": "go",
+    "steps": [
+      "clamp_affine",
+      "adj_diff_clamp",
+      "swap_pairs"
+    ],
+    "draw": 4,
+    "n": 1
+  },
+  {
+    "language": "go",
+    "steps": [
+      "clamp_affine",
+      "alt_bias_clamp",
+      "running_max_clamp"
+    ],
+    "draw": 0,
+    "n": 1
+  },
+  {
+    "language": "go",
+    "steps": [
+      "clamp_affine",
+      "even_sq_mod"
+    ],
+    "draw": 0,
+    "n": 1
+  },
+  {
+    "language": "go",
+    "steps": [
+      "clamp_affine",
+      "prefix_sum_mod"
+    ],
+    "draw": 0,
+    "n": 1
+  },
+  {
+    "language": "go",
+    "steps": [
+      "clamp_affine",
+      "prefix_sum_mod",
+      "swap_pairs"
+    ],
+    "draw": 0,
+    "n": 1
+  },
+  {
+    "language": "go",
+    "steps": [
+      "clamp_affine",
+      "rotate_left_k",
+      "running_max_clamp"
+    ],
+    "draw": 0,
+    "n": 1
+  },
+  {
+    "language": "go",
+    "steps": [
+      "clamp_affine",
+      "running_max_clamp",
+      "swap_pairs"
+    ],
+    "draw": 0,
+    "n": 1
+  },
+  {
+    "language": "go",
+    "steps": [
+      "clamp_affine",
+      "swap_pairs"
+    ],
+    "draw": 0,
+    "n": 1
+  },
+  {
+    "language": "go",
+    "steps": [
+      "clamp_affine",
+      "swap_pairs",
+      "adj_diff_clamp"
+    ],
+    "draw": 0,
+    "n": 2
+  },
+  {
+    "language": "go",
+    "steps": [
+      "clamp_affine",
+      "swap_pairs",
+      "rotate_left_k"
+    ],
+    "draw": 0,
+    "n": 1
+  },
+  {
+    "language": "go",
+    "steps": [
+      "even_sq_mod"
+    ],
+    "draw": 0,
+    "n": 3
+  },
+  {
+    "language": "go",
+    "steps": [
+      "even_sq_mod",
+      "adj_diff_clamp"
+    ],
+    "draw": 0,
+    "n": 1
+  },
+  {
+    "language": "go",
+    "steps": [
+      "even_sq_mod",
+      "adj_diff_clamp",
+      "running_max_clamp"
+    ],
+    "draw": 0,
+    "n": 1
+  },
+  {
+    "language": "go",
+    "steps": [
+      "even_sq_mod",
+      "alt_bias_clamp"
+    ],
+    "draw": 0,
+    "n": 1
+  },
+  {
+    "language": "go",
+    "steps": [
+      "even_sq_mod",
+      "alt_bias_clamp",
+      "clamp_affine"
+    ],
+    "draw": 0,
+    "n": 1
+  },
+  {
+    "language": "go",
+    "steps": [
+      "even_sq_mod",
+      "alt_bias_clamp",
+      "swap_pairs"
+    ],
+    "draw": 1,
+    "n": 1
+  },
+  {
+    "language": "go",
+    "steps": [
+      "even_sq_mod",
+      "prefix_sum_mod"
+    ],
+    "draw": 0,
+    "n": 1
+  },
+  {
+    "language": "go",
+    "steps": [
+      "even_sq_mod",
+      "prefix_sum_mod",
+      "alt_bias_clamp"
+    ],
+    "draw": 3,
+    "n": 1
+  },
+  {
+    "language": "go",
+    "steps": [
+      "even_sq_mod",
+      "prefix_sum_mod",
+      "running_max_clamp"
+    ],
+    "draw": 0,
+    "n": 1
+  },
+  {
+    "language": "go",
+    "steps": [
+      "even_sq_mod",
+      "rotate_left_k"
+    ],
+    "draw": 0,
+    "n": 2
+  },
+  {
+    "language": "go",
+    "steps": [
+      "even_sq_mod",
+      "running_max_clamp",
+      "adj_diff_clamp"
+    ],
+    "draw": 0,
+    "n": 2
+  },
+  {
+    "language": "go",
+    "steps": [
+      "even_sq_mod",
+      "running_max_clamp",
+      "swap_pairs"
+    ],
+    "draw": 0,
+    "n": 1
+  },
+  {
+    "language": "go",
+    "steps": [
+      "even_sq_mod",
+      "swap_pairs",
+      "adj_diff_clamp"
+    ],
+    "draw": 0,
+    "n": 1
+  },
+  {
+    "language": "go",
+    "steps": [
+      "even_sq_mod",
+      "swap_pairs",
+      "adj_diff_clamp"
+    ],
+    "draw": 3,
+    "n": 1
+  },
+  {
+    "language": "go",
+    "steps": [
+      "even_sq_mod",
+      "swap_pairs",
+      "clamp_affine"
+    ],
+    "draw": 0,
+    "n": 1
+  },
+  {
+    "language": "go",
+    "steps": [
+      "prefix_sum_mod"
+    ],
+    "draw": 0,
+    "n": 8
+  },
+  {
+    "language": "go",
+    "steps": [
+      "prefix_sum_mod",
+      "adj_diff_clamp",
+      "swap_pairs"
+    ],
+    "draw": 0,
+    "n": 1
+  },
+  {
+    "language": "go",
+    "steps": [
+      "prefix_sum_mod",
+      "alt_bias_clamp",
+      "even_sq_mod"
+    ],
+    "draw": 1,
+    "n": 1
+  },
+  {
+    "language": "go",
+    "steps": [
+      "prefix_sum_mod",
+      "alt_bias_clamp",
+      "swap_pairs"
+    ],
+    "draw": 0,
+    "n": 1
+  },
+  {
+    "language": "go",
+    "steps": [
+      "prefix_sum_mod",
+      "even_sq_mod",
+      "rotate_left_k"
+    ],
+    "draw": 0,
+    "n": 1
+  },
+  {
+    "language": "go",
+    "steps": [
+      "prefix_sum_mod",
+      "even_sq_mod",
+      "swap_pairs"
+    ],
+    "draw": 1,
+    "n": 1
+  },
+  {
+    "language": "go",
+    "steps": [
+      "prefix_sum_mod",
+      "running_max_clamp"
+    ],
+    "draw": 0,
+    "n": 1
+  },
+  {
+    "language": "go",
+    "steps": [
+      "rotate_left_k"
+    ],
+    "draw": 0,
+    "n": 11
+  },
+  {
+    "language": "go",
+    "steps": [
+      "rotate_left_k",
+      "adj_diff_clamp"
+    ],
+    "draw": 0,
+    "n": 1
+  },
+  {
+    "language": "go",
+    "steps": [
+      "rotate_left_k",
+      "alt_bias_clamp"
+    ],
+    "draw": 0,
+    "n": 1
+  },
+  {
+    "language": "go",
+    "steps": [
+      "rotate_left_k",
+      "alt_bias_clamp",
+      "adj_diff_clamp"
+    ],
+    "draw": 2,
+    "n": 1
+  },
+  {
+    "language": "go",
+    "steps": [
+      "rotate_left_k",
+      "alt_bias_clamp",
+      "even_sq_mod"
+    ],
+    "draw": 2,
+    "n": 1
+  },
+  {
+    "language": "go",
+    "steps": [
+      "rotate_left_k",
+      "clamp_affine"
+    ],
+    "draw": 0,
+    "n": 2
+  },
+  {
+    "language": "go",
+    "steps": [
+      "rotate_left_k",
+      "clamp_affine",
+      "prefix_sum_mod"
+    ],
+    "draw": 0,
+    "n": 1
+  },
+  {
+    "language": "go",
+    "steps": [
+      "rotate_left_k",
+      "clamp_affine",
+      "running_max_clamp"
+    ],
+    "draw": 0,
+    "n": 1
+  },
+  {
+    "language": "go",
+    "steps": [
+      "rotate_left_k",
+      "even_sq_mod",
+      "running_max_clamp"
+    ],
+    "draw": 1,
+    "n": 1
+  },
+  {
+    "language": "go",
+    "steps": [
+      "rotate_left_k",
+      "even_sq_mod",
+      "swap_pairs"
+    ],
+    "draw": 0,
+    "n": 1
+  },
+  {
+    "language": "go",
+    "steps": [
+      "rotate_left_k",
+      "prefix_sum_mod"
+    ],
+    "draw": 0,
+    "n": 1
+  },
+  {
+    "language": "go",
+    "steps": [
+      "rotate_left_k",
+      "prefix_sum_mod",
+      "alt_bias_clamp"
+    ],
+    "draw": 0,
+    "n": 2
+  },
+  {
+    "language": "go",
+    "steps": [
+      "rotate_left_k",
+      "prefix_sum_mod",
+      "swap_pairs"
+    ],
+    "draw": 2,
+    "n": 1
+  },
+  {
+    "language": "go",
+    "steps": [
+      "rotate_left_k",
+      "swap_pairs",
+      "even_sq_mod"
+    ],
+    "draw": 4,
+    "n": 1
+  },
+  {
+    "language": "go",
+    "steps": [
+      "running_max_clamp"
+    ],
+    "draw": 0,
+    "n": 10
+  },
+  {
+    "language": "go",
+    "steps": [
+      "running_max_clamp",
+      "adj_diff_clamp",
+      "prefix_sum_mod"
+    ],
+    "draw": 0,
+    "n": 1
+  },
+  {
+    "language": "go",
+    "steps": [
+      "running_max_clamp",
+      "alt_bias_clamp",
+      "adj_diff_clamp"
+    ],
+    "draw": 0,
+    "n": 1
+  },
+  {
+    "language": "go",
+    "steps": [
+      "running_max_clamp",
+      "alt_bias_clamp",
+      "swap_pairs"
+    ],
+    "draw": 0,
+    "n": 1
+  },
+  {
+    "language": "go",
+    "steps": [
+      "running_max_clamp",
+      "clamp_affine"
+    ],
+    "draw": 0,
+    "n": 1
+  },
+  {
+    "language": "go",
+    "steps": [
+      "running_max_clamp",
+      "even_sq_mod"
+    ],
+    "draw": 0,
+    "n": 2
+  },
+  {
+    "language": "go",
+    "steps": [
+      "running_max_clamp",
+      "even_sq_mod",
+      "alt_bias_clamp"
+    ],
+    "draw": 0,
+    "n": 1
+  },
+  {
+    "language": "go",
+    "steps": [
+      "running_max_clamp",
+      "even_sq_mod",
+      "rotate_left_k"
+    ],
+    "draw": 0,
+    "n": 1
+  },
+  {
+    "language": "go",
+    "steps": [
+      "running_max_clamp",
+      "prefix_sum_mod",
+      "adj_diff_clamp"
+    ],
+    "draw": 0,
+    "n": 1
+  },
+  {
+    "language": "go",
+    "steps": [
+      "running_max_clamp",
+      "rotate_left_k",
+      "alt_bias_clamp"
+    ],
+    "draw": 0,
+    "n": 1
+  },
+  {
+    "language": "go",
+    "steps": [
+      "running_max_clamp",
+      "swap_pairs",
+      "adj_diff_clamp"
+    ],
+    "draw": 0,
+    "n": 2
+  },
+  {
+    "language": "go",
+    "steps": [
+      "running_max_clamp",
+      "swap_pairs",
+      "adj_diff_clamp"
+    ],
+    "draw": 3,
+    "n": 1
+  },
+  {
+    "language": "go",
+    "steps": [
+      "running_max_clamp",
+      "swap_pairs",
+      "alt_bias_clamp"
+    ],
+    "draw": 0,
+    "n": 1
+  },
+  {
+    "language": "go",
+    "steps": [
+      "swap_pairs"
+    ],
+    "draw": 0,
+    "n": 1
+  },
+  {
+    "language": "go",
+    "steps": [
+      "swap_pairs",
+      "adj_diff_clamp",
+      "even_sq_mod"
+    ],
+    "draw": 3,
+    "n": 2
+  },
+  {
+    "language": "go",
+    "steps": [
+      "swap_pairs",
+      "alt_bias_clamp",
+      "running_max_clamp"
+    ],
+    "draw": 0,
+    "n": 1
+  },
+  {
+    "language": "go",
+    "steps": [
+      "swap_pairs",
+      "clamp_affine",
+      "adj_diff_clamp"
+    ],
+    "draw": 0,
+    "n": 1
+  },
+  {
+    "language": "go",
+    "steps": [
+      "swap_pairs",
+      "even_sq_mod"
+    ],
+    "draw": 0,
+    "n": 1
+  },
+  {
+    "language": "go",
+    "steps": [
+      "swap_pairs",
+      "even_sq_mod",
+      "prefix_sum_mod"
+    ],
+    "draw": 2,
+    "n": 1
+  },
+  {
+    "language": "rust",
+    "steps": [
+      "adj_diff_clamp"
+    ],
+    "draw": 0,
+    "n": 2
+  },
+  {
+    "language": "rust",
+    "steps": [
+      "adj_diff_clamp",
+      "clamp_affine"
+    ],
+    "draw": 0,
+    "n": 1
+  },
+  {
+    "language": "rust",
+    "steps": [
+      "adj_diff_clamp",
+      "even_sq_mod"
+    ],
+    "draw": 0,
+    "n": 2
+  },
+  {
+    "language": "rust",
+    "steps": [
+      "adj_diff_clamp",
+      "prefix_sum_mod"
+    ],
+    "draw": 0,
+    "n": 1
+  },
+  {
+    "language": "rust",
+    "steps": [
+      "adj_diff_clamp",
+      "prefix_sum_mod",
+      "alt_bias_clamp"
+    ],
+    "draw": 0,
+    "n": 1
+  },
+  {
+    "language": "rust",
+    "steps": [
+      "adj_diff_clamp",
+      "prefix_sum_mod",
+      "rotate_left_k"
+    ],
+    "draw": 1,
+    "n": 1
+  },
+  {
+    "language": "rust",
+    "steps": [
+      "adj_diff_clamp",
+      "rotate_left_k"
+    ],
+    "draw": 0,
+    "n": 1
+  },
+  {
+    "language": "rust",
+    "steps": [
+      "adj_diff_clamp",
+      "rotate_left_k",
+      "prefix_sum_mod"
+    ],
+    "draw": 0,
+    "n": 1
+  },
+  {
+    "language": "rust",
+    "steps": [
+      "adj_diff_clamp",
+      "rotate_left_k",
+      "prefix_sum_mod"
+    ],
+    "draw": 1,
+    "n": 1
+  },
+  {
+    "language": "rust",
+    "steps": [
+      "adj_diff_clamp",
+      "running_max_clamp"
+    ],
+    "draw": 0,
+    "n": 1
+  },
+  {
+    "language": "rust",
+    "steps": [
+      "adj_diff_clamp",
+      "running_max_clamp",
+      "alt_bias_clamp"
+    ],
+    "draw": 0,
+    "n": 1
+  },
+  {
+    "language": "rust",
+    "steps": [
+      "adj_diff_clamp",
+      "running_max_clamp",
+      "alt_bias_clamp"
+    ],
+    "draw": 1,
+    "n": 1
+  },
+  {
+    "language": "rust",
+    "steps": [
+      "adj_diff_clamp",
+      "running_max_clamp",
+      "alt_bias_clamp"
+    ],
+    "draw": 3,
+    "n": 1
+  },
+  {
+    "language": "rust",
+    "steps": [
+      "adj_diff_clamp",
+      "swap_pairs"
+    ],
+    "draw": 0,
+    "n": 1
+  },
+  {
+    "language": "rust",
+    "steps": [
+      "adj_diff_clamp",
+      "swap_pairs",
+      "clamp_affine"
+    ],
+    "draw": 0,
+    "n": 1
+  },
+  {
+    "language": "rust",
+    "steps": [
+      "adj_diff_clamp",
+      "swap_pairs",
+      "rotate_left_k"
+    ],
+    "draw": 2,
+    "n": 1
+  },
+  {
+    "language": "rust",
+    "steps": [
+      "alt_bias_clamp"
+    ],
+    "draw": 0,
+    "n": 2
+  },
+  {
+    "language": "rust",
+    "steps": [
+      "alt_bias_clamp",
+      "clamp_affine"
+    ],
+    "draw": 0,
+    "n": 2
+  },
+  {
+    "language": "rust",
+    "steps": [
+      "alt_bias_clamp",
+      "clamp_affine",
+      "rotate_left_k"
+    ],
+    "draw": 0,
+    "n": 1
+  },
+  {
+    "language": "rust",
+    "steps": [
+      "alt_bias_clamp",
+      "clamp_affine",
+      "swap_pairs"
+    ],
+    "draw": 0,
+    "n": 1
+  },
+  {
+    "language": "rust",
+    "steps": [
+      "alt_bias_clamp",
+      "even_sq_mod"
+    ],
+    "draw": 0,
+    "n": 1
+  },
+  {
+    "language": "rust",
+    "steps": [
+      "alt_bias_clamp",
+      "even_sq_mod",
+      "clamp_affine"
+    ],
+    "draw": 2,
+    "n": 1
+  },
+  {
+    "language": "rust",
+    "steps": [
+      "alt_bias_clamp",
+      "prefix_sum_mod"
+    ],
+    "draw": 0,
+    "n": 1
+  },
+  {
+    "language": "rust",
+    "steps": [
+      "alt_bias_clamp",
+      "rotate_left_k",
+      "adj_diff_clamp"
+    ],
+    "draw": 0,
+    "n": 1
+  },
+  {
+    "language": "rust",
+    "steps": [
+      "alt_bias_clamp",
+      "running_max_clamp"
+    ],
+    "draw": 0,
+    "n": 1
+  },
+  {
+    "language": "rust",
+    "steps": [
+      "alt_bias_clamp",
+      "running_max_clamp",
+      "even_sq_mod"
+    ],
+    "draw": 3,
+    "n": 1
+  },
+  {
+    "language": "rust",
+    "steps": [
+      "alt_bias_clamp",
+      "swap_pairs"
+    ],
+    "draw": 0,
+    "n": 2
+  },
+  {
+    "language": "rust",
+    "steps": [
+      "alt_bias_clamp",
+      "swap_pairs",
+      "even_sq_mod"
+    ],
+    "draw": 0,
+    "n": 1
+  },
+  {
+    "language": "rust",
+    "steps": [
+      "clamp_affine"
+    ],
+    "draw": 0,
+    "n": 7
+  },
+  {
+    "language": "rust",
+    "steps": [
+      "clamp_affine",
+      "alt_bias_clamp"
+    ],
+    "draw": 0,
+    "n": 1
+  },
+  {
+    "language": "rust",
+    "steps": [
+      "clamp_affine",
+      "even_sq_mod",
+      "prefix_sum_mod"
+    ],
+    "draw": 0,
+    "n": 1
+  },
+  {
+    "language": "rust",
+    "steps": [
+      "clamp_affine",
+      "even_sq_mod",
+      "rotate_left_k"
+    ],
+    "draw": 1,
+    "n": 1
+  },
+  {
+    "language": "rust",
+    "steps": [
+      "clamp_affine",
+      "prefix_sum_mod"
+    ],
+    "draw": 0,
+    "n": 1
+  },
+  {
+    "language": "rust",
+    "steps": [
+      "clamp_affine",
+      "prefix_sum_mod",
+      "adj_diff_clamp"
+    ],
+    "draw": 2,
+    "n": 1
+  },
+  {
+    "language": "rust",
+    "steps": [
+      "clamp_affine",
+      "prefix_sum_mod",
+      "even_sq_mod"
+    ],
+    "draw": 3,
+    "n": 1
+  },
+  {
+    "language": "rust",
+    "steps": [
+      "clamp_affine",
+      "rotate_left_k"
+    ],
+    "draw": 0,
+    "n": 1
+  },
+  {
+    "language": "rust",
+    "steps": [
+      "clamp_affine",
+      "rotate_left_k",
+      "prefix_sum_mod"
+    ],
+    "draw": 0,
+    "n": 1
+  },
+  {
+    "language": "rust",
+    "steps": [
+      "clamp_affine",
+      "running_max_clamp",
+      "adj_diff_clamp"
+    ],
+    "draw": 0,
+    "n": 1
+  },
+  {
+    "language": "rust",
+    "steps": [
+      "clamp_affine",
+      "swap_pairs"
+    ],
+    "draw": 0,
+    "n": 1
+  },
+  {
+    "language": "rust",
+    "steps": [
+      "even_sq_mod"
+    ],
+    "draw": 0,
+    "n": 4
+  },
+  {
+    "language": "rust",
+    "steps": [
+      "even_sq_mod",
+      "alt_bias_clamp"
+    ],
+    "draw": 0,
+    "n": 2
+  },
+  {
+    "language": "rust",
+    "steps": [
+      "even_sq_mod",
+      "alt_bias_clamp",
+      "prefix_sum_mod"
+    ],
+    "draw": 0,
+    "n": 1
+  },
+  {
+    "language": "rust",
+    "steps": [
+      "even_sq_mod",
+      "alt_bias_clamp",
+      "rotate_left_k"
+    ],
+    "draw": 4,
+    "n": 1
+  },
+  {
+    "language": "rust",
+    "steps": [
+      "even_sq_mod",
+      "prefix_sum_mod"
+    ],
+    "draw": 0,
+    "n": 1
+  },
+  {
+    "language": "rust",
+    "steps": [
+      "even_sq_mod",
+      "prefix_sum_mod",
+      "running_max_clamp"
+    ],
+    "draw": 0,
+    "n": 1
+  },
+  {
+    "language": "rust",
+    "steps": [
+      "even_sq_mod",
+      "rotate_left_k"
+    ],
+    "draw": 0,
+    "n": 1
+  },
+  {
+    "language": "rust",
+    "steps": [
+      "even_sq_mod",
+      "rotate_left_k",
+      "clamp_affine"
+    ],
+    "draw": 0,
+    "n": 1
+  },
+  {
+    "language": "rust",
+    "steps": [
+      "even_sq_mod",
+      "rotate_left_k",
+      "running_max_clamp"
+    ],
+    "draw": 0,
+    "n": 1
+  },
+  {
+    "language": "rust",
+    "steps": [
+      "even_sq_mod",
+      "running_max_clamp"
+    ],
+    "draw": 0,
+    "n": 1
+  },
+  {
+    "language": "rust",
+    "steps": [
+      "even_sq_mod",
+      "swap_pairs",
+      "clamp_affine"
+    ],
+    "draw": 4,
+    "n": 1
+  },
+  {
+    "language": "rust",
+    "steps": [
+      "even_sq_mod",
+      "swap_pairs",
+      "prefix_sum_mod"
+    ],
+    "draw": 2,
+    "n": 1
+  },
+  {
+    "language": "rust",
+    "steps": [
+      "prefix_sum_mod"
+    ],
+    "draw": 0,
+    "n": 4
+  },
+  {
+    "language": "rust",
+    "steps": [
+      "prefix_sum_mod",
+      "adj_diff_clamp",
+      "rotate_left_k"
+    ],
+    "draw": 0,
+    "n": 2
+  },
+  {
+    "language": "rust",
+    "steps": [
+      "prefix_sum_mod",
+      "alt_bias_clamp"
+    ],
+    "draw": 0,
+    "n": 2
+  },
+  {
+    "language": "rust",
+    "steps": [
+      "prefix_sum_mod",
+      "alt_bias_clamp",
+      "adj_diff_clamp"
+    ],
+    "draw": 0,
+    "n": 1
+  },
+  {
+    "language": "rust",
+    "steps": [
+      "prefix_sum_mod",
+      "alt_bias_clamp",
+      "clamp_affine"
+    ],
+    "draw": 0,
+    "n": 1
+  },
+  {
+    "language": "rust",
+    "steps": [
+      "prefix_sum_mod",
+      "alt_bias_clamp",
+      "clamp_affine"
+    ],
+    "draw": 3,
+    "n": 1
+  },
+  {
+    "language": "rust",
+    "steps": [
+      "prefix_sum_mod",
+      "alt_bias_clamp",
+      "even_sq_mod"
+    ],
+    "draw": 0,
+    "n": 1
+  },
+  {
+    "language": "rust",
+    "steps": [
+      "prefix_sum_mod",
+      "clamp_affine"
+    ],
+    "draw": 0,
+    "n": 2
+  },
+  {
+    "language": "rust",
+    "steps": [
+      "prefix_sum_mod",
+      "even_sq_mod"
+    ],
+    "draw": 0,
+    "n": 2
+  },
+  {
+    "language": "rust",
+    "steps": [
+      "prefix_sum_mod",
+      "rotate_left_k",
+      "clamp_affine"
+    ],
+    "draw": 0,
+    "n": 1
+  },
+  {
+    "language": "rust",
+    "steps": [
+      "prefix_sum_mod",
+      "running_max_clamp"
+    ],
+    "draw": 0,
+    "n": 1
+  },
+  {
+    "language": "rust",
+    "steps": [
+      "prefix_sum_mod",
+      "running_max_clamp",
+      "adj_diff_clamp"
+    ],
+    "draw": 0,
+    "n": 1
+  },
+  {
+    "language": "rust",
+    "steps": [
+      "rotate_left_k"
+    ],
+    "draw": 0,
+    "n": 3
+  },
+  {
+    "language": "rust",
+    "steps": [
+      "rotate_left_k",
+      "adj_diff_clamp"
+    ],
+    "draw": 0,
+    "n": 2
+  },
+  {
+    "language": "rust",
+    "steps": [
+      "rotate_left_k",
+      "adj_diff_clamp",
+      "even_sq_mod"
+    ],
+    "draw": 0,
+    "n": 1
+  },
+  {
+    "language": "rust",
+    "steps": [
+      "rotate_left_k",
+      "alt_bias_clamp"
+    ],
+    "draw": 0,
+    "n": 1
+  },
+  {
+    "language": "rust",
+    "steps": [
+      "rotate_left_k",
+      "alt_bias_clamp",
+      "even_sq_mod"
+    ],
+    "draw": 0,
+    "n": 1
+  },
+  {
+    "language": "rust",
+    "steps": [
+      "rotate_left_k",
+      "alt_bias_clamp",
+      "running_max_clamp"
+    ],
+    "draw": 1,
+    "n": 1
+  },
+  {
+    "language": "rust",
+    "steps": [
+      "rotate_left_k",
+      "clamp_affine"
+    ],
+    "draw": 0,
+    "n": 1
+  },
+  {
+    "language": "rust",
+    "steps": [
+      "rotate_left_k",
+      "clamp_affine",
+      "prefix_sum_mod"
+    ],
+    "draw": 0,
+    "n": 1
+  },
+  {
+    "language": "rust",
+    "steps": [
+      "rotate_left_k",
+      "even_sq_mod",
+      "adj_diff_clamp"
+    ],
+    "draw": 0,
+    "n": 1
+  },
+  {
+    "language": "rust",
+    "steps": [
+      "rotate_left_k",
+      "prefix_sum_mod"
+    ],
+    "draw": 0,
+    "n": 1
+  },
+  {
+    "language": "rust",
+    "steps": [
+      "rotate_left_k",
+      "prefix_sum_mod",
+      "running_max_clamp"
+    ],
+    "draw": 0,
+    "n": 1
+  },
+  {
+    "language": "rust",
+    "steps": [
+      "rotate_left_k",
+      "running_max_clamp"
+    ],
+    "draw": 0,
+    "n": 1
+  },
+  {
+    "language": "rust",
+    "steps": [
+      "rotate_left_k",
+      "swap_pairs"
+    ],
+    "draw": 0,
+    "n": 1
+  },
+  {
+    "language": "rust",
+    "steps": [
+      "rotate_left_k",
+      "swap_pairs",
+      "adj_diff_clamp"
+    ],
+    "draw": 0,
+    "n": 1
+  },
+  {
+    "language": "rust",
+    "steps": [
+      "running_max_clamp"
+    ],
+    "draw": 0,
+    "n": 4
+  },
+  {
+    "language": "rust",
+    "steps": [
+      "running_max_clamp",
+      "adj_diff_clamp",
+      "alt_bias_clamp"
+    ],
+    "draw": 0,
+    "n": 1
+  },
+  {
+    "language": "rust",
+    "steps": [
+      "running_max_clamp",
+      "adj_diff_clamp",
+      "even_sq_mod"
+    ],
+    "draw": 0,
+    "n": 1
+  },
+  {
+    "language": "rust",
+    "steps": [
+      "running_max_clamp",
+      "adj_diff_clamp",
+      "even_sq_mod"
+    ],
+    "draw": 3,
+    "n": 1
+  },
+  {
+    "language": "rust",
+    "steps": [
+      "running_max_clamp",
+      "alt_bias_clamp",
+      "adj_diff_clamp"
+    ],
+    "draw": 0,
+    "n": 1
+  },
+  {
+    "language": "rust",
+    "steps": [
+      "running_max_clamp",
+      "clamp_affine"
+    ],
+    "draw": 0,
+    "n": 1
+  },
+  {
+    "language": "rust",
+    "steps": [
+      "running_max_clamp",
+      "clamp_affine",
+      "even_sq_mod"
+    ],
+    "draw": 0,
+    "n": 1
+  },
+  {
+    "language": "rust",
+    "steps": [
+      "running_max_clamp",
+      "prefix_sum_mod",
+      "alt_bias_clamp"
+    ],
+    "draw": 2,
+    "n": 1
+  },
+  {
+    "language": "rust",
+    "steps": [
+      "running_max_clamp",
+      "swap_pairs",
+      "rotate_left_k"
+    ],
+    "draw": 0,
+    "n": 1
+  },
+  {
+    "language": "rust",
+    "steps": [
+      "swap_pairs"
+    ],
+    "draw": 0,
+    "n": 2
+  },
+  {
+    "language": "rust",
+    "steps": [
+      "swap_pairs",
+      "adj_diff_clamp"
+    ],
+    "draw": 0,
+    "n": 2
+  },
+  {
+    "language": "rust",
+    "steps": [
+      "swap_pairs",
+      "alt_bias_clamp"
+    ],
+    "draw": 0,
+    "n": 1
+  },
+  {
+    "language": "rust",
+    "steps": [
+      "swap_pairs",
+      "clamp_affine",
+      "adj_diff_clamp"
+    ],
+    "draw": 0,
+    "n": 1
+  },
+  {
+    "language": "rust",
+    "steps": [
+      "swap_pairs",
+      "even_sq_mod"
+    ],
+    "draw": 0,
+    "n": 1
+  },
+  {
+    "language": "rust",
+    "steps": [
+      "swap_pairs",
+      "even_sq_mod",
+      "clamp_affine"
+    ],
+    "draw": 4,
+    "n": 1
+  },
+  {
+    "language": "rust",
+    "steps": [
+      "swap_pairs",
+      "rotate_left_k"
+    ],
+    "draw": 0,
+    "n": 3
+  },
+  {
+    "language": "rust",
+    "steps": [
+      "swap_pairs",
+      "running_max_clamp"
+    ],
+    "draw": 0,
+    "n": 1
+  }
+]

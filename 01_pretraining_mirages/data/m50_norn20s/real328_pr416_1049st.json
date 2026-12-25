@@ -1,0 +1,92 @@
+{
+  "tag": "PR416_Literal_1049st_H100",
+  "total_steps": 1049,
+  "stage_steps": [
+    281,
+    314,
+    376,
+    59,
+    19
+  ],
+  "stage_weighted_8xh100_base_s": 29.32,
+  "tokens_M": 288.18,
+  "args": {
+    "tag": "PR416_Literal_1049st_H100",
+    "data_dir": "<CLUSTER_HOME>/hive-mind/benchmarks/modded-nanogpt/data/fineweb10B",
+    "out_json": "runs/m50_norn20s/real328_pr416_1049st.json",
+    "seed": 42,
+    "step_scale": 1.0,
+    "ngram_rows": 16777216,
+    "ngram_slots_bits": 24,
+    "val_tokens": 10485760,
+    "shift1_cplm": false,
+    "cplm_recency": false,
+    "triton_exact_suffix": false,
+    "canon_aware_copy": false,
+    "utf8_canon_mask": false,
+    "top2_stream_ngram": false,
+    "iso_init": false,
+    "layer_rope": false,
+    "every_step_tiny_adam": false,
+    "fp32_master_vocab": false,
+    "head_eigen_adam": false,
+    "head_lr_mul": 1.0,
+    "mod_mlp_cap": 1.0,
+    "alt_2step_moe": false,
+    "stratified_p": 0,
+    "ngram_period8_late": false,
+    "stage2_trim": false
+  },
+  "final_val_ema": 3.37787,
+  "final_lm_nll": 3.55449,
+  "history": [
+    {
+      "step": 524,
+      "tokens_M": 100.53,
+      "val_raw": 3.88201,
+      "val_ema": 3.88201,
+      "lm_nll": 4.09428,
+      "wall_s": 527.8
+    },
+    {
+      "step": 734,
+      "tokens_M": 173.8,
+      "val_raw": 3.56179,
+      "val_ema": 3.56179,
+      "lm_nll": 3.7657,
+      "wall_s": 1477.7
+    },
+    {
+      "step": 891,
+      "tokens_M": 235.54,
+      "val_raw": 3.46392,
+      "val_ema": 3.46392,
+      "lm_nll": 3.65289,
+      "wall_s": 2450.3
+    },
+    {
+      "step": 986,
+      "tokens_M": 271.79,
+      "val_raw": 3.4163,
+      "val_ema": 3.4163,
+      "lm_nll": 3.60284,
+      "wall_s": 3038.7
+    },
+    {
+      "step": 1028,
+      "tokens_M": 285.2,
+      "val_raw": 3.40127,
+      "val_ema": 3.40127,
+      "lm_nll": 3.58498,
+      "wall_s": 3295.2
+    },
+    {
+      "step": 1049,
+      "tokens_M": 288.18,
+      "val_raw": 3.39584,
+      "val_ema": 3.37787,
+      "lm_nll": 3.55449,
+      "wall_s": 3556.4
+    }
+  ]
+}
